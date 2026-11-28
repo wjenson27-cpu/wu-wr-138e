@@ -267,6 +267,20 @@ class GreenDots(unittest.TestCase):
         names = sorted(set(re.findall(r"Player[a-z]{2} Alpha", post["body_html"]))) + ["Josh Woods", "Quay Walker", "Shemar James"]
         (self.d / "hq" / "rosters").mkdir(parents=True, exist_ok=True)
         (self.d / "hq" / "rosters" / "zz-test-fixture.json").write_text(json.dumps({"players": [{"player": n} for n in names]}))
+    def test_archive_object_with_posts_is_a_list(self):
+        bare = json.loads((FIX / "archive-w7-free.json").read_text())
+        post = json.loads((FIX / "green-dot-post-synthetic.json").read_text())
+        self._fixture_roster(post)
+        held = json.loads((self.d / "green-dots.json").read_text())
+        held["week"] = 6
+        (self.d / "green-dots.json").write_text(json.dumps(held))
+        gd, st = rgd.run(self.d, self.now(), {"posts": bare}, lambda s: post)
+        self.assertTrue(st["rebuilt"], st["reason"])
+        self.assertEqual(gd["week"], 7)
+        self.assertEqual(rgd.as_posts(bare), bare)
+        self.assertEqual(rgd.as_posts({"posts": bare}), bare)
+        self.assertEqual(rgd.as_posts({"other": 1}), [])
+
     def test_rebuild_from_free_post(self):
         post = json.loads((FIX / "green-dot-post-synthetic.json").read_text())
         self._fixture_roster(post)

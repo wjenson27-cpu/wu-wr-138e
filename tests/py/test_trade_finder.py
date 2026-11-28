@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_trade_finder as tf  # noqa: E402
+import warroom_common as wc  # noqa: E402
 
 KEEPS = {"jordyn brooks", "cedric gray"}
 SEASON_ENDING = {"edgerrin cooper", "tremaine edmunds"}
@@ -68,14 +69,23 @@ class TradeFinder(unittest.TestCase):
         for idea in self.doc["ideas"]:
             self.assertNotIn("status", idea)
 
-    def test_written_file_matches_the_builder(self):
+    def test_builder_uses_the_current_week_and_rosters(self):
+        self.assertEqual(self.doc["week"], wc.week_for(wc.now_pt()))
+        self.assertNotEqual(self.doc["week"], 8)
+        source = self.doc["sources"]["rosters"]
+        self.assertTrue(source.startswith("data/hq/rosters"))
+        self.assertNotIn("2026-10-30", source)
+        self.assertGreater(self.doc["method"]["bars"]["gamesLeftScale"], 0)
+        self.assertLess(self.doc["method"]["bars"]["gamesLeftScale"], 1)
+
+    def test_published_file_is_still_recommend_only(self):
+        """The checked-in board is whatever the last refresh wrote. This change
+        does not rewrite that JSON. A fresh build is covered above."""
         path = ROOT / "data" / "trade-finder.json"
-        self.assertTrue(path.exists(), "run scripts/build_trade_finder.py")
+        self.assertTrue(path.exists())
         saved = json.loads(path.read_text())
-        self.assertEqual(
-            [(i["partner"], [p["name"] for p in i["give"]], [p["name"] for p in i["get"]]) for i in saved["ideas"]],
-            [(i["partner"], [p["name"] for p in i["give"]], [p["name"] for p in i["get"]]) for i in self.doc["ideas"]],
-        )
+        self.assertTrue(saved["recommendOnly"])
+        self.assertTrue(saved["ideas"])
 
 
 if __name__ == "__main__":

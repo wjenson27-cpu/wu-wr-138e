@@ -102,18 +102,36 @@
     };
   }
 
+  function sideIs(match, side, team) {
+    var id = match[side + "Id"];
+    if (id && team && String(id) === String(team.id)) return true;
+    return sameTeam(match[side], team);
+  }
+
+  function scorePack() {
+    var live = state.liveScores;
+    var finals = state.scores;
+    var liveWeek = live && Number(live.week) === Number(state.week);
+    var fileWeek = finals && Number(finals.week) === Number(state.week);
+    var liveFinal = live && String(live.weekStatus || "").toLowerCase() === "final";
+    // scores.json keeps the last completed week. A live board for the week
+    // in progress is the score the card should show.
+    if (liveWeek && !(liveFinal && fileWeek)) return live;
+    if (fileWeek) return finals;
+    if (liveWeek) return live;
+    return null;
+  }
+
   function liveScore() {
-    var pack = null;
-    if (state.weekScores && state.weekScores.week === state.week) pack = state.weekScores;
-    else if (state.scores && state.scores.week === state.week) pack = state.scores;
+    var pack = scorePack();
     if (!pack) return null;
     var me = eddiesTeam();
     var opp = opponent();
     var match = (pack.matchups || []).filter(function (m) {
-      return sameTeam(m.home, me) || sameTeam(m.away, me);
+      return sideIs(m, "home", me) || sideIs(m, "away", me);
     })[0];
     if (!match) return null;
-    var homeMe = sameTeam(match.home, me);
+    var homeMe = sideIs(match, "home", me);
     return {
       mine: homeMe ? match.homeScore : match.awayScore,
       theirs: homeMe ? match.awayScore : match.homeScore,
@@ -458,6 +476,39 @@
     renderLeague();
   }
 
+  function normalizeLive(doc) {
+    if (!doc || doc.week == null) return null;
+    var matchups = [];
+    (doc.matchups || []).forEach(function (m) {
+      if (m && m.sideA && m.sideB) {
+        matchups.push({
+          away: m.sideA.name || m.sideA.teamId,
+          home: m.sideB.name || m.sideB.teamId,
+          awayId: m.sideA.teamId,
+          homeId: m.sideB.teamId,
+          awayScore: m.sideA.score,
+          homeScore: m.sideB.score,
+          status: m.status || doc.status || "live"
+        });
+      } else if (Array.isArray(m) && m.length >= 2) {
+        matchups.push({
+          away: m[0].team,
+          home: m[1].team,
+          awayScore: m[0].score,
+          homeScore: m[1].score,
+          status: doc.status || "live"
+        });
+      }
+    });
+    if (!matchups.length) return null;
+    return {
+      week: doc.week,
+      weekStatus: doc.status || "live",
+      asOf: doc.asOf || "",
+      matchups: matchups
+    };
+  }
+
   function show(id) {
     document.querySelectorAll("nav button").forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-p") === id); });
     document.querySelectorAll(".panel").forEach(function (p) { p.classList.toggle("active", p.id === id); });
@@ -479,13 +530,15 @@
       WUData.load("data/player-values.json"),
       WUData.load("data/free-agents.json"),
       WUData.load("data/green-dots.json"),
-      WUData.hq("rosters/index.json")
+      WUData.hq("rosters/index.json"),
+      WUData.hq("matchups-live.json")
     ]);
     state.teamsDoc = jobs[0].data;
     state.eddies = jobs[2].data || jobs[1].data;
     state.schedule = jobs[3].data;
     state.scores = jobs[4].data;
     state.weekScores = null;
+    state.liveScores = normalizeLive(jobs[14] && jobs[14].data);
     state.faab = jobs[5].data;
     state.trades = jobs[6].data;
     state.tx = jobs[7].data;
@@ -496,6 +549,13 @@
     state.greenDots = window.WUGreen ? WUGreen.prepare(jobs[12].data, Date.now()) : null;
     if (state.plan && state.plan.week) state.week = state.plan.week;
     else if (!(state.week > 0)) state.week = WUWeek.fantraxWeek(new Date());
+    var liveDoc = jobs[14] && jobs[14].data;
+    if (!state.liveScores || Number(state.liveScores.week) !== Number(state.week)) {
+      var liveFile = await WUData.hq("livescoring-w" + state.week + ".json");
+      var alt = normalizeLive(liveFile && liveFile.data);
+      if (alt && Number(alt.week) === Number(state.week)) state.liveScores = alt;
+    }
+    if (liveDoc && !state.liveScores) state.liveScores = normalizeLive(liveDoc);
     var ids = (jobs[13].data && jobs[13].data.teams) || ((state.teamsDoc && state.teamsDoc.teams) || []).map(function (t) { return t.id; });
     var rosterLoads = await Promise.all(ids.map(function (id) { return WUData.hq("rosters/" + id + ".json"); }));
     ids.forEach(function (id, i) { if (rosterLoads[i].data) state.rosters[id] = rosterLoads[i].data; });

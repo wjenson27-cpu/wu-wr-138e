@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import statistics
 import sys
 import unicodedata
@@ -244,10 +245,48 @@ def played(stats: dict) -> bool:
     return num(stats, "off_snp") > 0 or num(stats, "def_snp") > 0
 
 
+def roster_tag(roster_note: str) -> str:
+    """Fantrax flag in a roster note, ignoring the '(IR slot)' parking remark.
+
+    'Q (IR slot)' is Questionable. 'IR (IR slot)' is actually on injured reserve.
+    """
+    core = re.sub(r"\((?:ir slot|reserve)\)", " ", roster_note or "", flags=re.IGNORECASE)
+    core = " ".join(core.lower().split())
+    if not core:
+        return ""
+    token = core.split()[0]
+    if token in {"q", "questionable"} or core.startswith("questionable"):
+        return "q"
+    if token in {"d", "doubtful"} or core.startswith("doubtful"):
+        return "d"
+    if token in {"o", "out"} or core.startswith("out"):
+        return "out"
+    if token in {"ir", "pup", "nfi"} or "injured reserve" in core:
+        return "ir"
+    return ""
+
+
 def availability(player: dict, roster_note: str) -> tuple[float, str]:
-    """Light rest-of-season discount. A one-week IR stash is not a season-ender."""
+    """Light rest-of-season discount. A one-week IR stash is not a season-ender.
+
+    A player parked in a fantasy IR slot keeps the real injury tag. Questionable
+    stays Q. The IR-slot label is only for a note that has no sharper status.
+    """
     status = (player.get("injury_status") or "").strip().lower()
     notes = f"{player.get('injury_notes') or ''} {roster_note or ''}".lower()
+    feed = {
+        "questionable": "q", "q": "q",
+        "doubtful": "d", "d": "d",
+        "out": "out", "o": "out",
+        "ir": "ir", "injured reserve": "ir", "pup": "ir", "nfi": "ir",
+    }.get(status, "")
+    note_tag = roster_tag(roster_note or "") or roster_tag(player.get("injury_notes") or "")
+    # A fantasy IR slot is not the injury. "Q (IR slot)" stays Questionable even
+    # when the feed only says IR because the player is parked there.
+    if note_tag in {"q", "d", "out"} and feed in {"", "ir"}:
+        tag = note_tag
+    else:
+        tag = feed or note_tag
     severe = any(
         word in notes
         for word in ("acl", "achilles", "pup", "ir-r", "out indefinitely", "season-ending", "season ending")
@@ -256,17 +295,17 @@ def availability(player: dict, roster_note: str) -> tuple[float, str]:
     mult = 1.0
     if severe:
         mult, label = 0.25, "out a while"
-    elif status in {"ir", "injured reserve", "pup", "nfi"} or "injured reserve" in notes:
+    elif tag == "ir":
         mult, label = 0.4, "IR"
-    elif "ir slot" in notes or "(reserve)" in notes:
-        # Parked in a fantasy IR slot, usually questionable, not done for the year.
-        mult, label = 0.88, "IR slot"
-    elif status == "out" or re_search_out(notes):
+    elif tag == "out" or (not tag and re_search_out(notes)):
         mult, label = 0.75, "Out"
-    elif status == "doubtful":
+    elif tag == "d":
         mult, label = 0.85, "Doubtful"
-    elif status in {"questionable", "q"}:
+    elif tag == "q":
         mult, label = 0.97, "Q"
+    elif "ir slot" in notes or "(reserve)" in notes:
+        # Parked in a fantasy IR slot, and the note has no sharper injury tag.
+        mult, label = 0.88, "IR slot"
     elif status == "suspended":
         mult, label = 0.6, "suspended"
     if not player.get("team"):
@@ -419,8 +458,10 @@ def main() -> None:
             weight_sum += weight
             weighted_pts += pts * weight
         raw_ppg = weighted_pts / weight_sum if weight_sum else 0.0
-        played = sorted(weeks)
-        recent = played[-3:]
+        # Not named `played`: that is the function above, and a local with the
+        # same name makes the earlier call raise UnboundLocalError.
+        played_weeks = sorted(weeks)
+        recent = played_weeks[-3:]
         last3 = sum(weeks[w] for w in recent) / len(recent) if recent else 0.0
         team = player.get("team") or ""
         built.append(

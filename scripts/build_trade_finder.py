@@ -21,7 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import warroom_common as wc  # noqa: E402
 
-SCRAPE_PATH = ROOT / "data" / "sources" / "fantrax-raw-2026-10-30-am.json"
+SOURCES_DIR = ROOT / "data" / "sources"
+ROSTER_DIR = ROOT / "data" / "hq" / "rosters"
 IDP_PATH = ROOT / "data" / "idp-rankings.json"
 RANK_DIR = ROOT / "data" / "rankings"
 VALUES_PATH = ROOT / "data" / "player-values.json"
@@ -75,9 +76,14 @@ LB_OUT = ("Fred Warner", "Frankie Luvu", "Trenton Simpson", "Tyrice Knight")
 WR_OUT = ("Ja'Kobi Lane", "Kendrick Bourne", "Chimere Dike")
 
 # Playable = would start on a thin roster. Usable = real surplus / a back we'd want.
-# Bars are rest-of-season points on the week-8 scale (about 10 games left).
+# These bars are rest-of-season points with 10 games left (week 8 through week 17).
+# apply_week() scales them to however many games are left from the current week.
 PLAYABLE = {"QB": 120, "RB": 80, "WR": 70, "TE": 70, "DL": 80, "LB": 80, "DB": 80}
 USABLE = {"QB": 160, "RB": 90, "WR": 100, "TE": 90, "DL": 120, "LB": 120, "DB": 120}
+BASE_GAMES_LEFT = 10
+GIVE_FLOOR = 70.0
+IDP_ACTIVE_FLOOR = 100.0
+IDP_RESERVE_FLOOR = 50.0
 THIN_AT = {"LB": 2, "DL": 2, "DB": 3, "WR": 3, "RB": 2}
 # Lineup value is mostly the healthy roster, plus weight for the two thin spots
 # (Hall's quad, and Karlaftis as the only DL) sitting.
@@ -85,7 +91,32 @@ HEALTHY_W, HALL_W, DL_W = 0.65, 0.25, 0.10
 MIN_DELTA = 3.0
 MIN_PARTNER_DELTA = -8.0
 TARGET_IDEAS = 10
-PV_SCALE = 0.90  # median week-8 board pts / player-values ppg, players over 8 ppg
+PV_SCALE = 0.90  # board points per game / player-values ppg, for players over 8 ppg
+
+class Cutoffs:
+    """ROS point lines for the week currently being built. Defaults match week 8."""
+
+    def __init__(self):
+        self.reset(8)
+
+    def reset(self, week: int) -> float:
+        left = max(1, 17 - int(week) + 1)
+        factor = left / BASE_GAMES_LEFT
+        self.week = int(week)
+        self.factor = factor
+        self.playable = {k: v * factor for k, v in PLAYABLE.items()}
+        self.usable = {k: v * factor for k, v in USABLE.items()}
+        self.give_floor = GIVE_FLOOR * factor
+        self.idp_active = IDP_ACTIVE_FLOOR * factor
+        self.idp_reserve = IDP_RESERVE_FLOOR * factor
+        self.min_delta = MIN_DELTA * factor
+        self.min_partner = MIN_PARTNER_DELTA * factor
+        self.even_partner = -4.0 * factor
+        self.delta_div = 4.0 * factor
+        return factor
+
+
+CUTOFFS = Cutoffs()
 
 DISPLAY_FULL = "Towner Top Aga Bottom"
 
@@ -193,10 +224,10 @@ class Player:
         return (not self.season_ending) and self.slot != "ir" and self.mult >= 0.3 and self.ros > 0
 
     def playable(self) -> bool:
-        return self.lineup_ok and (self.assumed or self.ros >= PLAYABLE.get(self.pos, 80))
+        return self.lineup_ok and (self.assumed or self.ros >= CUTOFFS.playable.get(self.pos, 80 * CUTOFFS.factor))
 
     def usable(self) -> bool:
-        return self.lineup_ok and (self.assumed or self.ros >= USABLE.get(self.pos, 95))
+        return self.lineup_ok and (self.assumed or self.ros >= CUTOFFS.usable.get(self.pos, 95 * CUTOFFS.factor))
 
     def public(self) -> dict:
         return {
@@ -314,10 +345,10 @@ def build_player(raw: dict, week: int, idp_idx: dict, rank_idx: dict, pv_idx: di
             base = float(ppg) * games * PV_SCALE
             source = "player-values ppg x 0.90"
         elif slot == "active" and not ending:
-            base = 100.0
+            base = CUTOFFS.idp_active
             source = "slot tier: active IDP missing from both files"
         elif slot == "reserve" and not ending:
-            base = 50.0
+            base = CUTOFFS.idp_reserve
             source = "slot tier: reserve IDP missing from both files"
     elif primary in ("QB", "RB", "WR", "TE"):
         rate, source = offense_rate(rank_idx.get(key), pv_idx.get(key))
@@ -395,7 +426,7 @@ def need_points(pos: str, usable: dict, playable: dict) -> int:
 def fit_score(give, get, eddies_delta, partner_delta, healthy_delta, playable, usable, block_get, block_give, surplus_piece, starts_for_them, gives_starter) -> int | None:
     got = get[0]
     holes = sent_holes(give, usable, playable)
-    if max(p.ros for p in give) < 70 and not any(p.pos == "LB" for p in give):
+    if max(p.ros for p in give) < CUTOFFS.give_floor and not any(p.pos == "LB" for p in give):
         return None
     # A piece that would not start, sent at a position they are not thin at, does nothing for them.
     if not holes and not starts_for_them:
@@ -414,15 +445,15 @@ def fit_score(give, get, eddies_delta, partner_delta, healthy_delta, playable, u
         score += max(need_points(pos, usable, playable) for pos in holes)
     else:
         score += 12
-    if eddies_delta < MIN_DELTA:
+    if eddies_delta < CUTOFFS.min_delta:
         return None
     if gives_starter and healthy_delta < 0:
         return None
     if partner_delta >= 0:
         score += 18
-    elif holes and partner_delta >= MIN_PARTNER_DELTA:
+    elif holes and partner_delta >= CUTOFFS.min_partner:
         score += 8
-    elif starts_for_them and partner_delta >= -4:
+    elif starts_for_them and partner_delta >= CUTOFFS.even_partner:
         score += 8
     else:
         return None
@@ -433,7 +464,7 @@ def fit_score(give, get, eddies_delta, partner_delta, healthy_delta, playable, u
         score += 6
     if block_give:
         score += 3
-    score += min(10.0, eddies_delta / 4.0)
+    score += min(10.0, eddies_delta / CUTOFFS.delta_div)
     return max(0, min(100, round(score)))
 
 
@@ -569,16 +600,163 @@ def idea_record(rank: int, row: dict, playable: dict, usable: dict) -> dict:
     }
 
 
+def loose(name: str) -> str:
+    return "".join(ch for ch in (name or "").lower() if ch.isalnum())
+
+
+def parse_flag(flag: str) -> tuple[str, str, str]:
+    """'Brock Bowers — Q (IR slot)' -> name, tag Q, and the detail text."""
+    text = str(flag or "")
+    name, detail = "", text
+    for sep in (" — ", " – ", " - "):
+        if sep in text:
+            name, detail = text.split(sep, 1)
+            break
+    core = detail
+    for noise in ("(IR slot)", "(IR Slot)", "(Reserve)", "(reserve)"):
+        core = core.replace(noise, " ")
+    token = core.split()[0].upper() if core.split() else ""
+    tag = token if token in {"Q", "D", "O", "IR", "PUP", "NFI"} else ""
+    return name.strip(), tag, detail.strip()
+
+
+def newest_scrape() -> tuple[Path | None, dict | None]:
+    """Newest Fantrax scrape in data/sources, by its own timestamp. Not a frozen filename."""
+    path, doc, _when = wc.latest(str(SOURCES_DIR / "*.json"), "rosters")
+    if path is None or not isinstance(doc, dict):
+        return None, None
+    return path, doc
+
+
+def remember(table: dict, name: str, value: str) -> None:
+    key = norm_name(name)
+    if key and value and key not in table:
+        table[key] = value
+
+
+def nfl_and_pos(rank_rows, idp_rows, value_rows, scrape) -> tuple[dict, dict]:
+    nfl, pos = {}, {}
+    for row in value_rows or []:
+        remember(nfl, row.get("name") or "", row.get("nflTeam") or "")
+        remember(pos, row.get("name") or "", row.get("position") or row.get("pos") or "")
+    for row in rank_rows or []:
+        remember(nfl, row.get("name") or "", row.get("team") or "")
+        remember(pos, row.get("name") or "", row.get("pos") or "")
+    for row in idp_rows or []:
+        remember(nfl, row.get("player") or "", row.get("team") or "")
+        remember(pos, row.get("player") or "", row.get("pos") or "")
+    if scrape:
+        for entry in scrape.get("rosters") or []:
+            for raw in entry.get("players") or []:
+                remember(nfl, raw.get("name") or "", raw.get("nfl") or "")
+                remember(pos, raw.get("name") or "", (map_positions(raw.get("pos") or "") or [""])[0])
+    return nfl, pos
+
+
+def current_league(teams_doc: dict, nfl: dict, pos: dict, scrape: dict | None) -> dict | None:
+    """Rosters the league sync keeps in data/hq/rosters. Newer than a saved scrape."""
+    index_path = ROSTER_DIR / "index.json"
+    if not index_path.exists():
+        return None
+    by_id = {t["id"]: t for t in teams_doc.get("teams") or [] if t.get("id")}
+    blocks = {}
+    if scrape:
+        for full, block in ((scrape.get("trades") or {}).get("trade_block") or {}).items():
+            blocks[loose(full)] = block
+    rosters = []
+    records = {}
+    faab = {}
+    for path in sorted(ROSTER_DIR.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        data = json.loads(path.read_text())
+        team_id = data.get("teamId") or path.stem
+        team = by_id.get(team_id) or {}
+        full = team.get("name") or data.get("teamName") or team_id
+        flags = {}
+        for flag in data.get("injuryFlags") or data.get("flags") or []:
+            name, tag, text = parse_flag(str(flag))
+            if name:
+                flags[norm_name(name)] = (tag, text)
+        roster = data.get("roster") or {}
+        ir_names = {norm_name(n) for n in roster.get("IR") or []}
+        players = []
+        seen = set()
+        for slot_pos, names in roster.items():
+            if slot_pos == "IR" or not isinstance(names, list):
+                continue
+            for name in names:
+                key = norm_name(name)
+                seen.add(key)
+                tag, text = flags.get(key, ("", ""))
+                slot = "ir" if key in ir_names or tag == "IR" else "active"
+                players.append({
+                    "name": name,
+                    "pos": slot_pos if slot_pos in POS_MAP else (pos.get(key) or slot_pos),
+                    "nfl": nfl.get(key, ""),
+                    "slot": slot,
+                    "injury_tags": [tag] if tag else [],
+                    "injury_text": text or None,
+                })
+        for name in roster.get("IR") or []:
+            key = norm_name(name)
+            if key in seen:
+                continue
+            tag, text = flags.get(key, ("", ""))
+            players.append({
+                "name": name,
+                "pos": pos.get(key) or "WR",
+                "nfl": nfl.get(key, ""),
+                "slot": "ir",
+                "injury_tags": [tag] if tag else [],
+                "injury_text": text or None,
+            })
+        rosters.append({"team": full, "teamId": team_id, "players": players})
+        records[full] = team.get("record") or ""
+        if data.get("faabLeft") is not None:
+            faab[full] = data.get("faabLeft")
+        elif team.get("faab") is not None:
+            faab[full] = team.get("faab")
+    meta = json.loads(index_path.read_text())
+    trade_block = {}
+    for entry in rosters:
+        block = blocks.get(loose(entry["team"]))
+        if block:
+            trade_block[entry["team"]] = block
+    return {
+        "rosters": rosters,
+        "records": records,
+        "faab_remaining": faab,
+        "trades": {"trade_block": trade_block},
+        "scraped": meta.get("asOf") or meta.get("updated") or "",
+        "source": "data/hq/rosters",
+    }
+
+
 def build() -> dict:
-    scrape = load_json(SCRAPE_PATH)
     idp = load_json(IDP_PATH)
     latest = load_json(RANK_DIR / "latest.json")
     board = load_json(RANK_DIR / latest["file"])
     values = load_json(VALUES_PATH)
     teams_doc = load_json(TEAMS_PATH)
     season = wc.season_ending(ROOT / "data")
-    week = int(idp.get("week") or latest.get("week") or 8)
+    week = wc.week_for(wc.now_pt())
+    CUTOFFS.reset(week)
     ids = team_id_map(teams_doc)
+    scrape_path, saved_scrape = newest_scrape()
+    idp_rows = []
+    for rows in (idp.get("positions") or {}).values():
+        idp_rows.extend(rows)
+    rank_rows = [p for p in board.get("players") or [] if p.get("pos") in ("QB", "RB", "WR", "TE")]
+    value_rows = values.get("players") or []
+    nfl, pos = nfl_and_pos(rank_rows, idp_rows, value_rows, saved_scrape)
+    league = current_league(teams_doc, nfl, pos, saved_scrape)
+    if league is None:
+        if saved_scrape is None:
+            raise SystemExit(f"No rosters in {ROSTER_DIR} and no scrape in {SOURCES_DIR}")
+        league = saved_scrape
+        league["source"] = str(scrape_path.relative_to(ROOT)) if scrape_path else "data/sources"
+    scrape = league
 
     idp_rows = []
     for rows in (idp.get("positions") or {}).values():
@@ -592,7 +770,6 @@ def build() -> dict:
     pv_idx = index_by_name(values.get("players") or [], "name", "ppg")
 
     blocks = scrape.get("trades", {}).get("trade_block") or {}
-    our_block = block_names(blocks.get("Eagle Ridge Eddies") or {})
     rosters = []
     unmatched = []
     for entry in scrape.get("rosters") or []:
@@ -605,7 +782,7 @@ def build() -> dict:
             players.append(player)
         rosters.append({
             "full": full,
-            "id": ids.get(full.strip().casefold(), norm_name(full).replace(" ", "-")),
+            "id": entry.get("teamId") or ids.get(full.strip().casefold(), norm_name(full).replace(" ", "-")),
             "label": display_name(full),
             "players": players,
             "record": (scrape.get("records") or {}).get(full, ""),
@@ -613,14 +790,11 @@ def build() -> dict:
             "block": block_names(blocks.get(full) or {}),
         })
 
-    eddies = next(t for t in rosters if t["id"] == "eddies" or t["full"] == "Eagle Ridge Eddies")
+    eddies = next(t for t in rosters if t["id"] == "eddies" or loose(t["full"]) == loose("Eagle Ridge Eddies"))
     by_name = {p.name: p for p in eddies["players"]}
+    our_block = block_names(blocks.get(eddies["full"]) or {})
     missing = [n for n in list(LB_OUT) + list(WR_OUT) if n not in by_name]
-    if missing:
-        raise SystemExit(f"Eddies surplus names missing from the scrape: {missing}")
-    for keep in KEEPS:
-        if keep not in by_name:
-            raise SystemExit(f"Keep {keep} is not on the Eddies roster")
+    absent_keeps = [n for n in KEEPS if n not in by_name]
 
     _, starters = optimize(eddies["players"])
     packages = give_packages(by_name)
@@ -662,6 +836,10 @@ def build() -> dict:
     notes = [
         "Each idea stands on its own. Making one would change the rest of the board.",
     ]
+    if missing:
+        notes.append("No longer on the Eddies roster, so not shopped: " + ", ".join(missing) + ".")
+    if absent_keeps:
+        notes.append("Keeps not on the current roster: " + ", ".join(absent_keeps) + ".")
     if not any(p["pos"] == "DL" for idea in ideas for p in idea["get"]):
         notes.append(
             "No club has three usable DLs to spare, so none of these ideas bring back a second defensive lineman."
@@ -684,8 +862,8 @@ def build() -> dict:
         "eddied": {
             "needs": "RB depth (Hall is the only healthy back; Charbonnet is an ACL tag) and a second DL behind Karlaftis.",
             "surplus": {
-                "LB": list(LB_OUT),
-                "WR": list(WR_OUT),
+                "LB": [n for n in LB_OUT if n in by_name],
+                "WR": [n for n in WR_OUT if n in by_name],
             },
             "playable": {k: e_play[k] for k in ("RB", "WR", "DL", "LB", "DB")},
             "usable": {k: e_use[k] for k in ("RB", "WR", "DL", "LB", "DB")},
@@ -693,16 +871,16 @@ def build() -> dict:
         "method": {
             "offense": (
                 "Offensive ROS points = per-game rate times games left from this week through week 17, "
-                "minus one if that NFL bye is still ahead. The rate is the week-board consensus in "
+                "minus one if that NFL bye is still ahead. The rate is the current week-board consensus in "
                 "data/rankings (Wheels Up points). A bye or a blank consensus uses last-3 actuals from that "
-                "file. If the player is missing there, the rate is data/player-values.json ppg times 0.90, "
-                "the median ratio of the week-8 board to that older file. There is no separate offensive ROS rank file."
+                "file. If the player is missing there, the rate is data/player-values.json ppg times 0.90. "
+                "There is no separate offensive ROS rank file."
             ),
             "idp": (
-                "IDP ROS points are rosPts from data/idp-rankings.json (weeks 8-17, byes already zeroed). "
-                "That file is a top cut, so a rostered IDP missing from it uses player-values ppg times 0.90 "
-                "times games left when that rate is at least 8. An active IDP in neither file is a flat "
-                "100 ROS (a body, so a missing rank is not an empty room). A reserve IDP in neither file is 50."
+                "IDP ROS points are rosPts from data/idp-rankings.json when that file has the player. "
+                "A rostered IDP missing from it uses player-values ppg times 0.90 times games left when "
+                "that rate is at least 8. An active IDP in neither file is a flat body (100 ROS at 10 games "
+                "left, scaled to the games still ahead). A reserve IDP in neither file is half of that."
             ),
             "injury": (
                 "IR, Out, PUP, NFI, and suspended are 0. Achilles or ACL text is 0.15. Doubtful is 0.35. "
@@ -725,11 +903,17 @@ def build() -> dict:
                 "bit higher than a starter. A name already on a trade block scores higher. "
                 "Jordyn Brooks and Cedric Gray are never outgoing."
             ),
-            "bars": {"playable": PLAYABLE, "usable": USABLE, "thinIfFewerThan": THIN_AT},
+            "bars": {
+                "playable": {k: round(v, 1) for k, v in CUTOFFS.playable.items()},
+                "usable": {k: round(v, 1) for k, v in CUTOFFS.usable.items()},
+                "thinIfFewerThan": THIN_AT,
+                "gamesLeftScale": round(CUTOFFS.factor, 3),
+                "baselineGamesLeft": BASE_GAMES_LEFT,
+            },
             "lineup": "1 QB, 1 RB, 1 WR, 1 TE, 3 RB/WR/TE, 1 DL, 1 LB, 2 DB, 3 IDP. Greedy, same slots as the trade tab.",
         },
         "sources": {
-            "rosters": "data/sources/fantrax-raw-2026-10-30-am.json",
+            "rosters": scrape.get("source") or "data/hq/rosters",
             "scraped": scrape.get("scraped"),
             "idp": "data/idp-rankings.json",
             "idpGeneratedAt": idp.get("generatedAt"),
