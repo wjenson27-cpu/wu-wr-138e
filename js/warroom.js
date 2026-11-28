@@ -25,6 +25,19 @@
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  function flaps(value, extra) {
+    return window.WUArrival ? WUArrival.flaps(value, extra) : esc(value);
+  }
+
+  function stamp(value) {
+    return window.WUArrival ? WUArrival.stamp(value) : "";
+  }
+
+  function freshOf(key) {
+    var bag = state.plan && state.plan.freshness;
+    return (bag && bag[key]) || "";
+  }
+
   function parseTime(value) {
     if (!value) return null;
     var direct = Date.parse(value);
@@ -89,18 +102,36 @@
     };
   }
 
+  function sideIs(match, side, team) {
+    var id = match[side + "Id"];
+    if (id && team && String(id) === String(team.id)) return true;
+    return sameTeam(match[side], team);
+  }
+
+  function scorePack() {
+    var live = state.liveScores;
+    var finals = state.scores;
+    var liveWeek = live && Number(live.week) === Number(state.week);
+    var fileWeek = finals && Number(finals.week) === Number(state.week);
+    var liveFinal = live && String(live.weekStatus || "").toLowerCase() === "final";
+    // scores.json keeps the last completed week. A live board for the week
+    // in progress is the score the card should show.
+    if (liveWeek && !(liveFinal && fileWeek)) return live;
+    if (fileWeek) return finals;
+    if (liveWeek) return live;
+    return null;
+  }
+
   function liveScore() {
-    var pack = null;
-    if (state.weekScores && state.weekScores.week === state.week) pack = state.weekScores;
-    else if (state.scores && state.scores.week === state.week) pack = state.scores;
+    var pack = scorePack();
     if (!pack) return null;
     var me = eddiesTeam();
     var opp = opponent();
     var match = (pack.matchups || []).filter(function (m) {
-      return sameTeam(m.home, me) || sameTeam(m.away, me);
+      return sideIs(m, "home", me) || sideIs(m, "away", me);
     })[0];
     if (!match) return null;
-    var homeMe = sameTeam(match.home, me);
+    var homeMe = sideIs(match, "home", me);
     return {
       mine: homeMe ? match.homeScore : match.awayScore,
       theirs: homeMe ? match.awayScore : match.homeScore,
@@ -195,33 +226,45 @@
     var plan = state.plan || {};
     var sample = !!plan.sample;
     var bad = stale();
-    var stamp = planStamp();
-    var html = "";
+    var when = planStamp();
+    var html = stamp(plan.asOf || freshOf("plan") || when);
     if (sample) html += '<div class="banner">Sample plan. Eddie has not filled this week yet.</div>';
-    html += '<div class="card"><div class="statgrid">';
-    html += '<div class="stat"><span>Week</span><b>' + esc(state.week) + "</b></div>";
-    html += '<div class="stat"><span>Eddies</span><b>' + esc(me.record || "—") + "</b></div>";
-    html += '<div class="stat"><span>Opponent</span><b>' + esc(opp.name) + "</b><span>" + esc(opp.record || "") + "</span></div>";
-    html += '<div class="stat"><span>FAAB</span><b>' + (faabLeft() == null ? "—" : "$" + esc(faabLeft())) + "</b></div>";
-    html += "</div>";
+    var gateTeam = teamById(opp.id);
+    var gate = (gateTeam && gateTeam.abbrev) || (window.WUArrival ? WUArrival.code(opp.name, 3) : "VS");
+    var statusLabel = sample ? "SAMPLE" : (bad ? "STALE" : "FRESH");
+    var statusKind = sample || bad ? "delayed" : "ontime";
+    var body = '<div class="statgrid">';
+    body += '<div class="stat"><span>Week</span><b>' + flaps(state.week, "is-hero") + "</b></div>";
+    body += '<div class="stat"><span>Eddies</span><b>' + flaps(me.record || "—", "is-hero") + "</b></div>";
+    body += '<div class="stat"><span>Opponent</span><b>' + esc(opp.name) + "</b><span>" + esc(opp.record || "") + "</span></div>";
+    body += '<div class="stat"><span>FAAB</span><b>' + flaps(faabLeft() == null ? "—" : "$" + faabLeft(), "is-hero") + "</b></div>";
+    body += "</div>";
     if (score) {
-      html += '<p class="scoreline" style="margin-top:10px">' + esc(score.mine) + ' <em>vs</em> ' + esc(score.theirs) +
-        ' <em>' + esc(score.status || "") + "</em></p>";
+      var scoreKind = String(score.status || "").toLowerCase() === "final" ? "final" : (String(score.status || "").toLowerCase() === "live" ? "ontime" : "delayed");
+      body += '<p class="scoreline" style="margin-top:10px">' + flaps(score.mine, "is-hero is-win") + ' <em>vs</em> ' +
+        flaps(score.theirs, "is-hero") + " " + (window.WUArrival ? WUArrival.chip(score.status || "", scoreKind) : esc(score.status || "")) + "</p>";
     } else {
-      html += '<p class="tiny" style="margin-top:8px">No score posted for this week yet.</p>';
+      body += '<p class="tiny" style="margin-top:8px">No score posted for this week yet.</p>';
     }
-    html += '<p style="margin-top:8px">Claims <b id="claimsBig">' + esc(WUWeek.countdown(WUWeek.nextWaiver(new Date()), new Date())) +
+    body += '<p style="margin-top:8px">Claims <b id="claimsBig">' + esc(WUWeek.countdown(WUWeek.nextWaiver(new Date()), new Date())) +
       '</b> <span class="tiny">until Wed 9:00 AM PT</span></p>';
-    html += '<p class="tiny">Updated ' + esc(fmtPt(stamp) || "—") +
-      (bad ? ' <span class="badge stale">STALE</span>' : ' <span class="badge ok">FRESH</span>') +
-      (sample ? ' <span class="badge sample">SAMPLE</span>' : "") + "</p>";
+    if (window.WUArrival) {
+      html += WUArrival.matchup({
+        flight: WUArrival.flightCode(state.week),
+        gate: gate,
+        statusLabel: statusLabel,
+        statusKind: statusKind,
+        body: body
+      });
+    } else {
+      html += '<div class="card">' + body + "</div>";
+    }
     var locks = plan.lockTimes || [];
     if (locks.length) {
       html += '<p class="tiny">' + locks.map(function (l) {
         return esc(l.label) + " " + esc(fmtPt(parseTime(l.at)) || l.at || "");
       }).join(" · ") + "</p>";
     }
-    html += "</div>";
 
     var lineup = plan.lineup || [];
     ["START", "SWAP", "WATCH", "SIT"].forEach(function (group) {
@@ -263,7 +306,7 @@
 
   function renderRoster() {
     var rows = rosterRows();
-    var html = "";
+    var html = stamp(freshOf("roster") || (state.eddies && (state.eddies.asOf || state.eddies.updated)));
     if (!rows.length) {
       $("proster").innerHTML = '<div class="card"><p>Roster did not load.</p></div>';
       return;
@@ -289,7 +332,7 @@
     var rows = (state.plan && state.plan.waivers) || [];
     var drops = (state.plan && state.plan.drops) || [];
     var ideas = (state.plan && state.plan.trades) || [];
-    var html = "";
+    var html = stamp(freshOf("waivers") || (state.plan && state.plan.asOf));
     if (state.plan && state.plan.sample) html += '<div class="banner">Sample bid sheet. Eddie has not filled this week yet.</div>';
     html += window.WUGreen ? WUGreen.note(state.greenDots) : "";
     html += '<div class="scroll"><table class="sheet"><thead><tr><th>#</th><th>Player</th><th>Why</th><th>Recent</th><th>FAAB</th><th>Bid</th><th>Drop</th><th></th></tr></thead><tbody>';
@@ -320,7 +363,7 @@
   function renderIdp() {
     var plan = state.plan || {};
     var dots = state.greenDots;
-    var html = "";
+    var html = stamp(dots && dots.asOf);
     html += window.WUGreen ? WUGreen.note(dots) : "";
     html += '<div class="card"><h3>Green-dot tracker</h3>';
     if (dots && dots.fresh) {
@@ -356,7 +399,7 @@
 
   function renderNews() {
     var items = (state.plan && state.plan.news) || [];
-    var html = "";
+    var html = stamp(freshOf("news") || (state.plan && state.plan.asOf));
     if (state.plan && state.plan.sample) html += '<div class="banner">Sample wire. Eddie has not filled this week yet.</div>';
     if (!items.length) html += '<div class="card"><p>No news yet.</p></div>';
     items.forEach(function (n) {
@@ -370,11 +413,19 @@
     var teams = ((state.teamsDoc && state.teamsDoc.teams) || []).slice().sort(function (a, b) {
       return (a.standingsRank || 99) - (b.standingsRank || 99);
     });
-    var html = '<div class="scroll"><table class="sheet"><thead><tr><th>#</th><th>Team</th><th>W-L</th><th>PF</th><th>PA</th><th>FAAB</th></tr></thead><tbody>';
+    var leagueWhen = window.WUArrival ? WUArrival.newest([
+      state.teamsDoc && state.teamsDoc.updated,
+      state.scores && (state.scores.asOf || state.scores.updated),
+      state.faab && state.faab.updated,
+      state.tx && state.tx.updated,
+      state.trades && state.trades.updated
+    ]) : "";
+    var html = stamp(leagueWhen);
+    html += '<div class="sec">Standings</div><div class="scroll"><table class="sheet"><thead><tr><th>#</th><th>Club</th><th>W-L</th><th>PF</th><th>PA</th><th>FAAB</th></tr></thead><tbody>';
     teams.forEach(function (t) {
-      var mine = t.id === "eddies" ? ' style="background:#0c2416"' : "";
+      var mine = t.id === "eddies" ? ' class="mine"' : "";
       html += "<tr" + mine + "><td>" + esc(t.standingsRank) + "</td><td><b>" + esc(t.name) + "</b><div class=\"tiny\">" + esc(t.owner) +
-        "</div></td><td>" + esc(t.record) + "</td><td>" + esc(t.pointsFor) + "</td><td>" + esc(t.pointsAgainst) + "</td><td>$" + esc(t.faab) + "</td></tr>";
+        "</div></td><td>" + esc(t.record || "—") + "</td><td>" + esc(t.pointsFor) + "</td><td>" + esc(t.pointsAgainst) + "</td><td>$" + esc(t.faab) + "</td></tr>";
     });
     html += "</tbody></table></div>";
     var moves = ((state.tx && state.tx.items) || []).slice().sort(function (a, b) {
@@ -406,8 +457,12 @@
     badges.innerHTML = (sample ? '<span class="badge sample">SAMPLE</span>' : "") + (bad ? '<span class="badge stale">STALE</span>' : "");
     var score = liveScore();
     var scoreBit = score ? " · " + score.mine + "–" + score.theirs : "";
-    $("strip").innerHTML = "Week " + esc(state.week) + " · " + esc(me.record || "—") + " vs " + esc(opp.name) + " " + esc(opp.record || "") +
-      esc(scoreBit) + " · FAAB " + (faabLeft() == null ? "—" : "$" + esc(faabLeft())) + ' · <span id="claims"></span>';
+    var gateTeam = teamById(opp.id);
+    var gate = (gateTeam && gateTeam.abbrev) || opp.name;
+    $("strip").innerHTML = "Flight <span>" + esc(window.WUArrival ? WUArrival.flightCode(state.week) : ("WU" + state.week)) +
+      "</span> · Gate <span>" + esc(gate) + "</span> · <span class=\"nowrap\">" + esc(me.record || "—") + "</span> vs " + esc(opp.name) +
+      " <span class=\"nowrap\">" + esc(opp.record || "") + "</span>" +
+      esc(scoreBit) + " · FAAB <span class=\"nowrap\">" + (faabLeft() == null ? "—" : "$" + esc(faabLeft())) + '</span> · <span id="claims"></span>';
     tick();
   }
 
@@ -419,6 +474,39 @@
     renderIdp();
     renderNews();
     renderLeague();
+  }
+
+  function normalizeLive(doc) {
+    if (!doc || doc.week == null) return null;
+    var matchups = [];
+    (doc.matchups || []).forEach(function (m) {
+      if (m && m.sideA && m.sideB) {
+        matchups.push({
+          away: m.sideA.name || m.sideA.teamId,
+          home: m.sideB.name || m.sideB.teamId,
+          awayId: m.sideA.teamId,
+          homeId: m.sideB.teamId,
+          awayScore: m.sideA.score,
+          homeScore: m.sideB.score,
+          status: m.status || doc.status || "live"
+        });
+      } else if (Array.isArray(m) && m.length >= 2) {
+        matchups.push({
+          away: m[0].team,
+          home: m[1].team,
+          awayScore: m[0].score,
+          homeScore: m[1].score,
+          status: doc.status || "live"
+        });
+      }
+    });
+    if (!matchups.length) return null;
+    return {
+      week: doc.week,
+      weekStatus: doc.status || "live",
+      asOf: doc.asOf || "",
+      matchups: matchups
+    };
   }
 
   function show(id) {
@@ -442,13 +530,15 @@
       WUData.load("data/player-values.json"),
       WUData.load("data/free-agents.json"),
       WUData.load("data/green-dots.json"),
-      WUData.hq("rosters/index.json")
+      WUData.hq("rosters/index.json"),
+      WUData.hq("matchups-live.json")
     ]);
     state.teamsDoc = jobs[0].data;
     state.eddies = jobs[2].data || jobs[1].data;
     state.schedule = jobs[3].data;
     state.scores = jobs[4].data;
     state.weekScores = null;
+    state.liveScores = normalizeLive(jobs[14] && jobs[14].data);
     state.faab = jobs[5].data;
     state.trades = jobs[6].data;
     state.tx = jobs[7].data;
@@ -459,6 +549,13 @@
     state.greenDots = window.WUGreen ? WUGreen.prepare(jobs[12].data, Date.now()) : null;
     if (state.plan && state.plan.week) state.week = state.plan.week;
     else if (!(state.week > 0)) state.week = WUWeek.fantraxWeek(new Date());
+    var liveDoc = jobs[14] && jobs[14].data;
+    if (!state.liveScores || Number(state.liveScores.week) !== Number(state.week)) {
+      var liveFile = await WUData.hq("livescoring-w" + state.week + ".json");
+      var alt = normalizeLive(liveFile && liveFile.data);
+      if (alt && Number(alt.week) === Number(state.week)) state.liveScores = alt;
+    }
+    if (liveDoc && !state.liveScores) state.liveScores = normalizeLive(liveDoc);
     var ids = (jobs[13].data && jobs[13].data.teams) || ((state.teamsDoc && state.teamsDoc.teams) || []).map(function (t) { return t.id; });
     var rosterLoads = await Promise.all(ids.map(function (id) { return WUData.hq("rosters/" + id + ".json"); }));
     ids.forEach(function (id, i) { if (rosterLoads[i].data) state.rosters[id] = rosterLoads[i].data; });

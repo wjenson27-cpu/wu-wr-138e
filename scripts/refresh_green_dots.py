@@ -142,6 +142,18 @@ def parse(body_html, week, prev=None, known=None):
     missing = sorted(set(TEAMS.values()) - {t["team"] for t in teams})
     return teams, unresolved + missing
 
+def as_posts(payload):
+    """Substack's archive is now {"posts": [...]}. Older responses were a bare list."""
+    if isinstance(payload, dict):
+        posts = payload.get("posts")
+        if isinstance(posts, list):
+            return posts
+        return []
+    if isinstance(payload, list):
+        return payload
+    return []
+
+
 def run(data_dir, now, archive=None, post_fetch=None):
     data_dir = Path(data_dir)
     gd = load_json(data_dir / "green-dots.json", {}) or {}
@@ -151,12 +163,15 @@ def run(data_dir, now, archive=None, post_fetch=None):
               "fileAsOf": gd.get("asOf"), "sourceUrl": gd.get("sourceUrl"), "latestPost": None,
               "rebuilt": False, "stale": True, "reason": ""}
     try:
-        posts = archive if archive is not None else get(BASE + "/api/v1/archive?sort=new&limit=25")
+        raw = archive if archive is not None else get(BASE + "/api/v1/archive?sort=new&limit=25")
+        posts = as_posts(raw)
     except Exception as e:
         status["reason"] = f"archive fetch failed: {e}"
         return gd, status
     cands = []
     for p in posts:
+        if not isinstance(p, dict):
+            continue
         m = TITLE.search(p.get("title") or "")
         if m:
             cands.append((int(m.group(1)), p))
