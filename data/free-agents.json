@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "asOf": "2026-11-27T14:55:00-08:00",
+  "asOf": "2026-11-28T14:57:00-08:00",
   "source": "Fantrax",
   "players": [
     {
@@ -17,7 +17,7 @@
       "team": "NYJ",
       "fpg": 16.82,
       "last3Fpg": 12.67,
-      "rosteredPct": 66.0
+      "rosteredPct": 68.0
     },
     {
       "player": "Aaron Rodgers",
@@ -49,7 +49,7 @@
       "team": "ATL",
       "fpg": 14.5,
       "last3Fpg": 12.0,
-      "rosteredPct": 55.0
+      "rosteredPct": 56.0
     },
     {
       "player": "Malik Willis",
@@ -57,7 +57,7 @@
       "team": "MIA",
       "fpg": 14.38,
       "last3Fpg": 2.0,
-      "rosteredPct": 50.0
+      "rosteredPct": 51.0
     },
     {
       "player": "Lamar Jackson",
@@ -108,20 +108,12 @@
       "rosteredPct": 56.0
     },
     {
-      "player": "J.J. McCarthy",
-      "pos": "QB",
-      "team": "NYG",
-      "fpg": 12.33,
-      "last3Fpg": 16.0,
-      "rosteredPct": 68.0
-    },
-    {
       "player": "Baker Mayfield",
       "pos": "QB",
       "team": "TB",
       "fpg": 9.14,
       "last3Fpg": 12.0,
-      "rosteredPct": 69.0
+      "rosteredPct": 70.0
     },
     {
       "player": "Joe Milton",
@@ -162,6 +154,14 @@
       "fpg": 7.6,
       "last3Fpg": 0.0,
       "rosteredPct": 23.0
+    },
+    {
+      "player": "Jaxson Dart",
+      "pos": "QB",
+      "team": "NYG",
+      "fpg": 16.5,
+      "last3Fpg": 0.0,
+      "rosteredPct": 55.0
     },
     {
       "player": "Kimani Vidal",
@@ -838,7 +838,7 @@
     {
       "player": "Cody White",
       "pos": "WR",
-      "team": "LV",
+      "team": "(N/A)",
       "fpg": 4.36,
       "last3Fpg": 3.0,
       "rosteredPct": 4.0
@@ -873,7 +873,7 @@
       "team": "SEA",
       "fpg": 8.2,
       "last3Fpg": 11.0,
-      "rosteredPct": 45.0
+      "rosteredPct": 46.0
     },
     {
       "player": "Tommy Tremble",
@@ -961,7 +961,7 @@
       "team": "ARI",
       "fpg": 5.59,
       "last3Fpg": 2.75,
-      "rosteredPct": 6.0
+      "rosteredPct": 7.0
     },
     {
       "player": "Cade Otton",
@@ -1191,7 +1191,7 @@
       "player": "Nick Herbig",
       "pos": "DL",
       "team": "PIT",
-      "fpg": 12.2,
+      "fpg": 12.1,
       "last3Fpg": 1.0,
       "rosteredPct": 26.0
     },
@@ -1281,7 +1281,7 @@
       "team": "HOU",
       "fpg": 10.7,
       "last3Fpg": 11.33,
-      "rosteredPct": 25.0
+      "rosteredPct": 24.0
     },
     {
       "player": "Travis Jones",
@@ -1692,6 +1692,14 @@
       "rosteredPct": 7.0
     },
     {
+      "player": "Tyrice Knight",
+      "pos": "LB",
+      "team": "SEA",
+      "fpg": 4.2,
+      "last3Fpg": 0.0,
+      "rosteredPct": 14.0
+    },
+    {
       "player": "Marlowe Wax",
       "pos": "LB",
       "team": "LAC",
@@ -1714,14 +1722,6 @@
       "fpg": 7.8,
       "last3Fpg": 0.0,
       "rosteredPct": 8.0
-    },
-    {
-      "player": "Javon Solomon",
-      "pos": "LB",
-      "team": "BUF",
-      "fpg": 3.55,
-      "last3Fpg": 6.33,
-      "rosteredPct": 4.0
     },
     {
       "player": "Keisean Nixon",
@@ -1759,7 +1759,7 @@
       "player": "Jaquan Brisker",
       "pos": "DB",
       "team": "PIT",
-      "fpg": 13.73,
+      "fpg": 13.91,
       "last3Fpg": 11.5,
       "rosteredPct": 65.0
     },
@@ -1841,7 +1841,7 @@
       "team": "NYG",
       "fpg": 17.25,
       "last3Fpg": 16.0,
-      "rosteredPct": 32.0
+      "rosteredPct": 33.0
     },
     {
       "player": "Renardo Green",
@@ -1849,7 +1849,7 @@
       "team": "SF",
       "fpg": 13.7,
       "last3Fpg": 18.33,
-      "rosteredPct": 22.0
+      "rosteredPct": 23.0
     },
     {
       "player": "Azareye'h Thomas",

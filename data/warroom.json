@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sample": false,
-  "asOf": "2026-11-28T06:30:00-08:00",
-  "lastUpdated": "2026-11-28T06:30:00-08:00",
+  "asOf": "2026-11-28T15:15:00-08:00",
+  "lastUpdated": "2026-11-28T15:15:00-08:00",
   "season": 2026,
   "week": 12,
   "opponent": {
@@ -10,11 +10,11 @@
     "name": "Pocket Agents"
   },
   "freshness": {
-    "plan": "2026-11-28T06:30:00-08:00",
-    "roster": "2026-11-28T05:55:00-08:00",
-    "scores": "2026-11-27T14:55:00-08:00",
-    "waivers": "2026-11-27T14:55:00-08:00",
-    "news": "2026-11-27T14:52:00-08:00"
+    "plan": "2026-11-28T15:15:00-08:00",
+    "roster": "2026-11-28T14:57:00-08:00",
+    "scores": "2026-11-28T14:57:00-08:00",
+    "waivers": "2026-11-28T14:57:00-08:00",
+    "news": "2026-11-28T15:00:00-08:00"
   },
   "lockTimes": [
     {
@@ -87,8 +87,8 @@
       "pos": "TE",
       "nflTeam": "PHI",
       "verdict": "START",
-      "reason": "Played Thu (final), 2 pts; left 1st drive with shoulder, left stadium in a sling. Locked for W12. W13 status unknown.",
-      "injury": "Shoulder (left in sling)",
+      "reason": "Final W12, 2 pts. Played 9 snaps before leaving with a shoulder injury (NBC Sports Philadelphia). W13 status unknown.",
+      "injury": "Shoulder (left after 9 snaps)",
       "practice": ""
     },
     {
@@ -127,7 +127,7 @@
       "pos": "TE",
       "nflTeam": "LV",
       "verdict": "SWAP",
-      "reason": "RECOMMENDATION (not done): flex him over Charbonnet before Sun 1:25 PM PT; if inactive at ~3:50 PM PT, swap in Coker (MNF). @CLE SNF 5:20 PM PT. Q after Fri DNP (Kubiak: \"we'll see\" on pregame workout). 25.69 / 19.0 FP/G, 3-wk snaps 60%.",
+      "reason": "@CLE SNF 5:20 PM PT (CLE 22nd vs TE). Q after Fri DNP. Still flex him over Charbonnet before Sun 1:25 PM PT; if inactive (~3:50 PM PT), Coker (MNF). 25.69 / 19.0 FP/G, 60% 3-wk snaps.",
       "injury": "Q (ankle)",
       "practice": "Wed LP, Thu LP, Fri DNP"
     },
@@ -321,29 +321,42 @@
   "waivers": [
     {
       "rank": 1,
-      "player": "Jaelan Phillips",
-      "pos": "DL",
-      "nflTeam": "CAR",
-      "why": "ROS: on waivers until Sat (Substation drop Thu). 86% 3-wk snaps; @TB MNF. DL depth behind Karlaftis only; low FAAB.",
-      "stats": "11.57 / 20.0 FP/G (season / last 3), W11 6.0, snaps W11 85% (3-wk 86%)",
+      "player": "Justin Walley",
+      "pos": "DB",
+      "nflTeam": "IND",
+      "why": "ROS: every-down DB (86% 3-wk snaps), vs NYG Sun (28th vs DB). DB depth for W13, when Hamilton (BAL) is on bye.",
+      "stats": "15.89 / 23.5 FP/G (season / last 3), W11 14.0, snaps W11 94% (3-wk 86%)",
       "faabMin": 0,
-      "faabMax": 1,
-      "bid": 0,
+      "faabMax": 2,
+      "bid": 1,
       "drop": "Josh Downs",
       "tag": "LIKE"
     },
     {
       "rank": 2,
+      "player": "Jaelan Phillips",
+      "pos": "DL",
+      "nflTeam": "CAR",
+      "why": "ROS: on waivers through Sat. 86% 3-wk snaps; @TB MNF. DL depth behind Karlaftis only.",
+      "stats": "11.57 / 20.0 FP/G (season / last 3), W11 6.0, snaps W11 85% (3-wk 86%)",
+      "faabMin": 0,
+      "faabMax": 1,
+      "bid": 0,
+      "drop": "Josh Downs",
+      "tag": "DART"
+    },
+    {
+      "rank": 3,
       "player": "Jadeveon Clowney",
       "pos": "DL",
       "nflTeam": "HOU",
-      "why": "ROS: free agent now. 80% W11 snaps; vs BAL Sun 10 AM PT. DL depth only.",
+      "why": "ROS: free agent now. 63% 3-wk snaps; vs BAL Sun 10 AM PT. DL depth only.",
       "stats": "12.88 / 21.33 FP/G (season / last 3), W11 22.0, snaps W11 80% (3-wk 63%)",
       "faabMin": 0,
       "faabMax": 0,
       "bid": 0,
       "drop": "Josh Downs",
-      "tag": "LIKE"
+      "tag": "DART"
     }
   ],
   "drops": [
@@ -365,12 +378,12 @@
     {
       "nflTeam": "ARI",
       "greenDot": "Mack Wilson",
-      "notes": "W10: Mack Wilson has the green dot and a three-down role. He took advantage of a great matchup and had 10 tackles this week; resulting in a 13.5% tackle rate. He has 27 tackles and a 10.3% tackle rate over his last 4 games. That rate is lower than I’d like for a…"
+      "notes": "W10: Mack Wilson has the green dot and a three-down role. He took advantage of a great matchup and had 10 tackles this week; resulting in a 13.5% tackle rate. He has 27 tackles and a 10.3% tackle rate over his last 4 games. That rate is lower than I\u2019d like for a\u2026"
     },
     {
       "nflTeam": "ATL",
       "greenDot": "Kendal Daniels",
-      "notes": "W10: Divine Deablo was inactive with his arm injury, and Kendal Daniels wore the green dot and was on the field for 100% of the snaps. Daniels had 8 tackles this week, and 40 tackles and a 16.9% tackle rate over his last 4 games. Harold Perkins was in a rotation…"
+      "notes": "W10: Divine Deablo was inactive with his arm injury, and Kendal Daniels wore the green dot and was on the field for 100% of the snaps. Daniels had 8 tackles this week, and 40 tackles and a 16.9% tackle rate over his last 4 games. Harold Perkins was in a rotation\u2026"
     },
     {
       "nflTeam": "BAL",
@@ -380,12 +393,12 @@
     {
       "nflTeam": "BUF",
       "greenDot": "Terrel Bernard",
-      "notes": "W10: Terrel Bernard played 58 snaps and wore the green dot. He was off the field for 10 snaps, and Kaleb Elarms-Orr wore the dot for those. Elarms-Orr and Bernard shared the field for 14 snaps, and Bernard wore the dot on those. Bernard had 8 tackles this week and…"
+      "notes": "W10: Terrel Bernard played 58 snaps and wore the green dot. He was off the field for 10 snaps, and Kaleb Elarms-Orr wore the dot for those. Elarms-Orr and Bernard shared the field for 14 snaps, and Bernard wore the dot on those. Bernard had 8 tackles this week and\u2026"
     },
     {
       "nflTeam": "CAR",
       "greenDot": "Devin Lloyd",
-      "notes": "W10: Bobby Okereke was inactive and Tyrel Dodson got the start. Devin Lloyd missed 4 snaps with a concussion, but he was cleared to return. Lloyd played 93% of the snaps, and he had 9 tackles this week and a 15.8% tackle rate. Over his last 4 games he had 28…"
+      "notes": "W10: Bobby Okereke was inactive and Tyrel Dodson got the start. Devin Lloyd missed 4 snaps with a concussion, but he was cleared to return. Lloyd played 93% of the snaps, and he had 9 tackles this week and a 15.8% tackle rate. Over his last 4 games he had 28\u2026"
     },
     {
       "nflTeam": "CHI",
@@ -395,17 +408,17 @@
     {
       "nflTeam": "CIN",
       "greenDot": "Barrett Carter",
-      "notes": "W10: Barrett Carter had the green dot and was on the field for 100% of the snaps, all 59 of them. He had 6 tackles and a 10.2% tackle rate this week, and 33 tackles and a 13.4% tackle rate over his last 4 games. Carter had 37 coverage snaps and was targeted once,…"
+      "notes": "W10: Barrett Carter had the green dot and was on the field for 100% of the snaps, all 59 of them. He had 6 tackles and a 10.2% tackle rate this week, and 33 tackles and a 13.4% tackle rate over his last 4 games. Carter had 37 coverage snaps and was targeted once,\u2026"
     },
     {
       "nflTeam": "CLE",
       "greenDot": "Carson Schwesinger",
-      "notes": "W10: Carson Schwesinger had the green dot and a three-down role. He had 13 tackles this week and a 20.6% tackle rate. Schwesinger has 46 tackles and an 18% tackle rate over his last 4 games. Quincy Williams had 9 tackles and a 15.5% tackle rate this week and…"
+      "notes": "W10: Carson Schwesinger had the green dot and a three-down role. He had 13 tackles this week and a 20.6% tackle rate. Schwesinger has 46 tackles and an 18% tackle rate over his last 4 games. Quincy Williams had 9 tackles and a 15.5% tackle rate this week and\u2026"
     },
     {
       "nflTeam": "DAL",
       "greenDot": "Shemar James",
-      "notes": "W10: Shemar James had the green dot and a three-down role. He had 5 tackles this week and an 8.1% tackle rate, and 25 tackles and a 10.1% tackle rate over his last 4 games. Dee Winters played 89% of the snaps and had 5 tackles. Dallas went from 10% man coverage to…"
+      "notes": "W10: Shemar James had the green dot and a three-down role. He had 5 tackles this week and an 8.1% tackle rate, and 25 tackles and a 10.1% tackle rate over his last 4 games. Dee Winters played 89% of the snaps and had 5 tackles. Dallas went from 10% man coverage to\u2026"
     },
     {
       "nflTeam": "DEN",
@@ -415,32 +428,32 @@
     {
       "nflTeam": "DET",
       "greenDot": "Derrick Barnes",
-      "notes": "W10: Derrick Barnes wore the green dot and had a three-down role. He had 7 tackles this week and a 12.7% tackle rate, but 16 tackles and an 8.2% tackle rate over his last 4 games. His upside lies in his ability to create pressure. Over his last 5 games he had 9…"
+      "notes": "W10: Derrick Barnes wore the green dot and had a three-down role. He had 7 tackles this week and a 12.7% tackle rate, but 16 tackles and an 8.2% tackle rate over his last 4 games. His upside lies in his ability to create pressure. Over his last 5 games he had 9\u2026"
     },
     {
       "nflTeam": "GB",
       "greenDot": "Isaiah McDuffie",
-      "notes": "W10: Zaire Franklin was inactive, and Isaiah McDuffie wore the green dot and played 98% of the snaps. He had 9 tackles this week and a 14.1% tackle rate, and 39 tackles and a 15% tackle rate over his last 4 games. Ty’Ron Hopper was able to return from the chest…"
+      "notes": "W10: Zaire Franklin was inactive, and Isaiah McDuffie wore the green dot and played 98% of the snaps. He had 9 tackles this week and a 14.1% tackle rate, and 39 tackles and a 15% tackle rate over his last 4 games. Ty\u2019Ron Hopper was able to return from the chest\u2026"
     },
     {
       "nflTeam": "HOU",
-      "greenDot": "Henry To’oTo’o",
-      "notes": "W10: Azeez Al-Shaair was inactive. Henry To’oTo’o wore the green dot and Jake Hansen was the LB2. Houston was a 2-LB defense in Week 10, and it was in base on just 2% of its snaps. To’oTo’o was on the field for 100% of the snaps and had 7 tackles and a 10.4%… Nov 17: Al-Shaair placed on IR (4+ games"
+      "greenDot": "Henry To\u2019oTo\u2019o",
+      "notes": "W10: Azeez Al-Shaair was inactive. Henry To\u2019oTo\u2019o wore the green dot and Jake Hansen was the LB2. Houston was a 2-LB defense in Week 10, and it was in base on just 2% of its snaps. To\u2019oTo\u2019o was on the field for 100% of the snaps and had 7 tackles and a 10.4%\u2026 Nov 17: Al-Shaair placed on IR (4+ games"
     },
     {
       "nflTeam": "IND",
       "greenDot": "C.J. Allen",
-      "notes": "W10: Akeem Davis-Gaither landed on IR this week and Jaylon Carlies was inactive. C.J. Allen is the green dot going forward, and Bryce Boettcher was the LB2. Allen was on the field for 100% of the snaps with 9 tackles and 2 TFLs. He had 29 tackles and a 16.3%… Nov 17 waiver piece: Bryce Boettcher LB2"
+      "notes": "W10: Akeem Davis-Gaither landed on IR this week and Jaylon Carlies was inactive. C.J. Allen is the green dot going forward, and Bryce Boettcher was the LB2. Allen was on the field for 100% of the snaps with 9 tackles and 2 TFLs. He had 29 tackles and a 16.3%\u2026 Nov 17 waiver piece: Bryce Boettcher LB2"
     },
     {
       "nflTeam": "JAX",
       "greenDot": "Foyesade Oluokun",
-      "notes": "W10: Foyesade Oluokun is a green dot, so of course he stays on the field. He had 10 tackles and a 17.5% tackle rate this week, and has 26 tackles and an 18.1% tackle rate over his last 3 games. Ventrell Miller had 6 tackles and a 14% tackle rate and played 75% of…"
+      "notes": "W10: Foyesade Oluokun is a green dot, so of course he stays on the field. He had 10 tackles and a 17.5% tackle rate this week, and has 26 tackles and an 18.1% tackle rate over his last 3 games. Ventrell Miller had 6 tackles and a 14% tackle rate and played 75% of\u2026"
     },
     {
       "nflTeam": "KC",
       "greenDot": "Nick Bolton",
-      "notes": "W10: Nick Bolton had the green dot and played 92% of the snaps. He had 9 tackles and a 14.8% tackle rate this week, and 41 tackles and a 16.9% tackle rate over his last 4 games. Drue Tranquill played 73% of the snaps and had 9 tackles and an 18.8% tackle rate this…"
+      "notes": "W10: Nick Bolton had the green dot and played 92% of the snaps. He had 9 tackles and a 14.8% tackle rate this week, and 41 tackles and a 16.9% tackle rate over his last 4 games. Drue Tranquill played 73% of the snaps and had 9 tackles and an 18.8% tackle rate this\u2026"
     },
     {
       "nflTeam": "LAC",
@@ -450,42 +463,42 @@
     {
       "nflTeam": "LAR",
       "greenDot": "Quentin Lake",
-      "notes": "W10: The Rams defense limited Arizona to just 34 plays, and there was a rotation at linebacker. Omar Speights played against 13 personnel and in base, Shaun Dolac saw dime and 11 personnel, and Dolac saw more dime than Landman. Nate Landman led the group with 20…"
+      "notes": "W10: The Rams defense limited Arizona to just 34 plays, and there was a rotation at linebacker. Omar Speights played against 13 personnel and in base, Shaun Dolac saw dime and 11 personnel, and Dolac saw more dime than Landman. Nate Landman led the group with 20\u2026"
     },
     {
       "nflTeam": "LV",
       "greenDot": "Nakobe Dean",
-      "notes": "W10: Nakobe Dean had the green dot and Quay Walker shares the middle with him, and both had a three-down role. Dean had 8 tackles this week, and 50 tackles and a 19.8% tackle rate over his last 4 games. Walker had 8 tackles this week and 40 tackles and a 16.3%…"
+      "notes": "W10: Nakobe Dean had the green dot and Quay Walker shares the middle with him, and both had a three-down role. Dean had 8 tackles this week, and 50 tackles and a 19.8% tackle rate over his last 4 games. Walker had 8 tackles this week and 40 tackles and a 16.3%\u2026"
     },
     {
       "nflTeam": "MIA",
       "greenDot": "Jacob Rodriguez",
-      "notes": "W10: Unfortunately, it was one of those games for Jacob Rodriguez. Jordyn Brooks got to the ball before Rodriguez, and Rodriguez had 1 tackle this week and a 1.8% tackle rate. Both were on the field for 100% of the snaps. Brooks had 9 tackles and a 15.8% tackle…"
+      "notes": "W10: Unfortunately, it was one of those games for Jacob Rodriguez. Jordyn Brooks got to the ball before Rodriguez, and Rodriguez had 1 tackle this week and a 1.8% tackle rate. Both were on the field for 100% of the snaps. Brooks had 9 tackles and a 15.8% tackle\u2026"
     },
     {
       "nflTeam": "MIN",
       "greenDot": "Eric Wilson",
-      "notes": "W10: Blake Cashman was inactive with a concussion, and Eric Wilson wore the green dot. Wilson was on the field for 100% of the snaps and had 7 tackles and a 13% tackle rate this week, along with 2 TFLs. Over his last 4 games he had 31 tackles and a 12.4% tackle…"
+      "notes": "W10: Blake Cashman was inactive with a concussion, and Eric Wilson wore the green dot. Wilson was on the field for 100% of the snaps and had 7 tackles and a 13% tackle rate this week, along with 2 TFLs. Over his last 4 games he had 31 tackles and a 12.4% tackle\u2026"
     },
     {
       "nflTeam": "NE",
       "greenDot": "Robert Spillane",
-      "notes": "W10: (Robert Spillane (Darius Muasau wore it when he left)) Robert Spillane had an illness in the third quarter and left the game with 8:28 left in the quarter. Darius Muasau came on in relief and wore the green dot. This shouldn’t be anything long-term, and the Patriots are on bye in Week 11. Spill"
+      "notes": "W10: (Robert Spillane (Darius Muasau wore it when he left)) Robert Spillane had an illness in the third quarter and left the game with 8:28 left in the quarter. Darius Muasau came on in relief and wore the green dot. This shouldn\u2019t be anything long-term, and the Patriots are on bye in Week 11. Spill"
     },
     {
       "nflTeam": "NO",
       "greenDot": "Kaden Elliss",
-      "notes": "W10: Pete Werner suffered a hamstring injury, and his last snap came in the second quarter with 13:39 left. Danny Stutsman came on as the LB2. Kaden Elliss had the green dot and was on the field for 100% of the snaps. He had 15 tackles and a 23.1% tackle rate this…"
+      "notes": "W10: Pete Werner suffered a hamstring injury, and his last snap came in the second quarter with 13:39 left. Danny Stutsman came on as the LB2. Kaden Elliss had the green dot and was on the field for 100% of the snaps. He had 15 tackles and a 23.1% tackle rate this\u2026"
     },
     {
       "nflTeam": "NYG",
       "greenDot": "Micah McFadden",
-      "notes": "W10: Micah McFadden had the green dot and Arvell Reese was next to him, and both had a three-down role. McFadden had 10 tackles and a 14.9% tackle rate this week, and 29 tackles and a 15.4% tackle rate over his last 3 games. Reese had 13 tackles and a 19.4% tackle…"
+      "notes": "W10: Micah McFadden had the green dot and Arvell Reese was next to him, and both had a three-down role. McFadden had 10 tackles and a 14.9% tackle rate this week, and 29 tackles and a 15.4% tackle rate over his last 3 games. Reese had 13 tackles and a 19.4% tackle\u2026"
     },
     {
       "nflTeam": "NYJ",
       "greenDot": "Demario Davis",
-      "notes": "W10: Demario Davis had the green dot and played 98% of the snaps. He had 6 tackles and an 11.3% tackle rate this week, and 25 tackles and a 10.4% tackle rate over his last 4 games. Jamien Sherwood played 98% of the snaps, with 9 tackles and a 17% tackle rate this…"
+      "notes": "W10: Demario Davis had the green dot and played 98% of the snaps. He had 6 tackles and an 11.3% tackle rate this week, and 25 tackles and a 10.4% tackle rate over his last 4 games. Jamien Sherwood played 98% of the snaps, with 9 tackles and a 17% tackle rate this\u2026"
     },
     {
       "nflTeam": "PHI",
@@ -495,17 +508,17 @@
     {
       "nflTeam": "PIT",
       "greenDot": "Patrick Queen",
-      "notes": "W10: Patrick Queen had the green dot and was on the field for 100% of the snaps, all 65 of them. He had 14 tackles and a 21.5% tackle rate this week, and 39 tackles and a 15.2% tackle rate over his last 4 games. Pittsburgh was off in Week 9, so that stretch skips…"
+      "notes": "W10: Patrick Queen had the green dot and was on the field for 100% of the snaps, all 65 of them. He had 14 tackles and a 21.5% tackle rate this week, and 39 tackles and a 15.2% tackle rate over his last 4 games. Pittsburgh was off in Week 9, so that stretch skips\u2026"
     },
     {
       "nflTeam": "SEA",
       "greenDot": "Ernest Jones",
-      "notes": "W10: Ernest Jones had the green dot and was on the field for 100% of the snaps. He had 10 tackles and a 16.9% tackle rate this week, and 39 tackles and a 17% tackle rate over his last 4 games. Drake Thomas played just 39 snaps, or 66%. Seattle was in dime on 34%…"
+      "notes": "W10: Ernest Jones had the green dot and was on the field for 100% of the snaps. He had 10 tackles and a 16.9% tackle rate this week, and 39 tackles and a 17% tackle rate over his last 4 games. Drake Thomas played just 39 snaps, or 66%. Seattle was in dime on 34%\u2026"
     },
     {
       "nflTeam": "SF",
       "greenDot": "Fred Warner",
-      "notes": "W10: Fred Warner had the green dot and was on the field for 100% of the snaps. He had 11 tackles and a 14.1% tackle rate this week, and 29 tackles and a 15.4% tackle rate over his last 3 games. Dre Greenlaw played 87% of the snaps and had 8 tackles and an 11.8%…"
+      "notes": "W10: Fred Warner had the green dot and was on the field for 100% of the snaps. He had 11 tackles and a 14.1% tackle rate this week, and 29 tackles and a 15.4% tackle rate over his last 3 games. Dre Greenlaw played 87% of the snaps and had 8 tackles and an 11.8%\u2026"
     },
     {
       "nflTeam": "TB",
@@ -520,7 +533,7 @@
     {
       "nflTeam": "WAS",
       "greenDot": "Frankie Luvu",
-      "notes": "W10: Frankie Luvu had the green dot and Sonny Styles was next to him, and both had a three-down role. Styles had 13 tackles and a 20.3% tackle rate this week, and 34 tackles and a 16.8% tackle rate over his last 3 games. Luvu had 6 tackles and a 9.4% tackle rate…"
+      "notes": "W10: Frankie Luvu had the green dot and Sonny Styles was next to him, and both had a three-down role. Styles had 13 tackles and a 20.3% tackle rate this week, and 34 tackles and a 16.8% tackle rate over his last 3 games. Luvu had 6 tackles and a 9.4% tackle rate\u2026"
     }
   ],
   "boxSafety": [
@@ -542,19 +555,24 @@
   ],
   "news": [
     {
-      "source": "49ers injury report via X",
-      "time": "2026-11-27T14:52:00-08:00",
-      "text": "Purdy ruled OUT vs SEA. https://x.com/i/status/2126449027432480829"
+      "source": "NBC Sports Philadelphia (X)",
+      "time": "2026-11-28T13:15:00-08:00",
+      "text": "Goedert played 9 snaps before leaving with a shoulder injury. https://x.com/i/status/2126786973855523291"
     },
     {
-      "source": "Raiders beat (X)",
-      "time": "2026-11-27T12:36:00-08:00",
-      "text": "Bowers did not practice Fri, questionable for SNF; Kubiak \"we'll see\" on pregame workout. https://x.com/i/status/2126415000151712163"
+      "source": "X injury relay @sagarmoy22",
+      "time": "2026-11-27T20:35:00-08:00",
+      "text": "Bowers (ankle) DNP Fri, questionable vs CLE. https://x.com/i/status/2126535352873808042"
     },
     {
-      "source": "X post citing @DZangaroNBCS / @ReinerOlivia",
-      "time": "2026-11-27T09:04:00-08:00",
-      "text": "Goedert (shoulder) left in a sling. https://x.com/i/status/2126361485118939200"
+      "source": "NY Post (X)",
+      "time": "2026-11-28T09:42:00-08:00",
+      "text": "McCarthy feature on his Giants \"maturity shift\"; no injury news. https://x.com/i/status/2126733444788916667"
+    },
+    {
+      "source": "@fantasycouch (X)",
+      "time": "2026-11-28T13:33:00-08:00",
+      "text": "Purdy (ankle) OUT W12, no surgery; Shanahan hopeful for W13. https://x.com/i/status/2126791641801400401"
     }
   ]
 }
