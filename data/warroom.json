@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sample": false,
-  "asOf": "2026-11-28T15:15:00-08:00",
-  "lastUpdated": "2026-11-28T15:15:00-08:00",
+  "asOf": "2026-11-29T15:20:00-08:00",
+  "lastUpdated": "2026-11-29T15:20:00-08:00",
   "season": 2026,
   "week": 12,
   "opponent": {
@@ -10,11 +10,11 @@
     "name": "Pocket Agents"
   },
   "freshness": {
-    "plan": "2026-11-28T15:15:00-08:00",
-    "roster": "2026-11-28T14:57:00-08:00",
-    "scores": "2026-11-28T14:57:00-08:00",
-    "waivers": "2026-11-28T14:57:00-08:00",
-    "news": "2026-11-28T15:00:00-08:00"
+    "plan": "2026-11-29T15:20:00-08:00",
+    "roster": "2026-11-29T14:57:00-08:00",
+    "scores": "2026-11-29T14:57:00-08:00",
+    "waivers": "2026-11-29T14:57:00-08:00",
+    "news": "2026-11-29T14:55:00-08:00"
   },
   "lockTimes": [
     {
@@ -57,7 +57,7 @@
       "pos": "QB",
       "nflTeam": "NYG",
       "verdict": "START",
-      "reason": "@IND Sun 10:00 AM PT (IND 25th vs QB). 12.33 / 16.0 FP/G (season / last 3), W11 18.0, snaps W11 93% (3-wk 88%).",
+      "reason": "W12 final: 13 pts (Fantrax live, 2:55 PM PT Sun). @IND Sun 10:00 AM PT (IND 25th vs QB). 12.33 / 16.0 FP/G (season / last 3), W11 18.0, snaps W11 93% (3-wk 88%).",
       "injury": "",
       "practice": ""
     },
@@ -67,7 +67,7 @@
       "pos": "RB",
       "nflTeam": "NYJ",
       "verdict": "START",
-      "reason": "@MIA Sun 10 AM PT. Offense matchup unverified. 16.67 / 16.0 FP/G (season / last 3), W11 20.0, snaps W11 63% (3-wk 55%)",
+      "reason": "W12 final: 3 pts (Fantrax live, 2:55 PM PT Sun). @MIA Sun 10 AM PT. Offense matchup unverified. 16.67 / 16.0 FP/G (season / last 3), W11 20.0, snaps W11 63% (3-wk 55%)",
       "injury": "",
       "practice": ""
     },
@@ -77,7 +77,7 @@
       "pos": "WR",
       "nflTeam": "NYG",
       "verdict": "START",
-      "reason": "@IND Sun 10 AM PT. 17.9 / 11.67 FP/G (season / last 3), W11 18.0, snaps W11 76% (3-wk 78%)",
+      "reason": "W12 final: 11 pts (Fantrax live, 2:55 PM PT Sun). @IND Sun 10 AM PT. 17.9 / 11.67 FP/G (season / last 3), W11 18.0, snaps W11 76% (3-wk 78%)",
       "injury": "",
       "practice": ""
     },
@@ -87,7 +87,7 @@
       "pos": "TE",
       "nflTeam": "PHI",
       "verdict": "START",
-      "reason": "Final W12, 2 pts. Played 9 snaps before leaving with a shoulder injury (NBC Sports Philadelphia). W13 status unknown.",
+      "reason": "W12 final: 2 pts (Fantrax live, 2:55 PM PT Sun). Final W12, 2 pts. Played 9 snaps before leaving with a shoulder injury (NBC Sports Philadelphia). W13 status unknown.",
       "injury": "Shoulder (left after 9 snaps)",
       "practice": ""
     },
@@ -97,7 +97,7 @@
       "pos": "WR",
       "nflTeam": "TEN",
       "verdict": "START",
-      "reason": "@JAX; slot + returner. 15.3 / 21.0 FP/G (season / last 3), W11 24.0, snaps W11 78% (3-wk 86%)",
+      "reason": "W12 final: 21 pts (Fantrax live, 2:55 PM PT Sun). @JAX; slot + returner. 15.3 / 21.0 FP/G (season / last 3), W11 24.0, snaps W11 78% (3-wk 86%)",
       "injury": "",
       "practice": ""
     },
@@ -107,7 +107,7 @@
       "pos": "WR",
       "nflTeam": "NYJ",
       "verdict": "START",
-      "reason": "@MIA. 14.7 / 13.0 FP/G (season / last 3), W11 6.0, snaps W11 90% (3-wk 92%)",
+      "reason": "W12 final: 10 pts (Fantrax live, 2:55 PM PT Sun). @MIA. 14.7 / 13.0 FP/G (season / last 3), W11 6.0, snaps W11 90% (3-wk 92%)",
       "injury": "",
       "practice": ""
     },
@@ -116,19 +116,19 @@
       "player": "Zach Charbonnet",
       "pos": "RB",
       "nflTeam": "SEA",
-      "verdict": "SWAP",
-      "reason": "RECOMMENDATION (not done): bench for Bowers before Sun 1:25 PM PT. @SF Sun 1:25 PM PT (SF 6th vs RB). 8.67 / 10.5 FP/G, 64% 3-wk snaps.",
+      "verdict": "START",
+      "reason": "W12 in progress: 6 pts at halftime (Fantrax 2:55 PM PT). RECOMMENDATION (not done): bench for Bowers before Sun 1:25 PM PT. @SF Sun 1:25 PM PT (SF 6th vs RB). 8.67 / 10.5 FP/G, 64% 3-wk snaps.",
       "injury": "",
       "practice": ""
     },
     {
-      "slot": "BN",
+      "slot": "IR",
       "player": "Brock Bowers",
       "pos": "TE",
       "nflTeam": "LV",
-      "verdict": "SWAP",
-      "reason": "@CLE SNF 5:20 PM PT (CLE 22nd vs TE). Q after Fri DNP. Still flex him over Charbonnet before Sun 1:25 PM PT; if inactive (~3:50 PM PT), Coker (MNF). 25.69 / 19.0 FP/G, 60% 3-wk snaps.",
-      "injury": "Q (ankle)",
+      "verdict": "SIT",
+      "reason": "Moved to IR Sat night; LV on bye W13. Flex swap no longer possible (all flex starters locked).",
+      "injury": "Q (ankle), IR slot",
       "practice": "Wed LP, Thu LP, Fri DNP"
     },
     {
@@ -162,6 +162,16 @@
       "practice": ""
     },
     {
+      "slot": "BN",
+      "player": "AJ Barner",
+      "pos": "TE",
+      "nflTeam": "SEA",
+      "verdict": "SIT",
+      "reason": "Claimed Sat 10:30 PM PT (dropped Boutte). W12 bench, SEA @ SF in progress. TE depth behind Goedert (shoulder).",
+      "injury": "",
+      "practice": ""
+    },
+    {
       "slot": "IR",
       "player": "Brock Purdy",
       "pos": "QB",
@@ -170,16 +180,6 @@
       "reason": "Ruled OUT vs SEA (49ers injury report, Fri). Mac Jones starts. Stays on IR; McCarthy is the QB.",
       "injury": "OUT (ankle)",
       "practice": "Wed DNP, Thu DNP, Fri ruled out"
-    },
-    {
-      "slot": "IR",
-      "player": "Kayshon Boutte",
-      "pos": "WR",
-      "nflTeam": "HOU",
-      "verdict": "SIT",
-      "reason": "Added Wed 10:47 AM; IR block per Fantrax page read (unverified). 8.3 / 26.0 FP/G (season / last 3), W11 12.0, snaps W11 52% (3-wk 52%)",
-      "injury": "",
-      "practice": ""
     },
     {
       "slot": "IR",
@@ -197,7 +197,7 @@
       "pos": "DL",
       "nflTeam": "KC",
       "verdict": "START",
-      "reason": "Played Thu @BUF (final); locked for W12. 23.8 / 33.33 FP/G (season / last 3), W11 37.0, snaps W11 61% (3-wk 75%)",
+      "reason": "W12 final: 8 pts (Fantrax live, 2:55 PM PT Sun). Played Thu @BUF (final); locked for W12. 23.8 / 33.33 FP/G (season / last 3), W11 37.0, snaps W11 61% (3-wk 75%)",
       "injury": "",
       "practice": ""
     },
@@ -207,7 +207,7 @@
       "pos": "LB",
       "nflTeam": "SF",
       "verdict": "START",
-      "reason": "vs SEA; green dot (Woellert W11); x1.04. 24.6 / 21.0 FP/G (season / last 3), W11 22.0, snaps W11 90% (3-wk 97%)",
+      "reason": "W12 in progress: 12 pts at halftime (Fantrax 2:55 PM PT). vs SEA; green dot (Woellert W11); x1.04. 24.6 / 21.0 FP/G (season / last 3), W11 22.0, snaps W11 90% (3-wk 97%)",
       "injury": "",
       "practice": ""
     },
@@ -217,7 +217,7 @@
       "pos": "DB",
       "nflTeam": "BAL",
       "verdict": "START",
-      "reason": "@HOU; DB4 weekly. 21.18 / 18.67 FP/G (season / last 3), W11 20.0, snaps W11 97% (3-wk 84%)",
+      "reason": "W12 final: 15 pts (Fantrax live, 2:55 PM PT Sun). @HOU; DB4 weekly. 21.18 / 18.67 FP/G (season / last 3), W11 20.0, snaps W11 97% (3-wk 84%)",
       "injury": "",
       "practice": ""
     },
@@ -227,7 +227,7 @@
       "pos": "DB",
       "nflTeam": "GB",
       "verdict": "START",
-      "reason": "Played Wed @LA (final); locked for W12. DB1 weekly. 23.9 / 18.5 FP/G (season / last 3), 3-wk snaps 98%.",
+      "reason": "W12 final: 20 pts (Fantrax live, 2:55 PM PT Sun). Played Wed @LA (final); locked for W12. DB1 weekly. 23.9 / 18.5 FP/G (season / last 3), 3-wk snaps 98%.",
       "injury": "",
       "practice": ""
     },
@@ -237,7 +237,7 @@
       "pos": "LB",
       "nflTeam": "MIA",
       "verdict": "START",
-      "reason": "vs NYJ; full-time; LB14 weekly. 21.4 / 27.0 FP/G (season / last 3), W11 26.0, snaps W11 97% (3-wk 99%)",
+      "reason": "W12 final: 12 pts (Fantrax live, 2:55 PM PT Sun). vs NYJ; full-time; LB14 weekly. 21.4 / 27.0 FP/G (season / last 3), W11 26.0, snaps W11 97% (3-wk 99%)",
       "injury": "",
       "practice": ""
     },
@@ -247,7 +247,7 @@
       "pos": "LB",
       "nflTeam": "WAS",
       "verdict": "START",
-      "reason": "@ARI; green dot; x1.07; LB7 weekly. 21.12 / 29.0 FP/G (season / last 3), W11 26.0, snaps W11 100% (3-wk 100%)",
+      "reason": "W12 in progress: 6 pts at halftime (Fantrax 2:55 PM PT). @ARI; green dot; x1.07; LB7 weekly. 21.12 / 29.0 FP/G (season / last 3), W11 26.0, snaps W11 100% (3-wk 100%)",
       "injury": "",
       "practice": ""
     },
@@ -257,7 +257,7 @@
       "pos": "DB",
       "nflTeam": "LAR",
       "verdict": "START",
-      "reason": "Played Wed (GB 13 @ LAR 26, final); stayed in the IDP slot, locked for W12. 19.09 / 9.5 FP/G (season / last 3), 3-wk snaps 100%.",
+      "reason": "W12 final: 14 pts (Fantrax live, 2:55 PM PT Sun). Played Wed (GB 13 @ LAR 26, final); stayed in the IDP slot, locked for W12. 19.09 / 9.5 FP/G (season / last 3), 3-wk snaps 100%.",
       "injury": "",
       "practice": ""
     },
@@ -291,9 +291,9 @@
     },
     {
       "player": "Brock Bowers",
-      "tag": "Q (ankle), bench",
+      "tag": "Q (ankle), IR slot",
       "practice": "Wed LP, Thu LP, Fri DNP",
-      "note": "Downgraded Fri. Recommendation (needs your yes): flex over Charbonnet before Sun 1:25 PM PT; Coker (MNF) fallback if inactive ~3:50 PM PT."
+      "note": "Moved bench -> IR Sat night. LV bye W13. No W12 flex path left."
     },
     {
       "player": "Dallas Goedert",
@@ -315,45 +315,38 @@
     },
     {
       "week": 13,
-      "players": []
+      "players": [
+        "Breece Hall",
+        "Garrett Wilson",
+        "Kyle Hamilton",
+        "Trenton Simpson",
+        "Brock Bowers"
+      ]
     }
   ],
   "waivers": [
     {
       "rank": 1,
-      "player": "Justin Walley",
-      "pos": "DB",
-      "nflTeam": "IND",
-      "why": "ROS: every-down DB (86% 3-wk snaps), vs NYG Sun (28th vs DB). DB depth for W13, when Hamilton (BAL) is on bye.",
-      "stats": "15.89 / 23.5 FP/G (season / last 3), W11 14.0, snaps W11 94% (3-wk 86%)",
+      "player": "D.J. Wonnum",
+      "pos": "DL",
+      "nflTeam": "DET",
+      "why": "ROS: DL2 depth behind Karlaftis; 73% 3-wk snaps, 27.5 last-3 FP/G. W13 matchup unverified. Claims Wed Dec 2 9:00 AM PT.",
+      "stats": "15.44 / 27.5 FP/G (season / last 3), W11 29, snaps 3-wk 73%",
       "faabMin": 0,
       "faabMax": 2,
       "bid": 1,
       "drop": "Josh Downs",
-      "tag": "LIKE"
-    },
-    {
-      "rank": 2,
-      "player": "Jaelan Phillips",
-      "pos": "DL",
-      "nflTeam": "CAR",
-      "why": "ROS: on waivers through Sat. 86% 3-wk snaps; @TB MNF. DL depth behind Karlaftis only.",
-      "stats": "11.57 / 20.0 FP/G (season / last 3), W11 6.0, snaps W11 85% (3-wk 86%)",
-      "faabMin": 0,
-      "faabMax": 1,
-      "bid": 0,
-      "drop": "Josh Downs",
       "tag": "DART"
     },
     {
-      "rank": 3,
-      "player": "Jadeveon Clowney",
-      "pos": "DL",
-      "nflTeam": "HOU",
-      "why": "ROS: free agent now. 63% 3-wk snaps; vs BAL Sun 10 AM PT. DL depth only.",
-      "stats": "12.88 / 21.33 FP/G (season / last 3), W11 22.0, snaps W11 80% (3-wk 63%)",
+      "rank": 2,
+      "player": "Jeremy Reaves",
+      "pos": "DB",
+      "nflTeam": "WAS",
+      "why": "ROS: every-down box S (81% 3-wk snaps). Only if Bill wants DB depth beyond Gray covering Hamilton W13 bye.",
+      "stats": "16.2 / 19.67 FP/G, W11 22, snaps 3-wk 81%",
       "faabMin": 0,
-      "faabMax": 0,
+      "faabMax": 1,
       "bid": 0,
       "drop": "Josh Downs",
       "tag": "DART"
@@ -555,24 +548,24 @@
   ],
   "news": [
     {
-      "source": "NBC Sports Philadelphia (X)",
-      "time": "2026-11-28T13:15:00-08:00",
-      "text": "Goedert played 9 snaps before leaving with a shoulder injury. https://x.com/i/status/2126786973855523291"
+      "source": "Fantrax live scoring",
+      "time": "2026-11-29T14:55:00-08:00",
+      "text": "W12: Eddies 153, Pocket 121.5 (proj 174.6 vs 185.0, Pocket 65%). Pocket still has McMillan + Trotter on MNF."
     },
     {
-      "source": "X injury relay @sagarmoy22",
-      "time": "2026-11-27T20:35:00-08:00",
-      "text": "Bowers (ankle) DNP Fri, questionable vs CLE. https://x.com/i/status/2126535352873808042"
+      "source": "Fantrax roster/players export",
+      "time": "2026-11-29T14:57:00-08:00",
+      "text": "Correction: Justin Walley (IND) is on bye W13 with BAL/LV/NYJ, so he is not Hamilton bye cover. Gray covers IDP flex."
     },
     {
-      "source": "NY Post (X)",
-      "time": "2026-11-28T09:42:00-08:00",
-      "text": "McCarthy feature on his Giants \"maturity shift\"; no injury news. https://x.com/i/status/2126733444788916667"
+      "source": "@nflrums (X)",
+      "time": "2026-11-28T21:26:58-08:00",
+      "text": "Raiders signed TE Carter Runyon to 53; Bowers (ankle) still questionable. https://x.com/i/status/2126910770386440262"
     },
     {
-      "source": "@fantasycouch (X)",
-      "time": "2026-11-28T13:33:00-08:00",
-      "text": "Purdy (ankle) OUT W12, no surgery; Shanahan hopeful for W13. https://x.com/i/status/2126791641801400401"
+      "source": "@Mike_Woellert (X)",
+      "time": "2026-11-29T12:01:15-08:00",
+      "text": "Greenlaw active for SF. https://x.com/i/status/2127130792048398648"
     }
   ]
 }
