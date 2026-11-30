@@ -1,283 +1,284 @@
 {
- "asOf": "2026-11-24T07:50:00-08:00",
- "week": 11,
- "source": "Mike Woellert",
- "sourceUrl": "https://mikewoellert.substack.com/p/week-11-green-dot-and-full-time-linebackers",
- "teams": [
-  {
-   "team": "ARI",
-   "greenDot": "Mack Wilson",
-   "fullTime": [
-    "Mack Wilson"
-   ],
-   "notes": "W11: Mack Wilson wore the dot per Woellert W11."
-  },
-  {
-   "team": "ATL",
-   "greenDot": "Kendal Daniels",
-   "fullTime": [
-    "Kendal Daniels"
-   ],
-   "notes": "W11 bye; W10 dot carried. W10: Divine Deablo was inactive with his arm injury, and Kendal Daniels wore the green dot and was on the field for 100% of the snaps. Daniels had 8 tackles this week, and 40 tackles and a 16.9% tackl"
-  },
-  {
-   "team": "BAL",
-   "greenDot": "Roquan Smith",
-   "fullTime": [
-    "Roquan Smith",
-    "Trenton Simpson"
-   ],
-   "notes": "W11: Roquan Smith wore the dot per Woellert W11."
-  },
-  {
-   "team": "BUF",
-   "greenDot": null,
-   "fullTime": [],
-   "notes": "W11: no clear dot; rotation of Shaq Thompson 56%, Elarms-Orr 53%, Terrel Bernard 51%. No clear add."
-  },
-  {
-   "team": "CAR",
-   "greenDot": "Devin Lloyd",
-   "fullTime": [
-    "Devin Lloyd",
-    "Tyrel Dodson"
-   ],
-   "notes": "W11: Devin Lloyd wore the dot per Woellert W11."
-  },
-  {
-   "team": "CHI",
-   "greenDot": "T.J. Edwards",
-   "fullTime": [
-    "T.J. Edwards",
-    "Devin Bush"
-   ],
-   "notes": "W11: T.J. Edwards wore the dot per Woellert W11."
-  },
-  {
-   "team": "CIN",
-   "greenDot": "Barrett Carter",
-   "fullTime": [
-    "Barrett Carter"
-   ],
-   "notes": "W11: Barrett Carter wore the dot per Woellert W11."
-  },
-  {
-   "team": "CLE",
-   "greenDot": "Carson Schwesinger",
-   "fullTime": [
-    "Carson Schwesinger",
-    "Quincy Williams"
-   ],
-   "notes": "W11 bye; W10 dot carried. W10: Carson Schwesinger had the green dot and a three-down role. He had 13 tackles this week and a 20.6% tackle rate. Schwesinger has 46 tackles and an 18% tackle rate over his last 4 games. Quincy Wi"
-  },
-  {
-   "team": "DAL",
-   "greenDot": "Shemar James",
-   "fullTime": [
-    "Shemar James",
-    "Dee Winters"
-   ],
-   "notes": "W11: Shemar James wore the dot per Woellert W11."
-  },
-  {
-   "team": "DEN",
-   "greenDot": "Alex Singleton",
-   "fullTime": [
-    "Alex Singleton",
-    "Justin Strnad"
-   ],
-   "notes": "W11: Alex Singleton wore the dot per Woellert W11."
-  },
-  {
-   "team": "DET",
-   "greenDot": "Chuck Clark",
-   "fullTime": [
-    "Derrick Barnes",
-    "Malcolm Rodriguez"
-   ],
-   "notes": "W11: Chuck Clark wore the dot per Woellert W11."
-  },
-  {
-   "team": "GB",
-   "greenDot": "Isaiah McDuffie",
-   "fullTime": [
-    "Isaiah McDuffie",
-    "Nick Niemann"
-   ],
-   "notes": "W11 bye; W10 dot carried. W10: Zaire Franklin was inactive, and Isaiah McDuffie wore the green dot and played 98% of the snaps. He had 9 tackles this week and a 14.1% tackle rate, and 39 tackles and a 15% tackle rate over his "
-  },
-  {
-   "team": "HOU",
-   "greenDot": "Henry To’oTo’o",
-   "fullTime": [
-    "Henry To’oTo’o",
-    "Henry To'oTo'o"
-   ],
-   "notes": "W11: Henry To’oTo’o wore the dot per Woellert W11."
-  },
-  {
-   "team": "IND",
-   "greenDot": "C.J. Allen",
-   "fullTime": [
-    "C.J. Allen"
-   ],
-   "notes": "W11: C.J. Allen wore the dot per Woellert W11."
-  },
-  {
-   "team": "JAX",
-   "greenDot": "Foyesade Oluokun",
-   "fullTime": [
-    "Foyesade Oluokun"
-   ],
-   "notes": "W11: Foyesade Oluokun wore the dot per Woellert W11."
-  },
-  {
-   "team": "KC",
-   "greenDot": "Nick Bolton",
-   "fullTime": [
-    "Nick Bolton",
-    "Drue Tranquill"
-   ],
-   "notes": "W11: Bolton (shin) played every snap until Q3 in a blowout, then exited as apparent precaution; Cochrane usage was garbage time. Bolton dot kept."
-  },
-  {
-   "team": "LAC",
-   "greenDot": "Marlowe Wax",
-   "fullTime": [
-    "Daiyan Henley"
-   ],
-   "notes": "W11: Marlowe Wax and Troy Dye shared the dot (volatile); Wax 63% snaps."
-  },
-  {
-   "team": "LAR",
-   "greenDot": "Quentin Lake",
-   "fullTime": [
-    "Quentin Lake"
-   ],
-   "notes": "W11 bye; W10 dot carried. W10: The Rams defense limited Arizona to just 34 plays, and there was a rotation at linebacker. Omar Speights played against 13 personnel and in base, Shaun Dolac saw dime and 11 personnel, and Dolac "
-  },
-  {
-   "team": "LV",
-   "greenDot": "Nakobe Dean",
-   "fullTime": [
-    "Nakobe Dean",
-    "Quay Walker"
-   ],
-   "notes": "W11: Nakobe Dean wore the dot per Woellert W11."
-  },
-  {
-   "team": "MIA",
-   "greenDot": "Jacob Rodriguez",
-   "fullTime": [
-    "Jacob Rodriguez",
-    "Jordyn Brooks"
-   ],
-   "notes": "W11: Jacob Rodriguez wore the dot per Woellert W11."
-  },
-  {
-   "team": "MIN",
-   "greenDot": "Blake Cashman",
-   "fullTime": [
-    "Blake Cashman"
-   ],
-   "notes": "W11: Blake Cashman back from injury and wore the dot, 92.5% snaps, 9 tkl. Eric Wilson fell to 67.9% (not an add)."
-  },
-  {
-   "team": "NE",
-   "greenDot": "Robert Spillane",
-   "fullTime": [
-    "Robert Spillane",
-    "Christian Elliss"
-   ],
-   "notes": "W11 bye; W10 dot carried. W10: (Robert Spillane (Darius Muasau wore it when he left)) Robert Spillane had an illness in the third quarter and left the game with 8:28 left in the quarter. Darius Muasau came on in relief and wor"
-  },
-  {
-   "team": "NO",
-   "greenDot": "Kaden Elliss",
-   "fullTime": [
-    "Kaden Elliss",
-    "Pete Werner"
-   ],
-   "notes": "W11: Kaden Elliss wore the dot per Woellert W11."
-  },
-  {
-   "team": "NYG",
-   "greenDot": "Micah McFadden",
-   "fullTime": [
-    "Micah McFadden",
-    "Arvell Reese"
-   ],
-   "notes": "W11: Micah McFadden wore the dot per Woellert W11."
-  },
-  {
-   "team": "NYJ",
-   "greenDot": "Demario Davis",
-   "fullTime": [
-    "Demario Davis",
-    "Jamien Sherwood"
-   ],
-   "notes": "W11: Demario Davis wore the dot per Woellert W11."
-  },
-  {
-   "team": "PHI",
-   "greenDot": "Jeremiah Trotter",
-   "fullTime": [
-    "Jeremiah Trotter"
-   ],
-   "notes": "W11: Jeremiah Trotter wore the dot per Woellert W11."
-  },
-  {
-   "team": "PIT",
-   "greenDot": "Patrick Queen",
-   "fullTime": [
-    "Patrick Queen",
-    "Payton Wilson"
-   ],
-   "notes": "W11: Patrick Queen wore the dot per Woellert W11."
-  },
-  {
-   "team": "SEA",
-   "greenDot": "Ernest Jones",
-   "fullTime": [
-    "Ernest Jones"
-   ],
-   "notes": "W11 bye; W10 dot carried. W10: Ernest Jones had the green dot and was on the field for 100% of the snaps. He had 10 tackles and a 16.9% tackle rate this week, and 39 tackles and a 17% tackle rate over his last 4 games. Drake T"
-  },
-  {
-   "team": "SF",
-   "greenDot": "Fred Warner",
-   "fullTime": [
-    "Fred Warner",
-    "Dre Greenlaw"
-   ],
-   "notes": "W11: Fred Warner wore the dot per Woellert W11."
-  },
-  {
-   "team": "TB",
-   "greenDot": "Alex Anzalone",
-   "fullTime": [
-    "Alex Anzalone",
-    "Josiah Trotter"
-   ],
-   "notes": "W11: Alex Anzalone wore the dot per Woellert W11."
-  },
-  {
-   "team": "TEN",
-   "greenDot": "Anthony Hill Jr.",
-   "fullTime": [
-    "Anthony Hill Jr.",
-    "Cedric Gray"
-   ],
-   "notes": "W11: Anthony Hill Jr. wore the dot per Woellert W11."
-  },
-  {
-   "team": "WAS",
-   "greenDot": "Frankie Luvu",
-   "fullTime": [
-    "Frankie Luvu",
-    "Sonny Styles"
-   ],
-   "notes": "W11: Frankie Luvu wore the dot per Woellert W11."
-  }
- ]
+  "asOf": "2026-11-30T07:43:00-08:00",
+  "week": 12,
+  "source": "Mike Woellert",
+  "sourceUrl": "https://mikewoellert.substack.com/p/week-12-green-dot-and-full-time-linebackers",
+  "teams": [
+    {
+      "team": "ARI",
+      "greenDot": "Mack Wilson",
+      "fullTime": [
+        "Mack Wilson"
+      ],
+      "notes": "W12: Mack Wilson is the green dot. He had 5 tackles and an 8.3% tackle rate this week, and 29 tackles and a 10.9% tackle rate over his last 4 games.  Jack Gibbens held the LB2 role again. He played 45 of 61 snaps (73.8%), the same share as the 73.6% he played in We"
+    },
+    {
+      "team": "ATL",
+      "greenDot": "Kendal Daniels",
+      "fullTime": [
+        "Kendal Daniels"
+      ],
+      "notes": "W12: There’s a new green dot in Atlanta, and it’s Kendal Daniels. He played every snap (57 of 57) and had 6 tackles and a 10.5% tackle rate, and 35 tackles and a 15.4% tackle rate over his last 4 games. The other two linebackers rotated by situation.  Divine Deablo"
+    },
+    {
+      "team": "BAL",
+      "greenDot": "Roquan Smith",
+      "fullTime": [
+        "Roquan Smith",
+        "Trenton Simpson"
+      ],
+      "notes": "W12: Roquan Smith is the green dot. He played all 76 snaps and had 9 tackles and an 11.8% tackle rate, and 34 tackles and a 13.5% tackle rate over his last 4 games.  Trenton Simpson played 61 of 76 snaps (80.3%), down from 85.3% in Week 11, and had 6 tackles and a "
+    },
+    {
+      "team": "BUF",
+      "greenDot": "Terrel Bernard",
+      "fullTime": [
+        "Terrel Bernard"
+      ],
+      "notes": "W12: Terrel Bernard and Kaleb Elarms-Orr are the green dots, but Bernard outsnapped Orr by a wide margin.  Bernard played 43 of 50 snaps (86%), up from 50.9% in Week 11. He played 29 of 35 nickel snaps, 8 of 9 dime snaps and all 14 two-minute snaps. He had 6 tackle"
+    },
+    {
+      "team": "CAR",
+      "greenDot": "Devin Lloyd",
+      "fullTime": [
+        "Devin Lloyd",
+        "Tyrel Dodson"
+      ],
+      "notes": "W12: not in Woellert W12 piece (MNF CAR@TB / bye); W11 carried. W11: Devin Lloyd wore the dot per Woellert W11."
+    },
+    {
+      "team": "CHI",
+      "greenDot": "T.J. Edwards",
+      "fullTime": [
+        "T.J. Edwards",
+        "Devin Bush"
+      ],
+      "notes": "W12: T.J. Edwards is the green dot. He played every snap and had 6 tackles and an 8.8% tackle rate, and has 16 tackles and a 6.1% tackle rate over his last 4 games (not great, Bob).  Devin Bush was on the field for 67 of 68 snaps (98.5%). He had 4 tackles and a 6% "
+    },
+    {
+      "team": "CIN",
+      "greenDot": "Barrett Carter",
+      "fullTime": [
+        "Barrett Carter"
+      ],
+      "notes": "W12: Barrett Carter is the green dot. He played all 68 snaps and had 5 tackles and a 7.4% tackle rate, and 31 tackles and a 12.7% tackle rate over his last 4 games.  Demetrius Knight played 53 of 68 snaps (77.9%), down from 87.5% in Week 11. He had 6 tackles and an"
+    },
+    {
+      "team": "CLE",
+      "greenDot": "Carson Schwesinger",
+      "fullTime": [
+        "Carson Schwesinger",
+        "Quincy Williams"
+      ],
+      "notes": "W12: Carson Schwesinger is the green dot. He played every snap (54 of 54) and had 14 tackles and a 25.9% tackle rate, and 52 tackles and a 21.1% tackle rate over his last 4 games.  Quincy Williams played every snap too, up from 92.1% in Week 10 after Cleveland was "
+    },
+    {
+      "team": "DAL",
+      "greenDot": "Shemar James",
+      "fullTime": [
+        "Shemar James",
+        "Dee Winters"
+      ],
+      "notes": "W12: Shemar James is the green dot in Mike Pettine’s defense. He played all 56 snaps and had 4 tackles and a 7.1% tackle rate, and 20 tackles and an 8.7% tackle rate over his last 4 games.  Barham moved to the edge and was a healthy scratch, so he’s out of favor wi"
+    },
+    {
+      "team": "DEN",
+      "greenDot": "Alex Singleton",
+      "fullTime": [
+        "Alex Singleton",
+        "Justin Strnad"
+      ],
+      "notes": "W12: Alex Singleton is the green dot. He played every snap and had 13 tackles and a 27.7% tackle rate, and 44 tackles and an 18.2% tackle rate over his last 4 games.  Justin Strnad saw an increase in usage this week. He played 44 of 47 snaps (93.6%), up from 72.7% "
+    },
+    {
+      "team": "DET",
+      "greenDot": "Malcolm Rodriguez",
+      "fullTime": [
+        "Derrick Barnes",
+        "Malcolm Rodriguez"
+      ],
+      "notes": "W12: Chuck Clark was the Week 11 dot wearer and was inactive in Week 12. Malcolm Rodriguez wore the dot, got injured, and K.J. Britt took over while he was off the field. Rodriguez came back and took the dot back, so I’m giving it to him.  Rodriguez played 62 of 73"
+    },
+    {
+      "team": "GB",
+      "greenDot": "Isaiah McDuffie",
+      "fullTime": [
+        "Isaiah McDuffie",
+        "Nick Niemann"
+      ],
+      "notes": "W12: Zaire Franklin was inactive yet again, and he’s possibly back in Week 13. Isaiah McDuffie wore the dot, and Ty’Ron Hopper was the LB2. McDuffie played every snap (72 of 72) and had 9 tackles and a 12.7% tackle rate, and 37 tackles and a 14% tackle rate over hi"
+    },
+    {
+      "team": "HOU",
+      "greenDot": "Henry To’oTo’o",
+      "fullTime": [
+        "Henry To’oTo’o",
+        "Henry To'oTo'o"
+      ],
+      "notes": "W12: Henry To’oTo’o is the green dot. He played every snap and had 4 tackles and a 6.6% tackle rate, and 22 tackles and a 9.1% tackle rate over his last 4 games.  Jake Hansen left with a back injury early in the second quarter after 17 snaps (27.9%), down from 64.6"
+    },
+    {
+      "team": "IND",
+      "greenDot": "C.J. Allen",
+      "fullTime": [
+        "C.J. Allen"
+      ],
+      "notes": "W12: C.J. Allen is the green dot. He played every snap and had 8 tackles and a 14.8% tackle rate, and 43 tackles and a 17% tackle rate over his last 4 games.  Bryce Boettcher played 46 of 54 snaps (85.2%) and had 10 tackles and a 21.7% tackle rate. He played all 19"
+    },
+    {
+      "team": "JAX",
+      "greenDot": "Foyesade Oluokun",
+      "fullTime": [
+        "Foyesade Oluokun"
+      ],
+      "notes": "W12: Foyesade Oluokun is the green dot. He played 67 of 68 snaps and had 7 tackles and a 10.4% tackle rate, and 33 tackles and a 14.2% tackle rate over his last 4 games.  Ventrell Miller saw an increase in usage this week. He played 54 of 68 snaps (79.4%), up from "
+    },
+    {
+      "team": "KC",
+      "greenDot": "Nick Bolton",
+      "fullTime": [
+        "Nick Bolton",
+        "Drue Tranquill"
+      ],
+      "notes": "W12: Nick Bolton is the green dot, and the shin injury didn’t keep him off the field. He played all 66 snaps after 69.1% in Week 11 (game script) and had 14 tackles and a 21.2% tackle rate. He has 40 tackles and an 18.1% tackle rate over his last 4 games.  Drue Tra"
+    },
+    {
+      "team": "LAC",
+      "greenDot": "Marlowe Wax",
+      "fullTime": [
+        "Daiyan Henley"
+      ],
+      "notes": "W12: Daiyan Henley was inactive again, and this LB situation is volatile. Troy Dye started and had the dot, then Marlowe Wax got the dot the next series, however, Dye outsnapped Dye. Neither is a clear dot wearer. Here’s how the snaps broke down.  - Del’Shawn Phill"
+    },
+    {
+      "team": "LAR",
+      "greenDot": "Quentin Lake",
+      "fullTime": [
+        "Quentin Lake"
+      ],
+      "notes": "W12: Quentin Lake was the green dot once again. The Rams only played 44 defensive snaps against Green Bay.  Los Angeles was in dime on 68.2% of its snaps (30 of 44), up from 41.2% in Week 10. Base was 15.9% and nickel was 11.4%. Green Bay’s offense used 11 personne"
+    },
+    {
+      "team": "LV",
+      "greenDot": "Nakobe Dean",
+      "fullTime": [
+        "Nakobe Dean",
+        "Quay Walker"
+      ],
+      "notes": "W12: Nakobe Dean is the green dot. He played every snap (62 of 62) and had 10 tackles and a 16.1% tackle rate, and 48 tackles and an 18.8% tackle rate over his last 4 games.  Quay Walker played every snap too and had 7 tackles and an 11.3% tackle rate, and 37 tackl"
+    },
+    {
+      "team": "MIA",
+      "greenDot": "Jacob Rodriguez",
+      "fullTime": [
+        "Jacob Rodriguez",
+        "Jordyn Brooks"
+      ],
+      "notes": "W12: Jacob Rodriguez is the green dot. He played all 53 snaps and had 10 tackles and an 18.9% tackle rate, and 34 tackles and a 14.1% tackle rate over his last 4 games.  Jordyn Brooks played every snap too, up from 96.1% in Week 11. He had 6 tackles and an 11.3% ta"
+    },
+    {
+      "team": "MIN",
+      "greenDot": "Eric Wilson",
+      "fullTime": [
+        "Blake Cashman"
+      ],
+      "notes": "W12: Blake Cashman was inactive and Eric Wilson wore the dot. Wilson and Ivan Pace each played all 62 snaps. Wilson had 9 tackles and a 14.5% tackle rate, and 26 tackles and an 11.5% tackle rate over his last 4 games. Pace went from 34% of the snaps in Week 11 to 1"
+    },
+    {
+      "team": "NE",
+      "greenDot": "Robert Spillane",
+      "fullTime": [
+        "Robert Spillane",
+        "Christian Elliss"
+      ],
+      "notes": "W12: Robert Spillane is the green dot. He played 62 of 69 snaps (89.9%), up from 70.6% in Week 10, and had 6 tackles and a 9.7% tackle rate. He has 20 tackles and an 8.7% tackle rate over his last 4 games.  Christian Elliss played the same 62 snaps and had 7 tackle"
+    },
+    {
+      "team": "NO",
+      "greenDot": "Kaden Elliss",
+      "fullTime": [
+        "Kaden Elliss",
+        "Pete Werner"
+      ],
+      "notes": "W12: Kaden Elliss is the green dot. He played all 55 snaps and had 6 tackles and a 10.9% tackle rate, and 37 tackles and a 14.9% tackle rate over his last 4 games.  Pete Werner returned but was eased in. He played 31 snaps (56.4%), up from 29.2% in Week 10, and had"
+    },
+    {
+      "team": "NYG",
+      "greenDot": "Micah McFadden",
+      "fullTime": [
+        "Micah McFadden",
+        "Arvell Reese"
+      ],
+      "notes": "W12: Micah McFadden is the green dot. He played every snap and had 11 tackles and an 18.3% tackle rate, and 36 tackles and a 13.8% tackle rate over his last 4 games.  Arvell Reese played every snap too and had 7 tackles and an 11.7% tackle rate, and 39 tackles and "
+    },
+    {
+      "team": "NYJ",
+      "greenDot": "Jamien Sherwood",
+      "fullTime": [
+        "Jamien Sherwood"
+      ],
+      "notes": "W12: Jamien Sherwood is the new green dot, and he wore it for most of the game. He played 50 of 67 snaps (74.6%), down from 98.2% in Week 11, because he suffered a foot injury and missed some snaps. He had 5 tackles and a 10% tackle rate, and has 34 tackles and a 1"
+    },
+    {
+      "team": "PHI",
+      "greenDot": "Jeremiah Trotter",
+      "fullTime": [
+        "Jeremiah Trotter"
+      ],
+      "notes": "W12: Jeremiah Trotter is the green dot. He played every snap and had 12 tackles and a 17.6% tackle rate, and 45 tackles and an 18% tackle rate over his last 4 games.  Jihaad Campbell played 64 of 68 snaps (94.1%), up from 82.6% in Week 11, and had 8 tackles and a 1"
+    },
+    {
+      "team": "PIT",
+      "greenDot": "Patrick Queen",
+      "fullTime": [
+        "Patrick Queen",
+        "Payton Wilson"
+      ],
+      "notes": "W12: Patrick Queen is the green dot. He played every snap and had 5 tackles and a 7.2% tackle rate, and 35 tackles and a 14.3% tackle rate over his last 4 games.  Payton Wilson played 64 of 69 snaps (92.8%), up from 84% in Week 11, and had 8 tackles and a 12.5% tac"
+    },
+    {
+      "team": "SEA",
+      "greenDot": "Ernest Jones",
+      "fullTime": [
+        "Ernest Jones"
+      ],
+      "notes": "W12: Ernest Jones is the green dot. He played all 63 snaps and had 10 tackles and a 15.9% tackle rate, and has 40 tackles and a 16.5% tackle rate over his last 4 games.  Drake Thomas played 47 of 63 snaps (74.6%), up from 66.1% in Week 10, and had 4 tackles and an "
+    },
+    {
+      "team": "SF",
+      "greenDot": "Fred Warner",
+      "fullTime": [
+        "Fred Warner",
+        "Dre Greenlaw"
+      ],
+      "notes": "W12: Fred Warner is the green dot. He played every snap and had 9 tackles and a 14.5% tackle rate, and 33 tackles and a 13.5% tackle rate over his last 4 games.  Dre Greenlaw played 51 of 62 snaps (82.3%), down from 87.2% in Week 11, and had 7 tackles and a 13.7% t"
+    },
+    {
+      "team": "TB",
+      "greenDot": "Alex Anzalone",
+      "fullTime": [
+        "Alex Anzalone",
+        "Josiah Trotter"
+      ],
+      "notes": "W12: not in Woellert W12 piece (MNF CAR@TB / bye); W11 carried. W11: Alex Anzalone wore the dot per Woellert W11."
+    },
+    {
+      "team": "TEN",
+      "greenDot": "Anthony Hill Jr.",
+      "fullTime": [
+        "Anthony Hill Jr.",
+        "Cedric Gray"
+      ],
+      "notes": "W12: Anthony Hill is the green dot. He played 48 of 56 snaps (85.7%), down from 100% in Week 11, and had 11 tackles and a 22.9% tackle rate. He had 43 tackles and a 17.5% tackle rate over his last 4 games. Hill sat for 8 snaps in the second quarter, and Dorian Maus"
+    },
+    {
+      "team": "WAS",
+      "greenDot": "Frankie Luvu",
+      "fullTime": [
+        "Frankie Luvu",
+        "Sonny Styles"
+      ],
+      "notes": "W12: Frankie Luvu is the green dot. He played 56 of 62 snaps (90.3%), down from 100% in Week 11, and had 5 tackles and an 8.9% tackle rate. He had 38 tackles and a 15.2% tackle rate over his last 4 games.  Sonny Styles played 56 snaps too (90.3%) and had 4 tackles "
+    }
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sample": false,
-  "asOf": "2026-11-29T15:20:00-08:00",
-  "lastUpdated": "2026-11-29T15:20:00-08:00",
+  "asOf": "2026-11-30T15:25:00-08:00",
+  "lastUpdated": "2026-11-30T15:25:00-08:00",
   "season": 2026,
   "week": 12,
   "opponent": {
@@ -10,44 +10,40 @@
     "name": "Pocket Agents"
   },
   "freshness": {
-    "plan": "2026-11-29T15:20:00-08:00",
-    "roster": "2026-11-29T14:57:00-08:00",
-    "scores": "2026-11-29T14:57:00-08:00",
-    "waivers": "2026-11-29T14:57:00-08:00",
-    "news": "2026-11-29T14:55:00-08:00"
+    "plan": "2026-11-30T15:25:00-08:00",
+    "roster": "2026-11-30T15:00:00-08:00",
+    "scores": "2026-11-30T15:00:00-08:00",
+    "waivers": "2026-11-30T15:00:00-08:00",
+    "news": "2026-11-30T14:58:00-08:00"
   },
   "lockTimes": [
     {
-      "label": "Wed GB @ LA 5:00 PM PT (Lake, E. Williams)",
-      "at": "2026-11-25T17:00:00-08:00"
-    },
-    {
-      "label": "Thu PHI @ DAL 1:30 PM PT (Goedert)",
-      "at": "2026-11-26T13:30:00-08:00"
-    },
-    {
-      "label": "Thu KC @ BUF 5:20 PM PT (Karlaftis, Downs)",
-      "at": "2026-11-26T17:20:00-08:00"
-    },
-    {
-      "label": "Sun 10:00 AM PT (McCarthy, Hall, Nabers, Dike, G. Wilson, Hamilton, Simpson, Gray, Brooks, Boutte)",
-      "at": "2026-11-29T10:00:00-08:00"
-    },
-    {
-      "label": "Sun 1:25 PM PT SEA @ SF and WAS @ ARI (Purdy, Warner, Charbonnet, Luvu)",
-      "at": "2026-11-29T13:25:00-08:00"
-    },
-    {
-      "label": "SNF LV @ CLE 5:20 PM PT (Bowers, Sampson; inactives ~3:50 PM PT)",
-      "at": "2026-11-29T17:20:00-08:00"
-    },
-    {
-      "label": "MNF CAR @ TB 5:15 PM PT (Coker)",
+      "label": "Mon CAR @ TB 5:15 PM PT (Coker, bench only)",
       "at": "2026-11-30T17:15:00-08:00"
     },
     {
-      "label": "W13 claims process Wed Dec 2 9:00 AM PT",
+      "label": "Wed Dec 2 9:00 AM PT waiver claims process",
       "at": "2026-12-02T09:00:00-08:00"
+    },
+    {
+      "label": "W13 Thu KC @ LA 5:15 PM PT (Karlaftis, Lake, Downs)",
+      "at": "2026-12-03T17:15:00-08:00"
+    },
+    {
+      "label": "W13 Sun 10:00 AM PT early games (McCarthy, Nabers, Warner, Purdy, Sampson, Dike, Gray, Luvu, E. Williams, Stribling)",
+      "at": "2026-12-06T10:00:00-08:00"
+    },
+    {
+      "label": "W13 Sun 1:05 PM PT (Goedert @ARI, Brooks @DEN)",
+      "at": "2026-12-06T13:05:00-08:00"
+    },
+    {
+      "label": "W13 Sun 1:25 PM PT (Coker @MIN)",
+      "at": "2026-12-06T13:25:00-08:00"
+    },
+    {
+      "label": "W13 Mon DAL @ SEA 5:15 PM PT (Charbonnet, Barner)",
+      "at": "2026-12-07T17:15:00-08:00"
     }
   ],
   "lineup": [
@@ -57,7 +53,7 @@
       "pos": "QB",
       "nflTeam": "NYG",
       "verdict": "START",
-      "reason": "W12 final: 13 pts (Fantrax live, 2:55 PM PT Sun). @IND Sun 10:00 AM PT (IND 25th vs QB). 12.33 / 16.0 FP/G (season / last 3), W11 18.0, snaps W11 93% (3-wk 88%).",
+      "reason": "W12 final: 13 pts (Fantrax 3:00 PM PT Mon). 12.43 / 18.0 FP/G (season / last 3), W12 13.0, snaps W12 95% (3-wk 94%).",
       "injury": "",
       "practice": ""
     },
@@ -67,7 +63,7 @@
       "pos": "RB",
       "nflTeam": "NYJ",
       "verdict": "START",
-      "reason": "W12 final: 3 pts (Fantrax live, 2:55 PM PT Sun). @MIA Sun 10 AM PT. Offense matchup unverified. 16.67 / 16.0 FP/G (season / last 3), W11 20.0, snaps W11 63% (3-wk 55%)",
+      "reason": "W12 final: 3 pts (Fantrax 3:00 PM PT Mon). 14.71 / 12.67 FP/G (season / last 3), W12 3.0, snaps W12 35% (3-wk 52%).",
       "injury": "",
       "practice": ""
     },
@@ -77,7 +73,7 @@
       "pos": "WR",
       "nflTeam": "NYG",
       "verdict": "START",
-      "reason": "W12 final: 11 pts (Fantrax live, 2:55 PM PT Sun). @IND Sun 10 AM PT. 17.9 / 11.67 FP/G (season / last 3), W11 18.0, snaps W11 76% (3-wk 78%)",
+      "reason": "W12 final: 11 pts (Fantrax 3:00 PM PT Mon). 17.27 / 12.33 FP/G (season / last 3), W12 11.0, snaps W12 77% (3-wk 78%).",
       "injury": "",
       "practice": ""
     },
@@ -87,7 +83,7 @@
       "pos": "TE",
       "nflTeam": "PHI",
       "verdict": "START",
-      "reason": "W12 final: 2 pts (Fantrax live, 2:55 PM PT Sun). Final W12, 2 pts. Played 9 snaps before leaving with a shoulder injury (NBC Sports Philadelphia). W13 status unknown.",
+      "reason": "W12 final: 2 pts (Fantrax 3:00 PM PT Mon). 11.39 / 3.5 FP/G (season / last 3), W12 2.0, snaps W12 15% (3-wk 52%).",
       "injury": "Shoulder (left after 9 snaps)",
       "practice": ""
     },
@@ -97,7 +93,7 @@
       "pos": "WR",
       "nflTeam": "TEN",
       "verdict": "START",
-      "reason": "W12 final: 21 pts (Fantrax live, 2:55 PM PT Sun). @JAX; slot + returner. 15.3 / 21.0 FP/G (season / last 3), W11 24.0, snaps W11 78% (3-wk 86%)",
+      "reason": "W12 final: 21 pts (Fantrax 3:00 PM PT Mon). 15.82 / 21.0 FP/G (season / last 3), W12 21.0, snaps W12 94% (3-wk 89%).",
       "injury": "",
       "practice": ""
     },
@@ -107,7 +103,7 @@
       "pos": "WR",
       "nflTeam": "NYJ",
       "verdict": "START",
-      "reason": "W12 final: 10 pts (Fantrax live, 2:55 PM PT Sun). @MIA. 14.7 / 13.0 FP/G (season / last 3), W11 6.0, snaps W11 90% (3-wk 92%)",
+      "reason": "W12 final: 10 pts (Fantrax 3:00 PM PT Mon). 14.27 / 12.0 FP/G (season / last 3), W12 10.0, snaps W12 76% (3-wk 87%).",
       "injury": "",
       "practice": ""
     },
@@ -117,7 +113,7 @@
       "pos": "RB",
       "nflTeam": "SEA",
       "verdict": "START",
-      "reason": "W12 in progress: 6 pts at halftime (Fantrax 2:55 PM PT). RECOMMENDATION (not done): bench for Bowers before Sun 1:25 PM PT. @SF Sun 1:25 PM PT (SF 6th vs RB). 8.67 / 10.5 FP/G, 64% 3-wk snaps.",
+      "reason": "W12 final: 11 pts (Fantrax 3:00 PM PT Mon). 9.25 / 11.0 FP/G (season / last 3), W12 11.0, snaps W12 63% (3-wk 68%).",
       "injury": "",
       "practice": ""
     },
@@ -127,7 +123,7 @@
       "pos": "TE",
       "nflTeam": "LV",
       "verdict": "SIT",
-      "reason": "Moved to IR Sat night; LV on bye W13. Flex swap no longer possible (all flex starters locked).",
+      "reason": "Bench/IR W12. 25.69 / 5.0 FP/G (season / last 3), W12 0.0, snaps W12 n/a (3-wk 19%).",
       "injury": "Q (ankle), IR slot",
       "practice": "Wed LP, Thu LP, Fri DNP"
     },
@@ -137,7 +133,7 @@
       "pos": "WR",
       "nflTeam": "CAR",
       "verdict": "SIT",
-      "reason": "@TB MNF 5:15 PM PT; fallback flex only if Bowers is inactive (~3:50 PM PT). 11.78 / 7.0 FP/G (season / last 3), W11 8.0, snaps W11 85% (3-wk 82%)",
+      "reason": "Bench; CAR @ TB MNF 5:15 PM PT (not counted). 11.78 / 4.0 FP/G (season / last 3), W12 0.0, snaps W12 n/a (3-wk 82%).",
       "injury": "",
       "practice": ""
     },
@@ -147,7 +143,7 @@
       "pos": "RB",
       "nflTeam": "CLE",
       "verdict": "SIT",
-      "reason": "vs LV SNF; CLE passing-down back (RotoLegends X). New from LAB for Bishop. 9.4 / 7.5 FP/G (season / last 3), W11 0.0, snaps W11 n/a (bye/DNP) (3-wk 57%)",
+      "reason": "Bench/IR W12. 8.83 / 6.5 FP/G (season / last 3), W12 6.0, snaps W12 58% (3-wk 54%).",
       "injury": "",
       "practice": ""
     },
@@ -157,7 +153,7 @@
       "pos": "WR",
       "nflTeam": "KC",
       "verdict": "SIT",
-      "reason": "Played Thu (KC 10 @ BUF 13, final). 20% 3-wk snaps; first drop candidate. 8.5 / 10.0 FP/G (season / last 3), W11 9.0, snaps W11 24% (3-wk 20%)",
+      "reason": "Bench/IR W12. 8.5 / 9.33 FP/G (season / last 3), W12 3.0, snaps W12 30% (3-wk 24%).",
       "injury": "",
       "practice": ""
     },
@@ -167,7 +163,7 @@
       "pos": "TE",
       "nflTeam": "SEA",
       "verdict": "SIT",
-      "reason": "Claimed Sat 10:30 PM PT (dropped Boutte). W12 bench, SEA @ SF in progress. TE depth behind Goedert (shoulder).",
+      "reason": "Bench/IR W12. 8.14 / 7.0 FP/G (season / last 3), W12 7.5, snaps W12 100% (3-wk 92%).",
       "injury": "",
       "practice": ""
     },
@@ -177,7 +173,7 @@
       "pos": "QB",
       "nflTeam": "SF",
       "verdict": "SIT",
-      "reason": "Ruled OUT vs SEA (49ers injury report, Fri). Mac Jones starts. Stays on IR; McCarthy is the QB.",
+      "reason": "Bench/IR W12. 28.9 / 41.5 FP/G (season / last 3), W12 0.0, snaps W12 n/a (3-wk 94%).",
       "injury": "OUT (ankle)",
       "practice": "Wed DNP, Thu DNP, Fri ruled out"
     },
@@ -187,7 +183,7 @@
       "pos": "WR",
       "nflTeam": "SF",
       "verdict": "SIT",
-      "reason": "IR (ankle). 0.0 / 0.0 FP/G (season / last 3), W11 0.0, snaps W11 n/a (bye/DNP) (3-wk None%)",
+      "reason": "Bench/IR W12. 0.0 / 0.0 FP/G (season / last 3), W12 0.0, snaps W12 n/a (3-wk None%).",
       "injury": "",
       "practice": ""
     },
@@ -197,7 +193,7 @@
       "pos": "DL",
       "nflTeam": "KC",
       "verdict": "START",
-      "reason": "W12 final: 8 pts (Fantrax live, 2:55 PM PT Sun). Played Thu @BUF (final); locked for W12. 23.8 / 33.33 FP/G (season / last 3), W11 37.0, snaps W11 61% (3-wk 75%)",
+      "reason": "W12 final: 8 pts (Fantrax 3:00 PM PT Mon). 22.36 / 22.0 FP/G (season / last 3), W12 8.0, snaps W12 80% (3-wk 74%).",
       "injury": "",
       "practice": ""
     },
@@ -207,7 +203,7 @@
       "pos": "LB",
       "nflTeam": "SF",
       "verdict": "START",
-      "reason": "W12 in progress: 12 pts at halftime (Fantrax 2:55 PM PT). vs SEA; green dot (Woellert W11); x1.04. 24.6 / 21.0 FP/G (season / last 3), W11 22.0, snaps W11 90% (3-wk 97%)",
+      "reason": "W12 final: 21 pts (Fantrax 3:00 PM PT Mon). 24.27 / 21.0 FP/G (season / last 3), W12 21.0, snaps W12 100% (3-wk 97%). Green dot W12 (Woellert), 100% snaps.",
       "injury": "",
       "practice": ""
     },
@@ -217,7 +213,7 @@
       "pos": "DB",
       "nflTeam": "BAL",
       "verdict": "START",
-      "reason": "W12 final: 15 pts (Fantrax live, 2:55 PM PT Sun). @HOU; DB4 weekly. 21.18 / 18.67 FP/G (season / last 3), W11 20.0, snaps W11 97% (3-wk 84%)",
+      "reason": "W12 final: 15 pts (Fantrax 3:00 PM PT Mon). 20.67 / 19.33 FP/G (season / last 3), W12 15.0, snaps W12 100% (3-wk 98%).",
       "injury": "",
       "practice": ""
     },
@@ -227,7 +223,7 @@
       "pos": "DB",
       "nflTeam": "GB",
       "verdict": "START",
-      "reason": "W12 final: 20 pts (Fantrax live, 2:55 PM PT Sun). Played Wed @LA (final); locked for W12. DB1 weekly. 23.9 / 18.5 FP/G (season / last 3), 3-wk snaps 98%.",
+      "reason": "W12 final: 20 pts (Fantrax 3:00 PM PT Mon). 23.55 / 18.0 FP/G (season / last 3), W12 20.0, snaps W12 100% (3-wk 100%).",
       "injury": "",
       "practice": ""
     },
@@ -237,7 +233,7 @@
       "pos": "LB",
       "nflTeam": "MIA",
       "verdict": "START",
-      "reason": "W12 final: 12 pts (Fantrax live, 2:55 PM PT Sun). vs NYJ; full-time; LB14 weekly. 21.4 / 27.0 FP/G (season / last 3), W11 26.0, snaps W11 97% (3-wk 99%)",
+      "reason": "W12 final: 12 pts (Fantrax 3:00 PM PT Mon). 20.55 / 21.67 FP/G (season / last 3), W12 12.0, snaps W12 100% (3-wk 99%). Not the dot (Jacob Rodriguez is, W12 Woellert); Brooks played every snap.",
       "injury": "",
       "practice": ""
     },
@@ -247,7 +243,7 @@
       "pos": "LB",
       "nflTeam": "WAS",
       "verdict": "START",
-      "reason": "W12 in progress: 6 pts at halftime (Fantrax 2:55 PM PT). @ARI; green dot; x1.07; LB7 weekly. 21.12 / 29.0 FP/G (season / last 3), W11 26.0, snaps W11 100% (3-wk 100%)",
+      "reason": "W12 final: 15 pts (Fantrax 3:00 PM PT Mon). 20.44 / 18.33 FP/G (season / last 3), W12 15.0, snaps W12 90% (3-wk 97%). Green dot W12 (Woellert), 90% snaps.",
       "injury": "",
       "practice": ""
     },
@@ -257,7 +253,7 @@
       "pos": "DB",
       "nflTeam": "LAR",
       "verdict": "START",
-      "reason": "W12 final: 14 pts (Fantrax live, 2:55 PM PT Sun). Played Wed (GB 13 @ LAR 26, final); stayed in the IDP slot, locked for W12. 19.09 / 9.5 FP/G (season / last 3), 3-wk snaps 100%.",
+      "reason": "W12 final: 14 pts (Fantrax 3:00 PM PT Mon). 19.09 / 8.5 FP/G (season / last 3), W12 14.0, snaps W12 100% (3-wk 100%).",
       "injury": "",
       "practice": ""
     },
@@ -267,7 +263,7 @@
       "pos": "LB",
       "nflTeam": "BAL",
       "verdict": "SIT",
-      "reason": "Bench for W12 (Lake started Wed and is locked). @HOU Sun 10 AM PT. 17.73 / 17.67 FP/G (season / last 3), W11 21.0, snaps W11 85% (3-wk 75%)",
+      "reason": "Bench/IR W12. 17.83 / 20.33 FP/G (season / last 3), W12 19.0, snaps W12 79% (3-wk 82%). 80% W12, sat all dime snaps (Woellert).",
       "injury": "",
       "practice": ""
     },
@@ -277,7 +273,7 @@
       "pos": "LB",
       "nflTeam": "TEN",
       "verdict": "SIT",
-      "reason": "@JAX tough (x0.94). 14.89 / 27.0 FP/G (season / last 3), W11 15.0, snaps W11 100% (3-wk 96%)",
+      "reason": "Bench/IR W12. 15.1 / 23.67 FP/G (season / last 3), W12 17.0, snaps W12 100% (3-wk 97%). Every snap W12; Anthony Hill has TEN dot.",
       "injury": "",
       "practice": ""
     }
@@ -285,27 +281,27 @@
   "injuryWatch": [
     {
       "player": "Brock Purdy",
-      "tag": "OUT W12 (ankle), IR slot",
-      "practice": "DNP Wed/Thu, ruled out Fri",
-      "note": "Mac Jones starts vs SEA; Shanahan optimistic for W13 per reports. McCarthy is the W12 QB."
+      "tag": "Q (ankle), IR slot",
+      "practice": "Shanahan: will get a shot to practice Wed",
+      "note": "Not guaranteed for W13 @NYG (SFGate). Mild ankle sprain per Shanahan. If cleared, he starts over McCarthy, but bench is 6/6 so activating him needs a drop."
+    },
+    {
+      "player": "Dallas Goedert",
+      "tag": "Q (shoulder), Fantrax exp return Dec 6",
+      "practice": "",
+      "note": "Left W12 late 1Q, ruled out (15% snaps). No W13 update found. Barner (100% W12 snaps, 7.5) is the fallback."
     },
     {
       "player": "Brock Bowers",
       "tag": "Q (ankle), IR slot",
-      "practice": "Wed LP, Thu LP, Fri DNP",
-      "note": "Moved bench -> IR Sat night. LV bye W13. No W12 flex path left."
-    },
-    {
-      "player": "Dallas Goedert",
-      "tag": "Shoulder, W12 game final (2 pts); W13 status unknown",
-      "practice": "n/a",
-      "note": "Left PHI@DAL on 1st drive, in a sling after. Watch W13 TE plan."
+      "practice": "",
+      "note": "Kubiak: expected back W14 vs LAC after LV W13 bye (@aroundtheleague, Nov 30)."
     },
     {
       "player": "De'Zhaun Stribling",
-      "tag": "IR (ankle)",
-      "practice": "n/a",
-      "note": "Fantrax expected return Dec 6."
+      "tag": "IR (ankle), exp return Dec 13",
+      "practice": "",
+      "note": "No new news."
     }
   ],
   "byes": [
@@ -327,24 +323,24 @@
   "waivers": [
     {
       "rank": 1,
-      "player": "D.J. Wonnum",
-      "pos": "DL",
-      "nflTeam": "DET",
-      "why": "ROS: DL2 depth behind Karlaftis; 73% 3-wk snaps, 27.5 last-3 FP/G. W13 matchup unverified. Claims Wed Dec 2 9:00 AM PT.",
-      "stats": "15.44 / 27.5 FP/G (season / last 3), W11 29, snaps 3-wk 73%",
-      "faabMin": 0,
-      "faabMax": 2,
-      "bid": 1,
+      "player": "Malachi Fields",
+      "pos": "WR",
+      "nflTeam": "NYG",
+      "why": "ROS: 88% snaps W12 and 3-wk, 140 yds + TD W12 with McCarthy. Fills W13 flex with Hall and G. Wilson on bye. W13 vs SF (matchup unverified). Claims Wed Dec 2 9:00 AM PT.",
+      "stats": "9.45 / 15.0 FP/G, W12 32.0, snaps W12 88% (3-wk 88%), 53.0% rostered",
+      "faabMin": 4,
+      "faabMax": 8,
+      "bid": 6,
       "drop": "Josh Downs",
-      "tag": "DART"
+      "tag": "LIKE"
     },
     {
       "rank": 2,
       "player": "Jeremy Reaves",
       "pos": "DB",
       "nflTeam": "WAS",
-      "why": "ROS: every-down box S (81% 3-wk snaps). Only if Bill wants DB depth beyond Gray covering Hamilton W13 bye.",
-      "stats": "16.2 / 19.67 FP/G, W11 22, snaps 3-wk 81%",
+      "why": "WEEKLY: box S, 2 INT W12. Only if you want DB depth for the Hamilton bye beyond Gray. W13 @TEN (matchup unverified).",
+      "stats": "17.45 / 26.0 FP/G, W12 30.0, snaps W12 71% (3-wk 85%)",
       "faabMin": 0,
       "faabMax": 1,
       "bid": 0,
@@ -357,13 +353,7 @@
       "rank": 1,
       "player": "Josh Downs",
       "pos": "WR",
-      "reason": "9.0 / 10.0 FP/G (season / last 3), W11 9.0, snaps W11 24% (3-wk 20%)"
-    },
-    {
-      "rank": 2,
-      "player": "Zach Charbonnet",
-      "pos": "RB",
-      "reason": "8.67 / 10.5 FP/G (season / last 3), W11 0.0, snaps W11 n/a (bye/DNP) (3-wk 64%)"
+      "reason": "8.5 / 9.33 FP/G, W12 3.0, snaps W12 30% (3-wk 24%)"
     }
   ],
   "trades": [],
@@ -371,201 +361,206 @@
     {
       "nflTeam": "ARI",
       "greenDot": "Mack Wilson",
-      "notes": "W10: Mack Wilson has the green dot and a three-down role. He took advantage of a great matchup and had 10 tackles this week; resulting in a 13.5% tackle rate. He has 27 tackles and a 10.3% tackle rate over his last 4 games. That rate is lower than I\u2019d like for a\u2026"
+      "notes": "W12: Mack Wilson is the green dot. He had 5 tackles and an 8.3% tackle rate this week, and 29 tackles and a 10.9% tackle rate over his last 4 games.  Jack Gibbens held the LB2 role again. He played 45 of 61 snaps (73.8%), the same share as the 73.6% he played in We"
     },
     {
       "nflTeam": "ATL",
       "greenDot": "Kendal Daniels",
-      "notes": "W10: Divine Deablo was inactive with his arm injury, and Kendal Daniels wore the green dot and was on the field for 100% of the snaps. Daniels had 8 tackles this week, and 40 tackles and a 16.9% tackle rate over his last 4 games. Harold Perkins was in a rotation\u2026"
+      "notes": "W12: There’s a new green dot in Atlanta, and it’s Kendal Daniels. He played every snap (57 of 57) and had 6 tackles and a 10.5% tackle rate, and 35 tackles and a 15.4% tackle rate over his last 4 games. The other two linebackers rotated by situation.  Divine Deablo"
     },
     {
       "nflTeam": "BAL",
       "greenDot": "Roquan Smith",
-      "notes": "W10 (MNF update): Roquan Smith wore the dot, 100% (54 snaps), 8 tkl. Trenton Simpson (Eddies) 83%, 8 tkl, 17.8% tackle rate; off the field some in 12 personnel. Woellert: 'Roquan and Simpson were both over 80% of the snaps, and I'm comfortable starting both.'"
+      "notes": "W12: Roquan Smith is the green dot. He played all 76 snaps and had 9 tackles and an 11.8% tackle rate, and 34 tackles and a 13.5% tackle rate over his last 4 games.  Trenton Simpson played 61 of 76 snaps (80.3%), down from 85.3% in Week 11, and had 6 tackles and a "
     },
     {
       "nflTeam": "BUF",
       "greenDot": "Terrel Bernard",
-      "notes": "W10: Terrel Bernard played 58 snaps and wore the green dot. He was off the field for 10 snaps, and Kaleb Elarms-Orr wore the dot for those. Elarms-Orr and Bernard shared the field for 14 snaps, and Bernard wore the dot on those. Bernard had 8 tackles this week and\u2026"
+      "notes": "W12: Terrel Bernard and Kaleb Elarms-Orr are the green dots, but Bernard outsnapped Orr by a wide margin.  Bernard played 43 of 50 snaps (86%), up from 50.9% in Week 11. He played 29 of 35 nickel snaps, 8 of 9 dime snaps and all 14 two-minute snaps. He had 6 tackle"
     },
     {
       "nflTeam": "CAR",
       "greenDot": "Devin Lloyd",
-      "notes": "W10: Bobby Okereke was inactive and Tyrel Dodson got the start. Devin Lloyd missed 4 snaps with a concussion, but he was cleared to return. Lloyd played 93% of the snaps, and he had 9 tackles this week and a 15.8% tackle rate. Over his last 4 games he had 28\u2026"
+      "notes": "W12: not in Woellert W12 piece (MNF CAR@TB / bye); W11 carried. W11: Devin Lloyd wore the dot per Woellert W11."
     },
     {
       "nflTeam": "CHI",
       "greenDot": "T.J. Edwards",
-      "notes": "W10 bye. W9: Edwards 100% with dot but 3 tkl; Bush 98%, 9 tkl, is the one to own. D'Marco Jackson non-factor."
+      "notes": "W12: T.J. Edwards is the green dot. He played every snap and had 6 tackles and an 8.8% tackle rate, and has 16 tackles and a 6.1% tackle rate over his last 4 games (not great, Bob).  Devin Bush was on the field for 67 of 68 snaps (98.5%). He had 4 tackles and a 6% "
     },
     {
       "nflTeam": "CIN",
       "greenDot": "Barrett Carter",
-      "notes": "W10: Barrett Carter had the green dot and was on the field for 100% of the snaps, all 59 of them. He had 6 tackles and a 10.2% tackle rate this week, and 33 tackles and a 13.4% tackle rate over his last 4 games. Carter had 37 coverage snaps and was targeted once,\u2026"
+      "notes": "W12: Barrett Carter is the green dot. He played all 68 snaps and had 5 tackles and a 7.4% tackle rate, and 31 tackles and a 12.7% tackle rate over his last 4 games.  Demetrius Knight played 53 of 68 snaps (77.9%), down from 87.5% in Week 11. He had 6 tackles and an"
     },
     {
       "nflTeam": "CLE",
       "greenDot": "Carson Schwesinger",
-      "notes": "W10: Carson Schwesinger had the green dot and a three-down role. He had 13 tackles this week and a 20.6% tackle rate. Schwesinger has 46 tackles and an 18% tackle rate over his last 4 games. Quincy Williams had 9 tackles and a 15.5% tackle rate this week and\u2026"
+      "notes": "W12: Carson Schwesinger is the green dot. He played every snap (54 of 54) and had 14 tackles and a 25.9% tackle rate, and 52 tackles and a 21.1% tackle rate over his last 4 games.  Quincy Williams played every snap too, up from 92.1% in Week 10 after Cleveland was "
     },
     {
       "nflTeam": "DAL",
       "greenDot": "Shemar James",
-      "notes": "W10: Shemar James had the green dot and a three-down role. He had 5 tackles this week and an 8.1% tackle rate, and 25 tackles and a 10.1% tackle rate over his last 4 games. Dee Winters played 89% of the snaps and had 5 tackles. Dallas went from 10% man coverage to\u2026"
+      "notes": "W12: Shemar James is the green dot in Mike Pettine’s defense. He played all 56 snaps and had 4 tackles and a 7.1% tackle rate, and 20 tackles and an 8.7% tackle rate over his last 4 games.  Barham moved to the edge and was a healthy scratch, so he’s out of favor wi"
     },
     {
       "nflTeam": "DEN",
       "greenDot": "Alex Singleton",
-      "notes": "W10 bye. W9: Singleton 100% with dot; Strnad 72%->89%. Nov 11: Henley trade voided (failed physical), so Strnad's role is safe again."
+      "notes": "W12: Alex Singleton is the green dot. He played every snap and had 13 tackles and a 27.7% tackle rate, and 44 tackles and an 18.2% tackle rate over his last 4 games.  Justin Strnad saw an increase in usage this week. He played 44 of 47 snaps (93.6%), up from 72.7% "
     },
     {
       "nflTeam": "DET",
-      "greenDot": "Derrick Barnes",
-      "notes": "W10: Derrick Barnes wore the green dot and had a three-down role. He had 7 tackles this week and a 12.7% tackle rate, but 16 tackles and an 8.2% tackle rate over his last 4 games. His upside lies in his ability to create pressure. Over his last 5 games he had 9\u2026"
+      "greenDot": "Malcolm Rodriguez",
+      "notes": "W12: Chuck Clark was the Week 11 dot wearer and was inactive in Week 12. Malcolm Rodriguez wore the dot, got injured, and K.J. Britt took over while he was off the field. Rodriguez came back and took the dot back, so I’m giving it to him.  Rodriguez played 62 of 73"
     },
     {
       "nflTeam": "GB",
       "greenDot": "Isaiah McDuffie",
-      "notes": "W10: Zaire Franklin was inactive, and Isaiah McDuffie wore the green dot and played 98% of the snaps. He had 9 tackles this week and a 14.1% tackle rate, and 39 tackles and a 15% tackle rate over his last 4 games. Ty\u2019Ron Hopper was able to return from the chest\u2026"
+      "notes": "W12: Zaire Franklin was inactive yet again, and he’s possibly back in Week 13. Isaiah McDuffie wore the dot, and Ty’Ron Hopper was the LB2. McDuffie played every snap (72 of 72) and had 9 tackles and a 12.7% tackle rate, and 37 tackles and a 14% tackle rate over hi"
     },
     {
       "nflTeam": "HOU",
-      "greenDot": "Henry To\u2019oTo\u2019o",
-      "notes": "W10: Azeez Al-Shaair was inactive. Henry To\u2019oTo\u2019o wore the green dot and Jake Hansen was the LB2. Houston was a 2-LB defense in Week 10, and it was in base on just 2% of its snaps. To\u2019oTo\u2019o was on the field for 100% of the snaps and had 7 tackles and a 10.4%\u2026 Nov 17: Al-Shaair placed on IR (4+ games"
+      "greenDot": "Henry To’oTo’o",
+      "notes": "W12: Henry To’oTo’o is the green dot. He played every snap and had 4 tackles and a 6.6% tackle rate, and 22 tackles and a 9.1% tackle rate over his last 4 games.  Jake Hansen left with a back injury early in the second quarter after 17 snaps (27.9%), down from 64.6"
     },
     {
       "nflTeam": "IND",
       "greenDot": "C.J. Allen",
-      "notes": "W10: Akeem Davis-Gaither landed on IR this week and Jaylon Carlies was inactive. C.J. Allen is the green dot going forward, and Bryce Boettcher was the LB2. Allen was on the field for 100% of the snaps with 9 tackles and 2 TFLs. He had 29 tackles and a 16.3%\u2026 Nov 17 waiver piece: Bryce Boettcher LB2"
+      "notes": "W12: C.J. Allen is the green dot. He played every snap and had 8 tackles and a 14.8% tackle rate, and 43 tackles and a 17% tackle rate over his last 4 games.  Bryce Boettcher played 46 of 54 snaps (85.2%) and had 10 tackles and a 21.7% tackle rate. He played all 19"
     },
     {
       "nflTeam": "JAX",
       "greenDot": "Foyesade Oluokun",
-      "notes": "W10: Foyesade Oluokun is a green dot, so of course he stays on the field. He had 10 tackles and a 17.5% tackle rate this week, and has 26 tackles and an 18.1% tackle rate over his last 3 games. Ventrell Miller had 6 tackles and a 14% tackle rate and played 75% of\u2026"
+      "notes": "W12: Foyesade Oluokun is the green dot. He played 67 of 68 snaps and had 7 tackles and a 10.4% tackle rate, and 33 tackles and a 14.2% tackle rate over his last 4 games.  Ventrell Miller saw an increase in usage this week. He played 54 of 68 snaps (79.4%), up from "
     },
     {
       "nflTeam": "KC",
       "greenDot": "Nick Bolton",
-      "notes": "W10: Nick Bolton had the green dot and played 92% of the snaps. He had 9 tackles and a 14.8% tackle rate this week, and 41 tackles and a 16.9% tackle rate over his last 4 games. Drue Tranquill played 73% of the snaps and had 9 tackles and an 18.8% tackle rate this\u2026"
+      "notes": "W12: Nick Bolton is the green dot, and the shin injury didn’t keep him off the field. He played all 66 snaps after 69.1% in Week 11 (game script) and had 14 tackles and a 21.2% tackle rate. He has 40 tackles and an 18.1% tackle rate over his last 4 games.  Drue Tra"
     },
     {
       "nflTeam": "LAC",
-      "greenDot": "Daiyan Henley",
-      "notes": "W10 (MNF update): Henley wore the dot, 88% (58 of 66), 11 tkl; Marlowe Wax wore it when he sat. Del'Shawn Phillips 39%, 8 tkl + INT; Woellert says Phillips is a bye-week add only."
+      "greenDot": "Marlowe Wax",
+      "notes": "W12: Daiyan Henley was inactive again, and this LB situation is volatile. Troy Dye started and had the dot, then Marlowe Wax got the dot the next series, however, Dye outsnapped Dye. Neither is a clear dot wearer. Here’s how the snaps broke down.  - Del’Shawn Phill"
     },
     {
       "nflTeam": "LAR",
       "greenDot": "Quentin Lake",
-      "notes": "W10: The Rams defense limited Arizona to just 34 plays, and there was a rotation at linebacker. Omar Speights played against 13 personnel and in base, Shaun Dolac saw dime and 11 personnel, and Dolac saw more dime than Landman. Nate Landman led the group with 20\u2026"
+      "notes": "W12: Quentin Lake was the green dot once again. The Rams only played 44 defensive snaps against Green Bay.  Los Angeles was in dime on 68.2% of its snaps (30 of 44), up from 41.2% in Week 10. Base was 15.9% and nickel was 11.4%. Green Bay’s offense used 11 personne"
     },
     {
       "nflTeam": "LV",
       "greenDot": "Nakobe Dean",
-      "notes": "W10: Nakobe Dean had the green dot and Quay Walker shares the middle with him, and both had a three-down role. Dean had 8 tackles this week, and 50 tackles and a 19.8% tackle rate over his last 4 games. Walker had 8 tackles this week and 40 tackles and a 16.3%\u2026"
+      "notes": "W12: Nakobe Dean is the green dot. He played every snap (62 of 62) and had 10 tackles and a 16.1% tackle rate, and 48 tackles and an 18.8% tackle rate over his last 4 games.  Quay Walker played every snap too and had 7 tackles and an 11.3% tackle rate, and 37 tackl"
     },
     {
       "nflTeam": "MIA",
       "greenDot": "Jacob Rodriguez",
-      "notes": "W10: Unfortunately, it was one of those games for Jacob Rodriguez. Jordyn Brooks got to the ball before Rodriguez, and Rodriguez had 1 tackle this week and a 1.8% tackle rate. Both were on the field for 100% of the snaps. Brooks had 9 tackles and a 15.8% tackle\u2026"
+      "notes": "W12: Jacob Rodriguez is the green dot. He played all 53 snaps and had 10 tackles and an 18.9% tackle rate, and 34 tackles and a 14.1% tackle rate over his last 4 games.  Jordyn Brooks played every snap too, up from 96.1% in Week 11. He had 6 tackles and an 11.3% ta"
     },
     {
       "nflTeam": "MIN",
       "greenDot": "Eric Wilson",
-      "notes": "W10: Blake Cashman was inactive with a concussion, and Eric Wilson wore the green dot. Wilson was on the field for 100% of the snaps and had 7 tackles and a 13% tackle rate this week, along with 2 TFLs. Over his last 4 games he had 31 tackles and a 12.4% tackle\u2026"
+      "notes": "W12: Blake Cashman was inactive and Eric Wilson wore the dot. Wilson and Ivan Pace each played all 62 snaps. Wilson had 9 tackles and a 14.5% tackle rate, and 26 tackles and an 11.5% tackle rate over his last 4 games. Pace went from 34% of the snaps in Week 11 to 1"
     },
     {
       "nflTeam": "NE",
       "greenDot": "Robert Spillane",
-      "notes": "W10: (Robert Spillane (Darius Muasau wore it when he left)) Robert Spillane had an illness in the third quarter and left the game with 8:28 left in the quarter. Darius Muasau came on in relief and wore the green dot. This shouldn\u2019t be anything long-term, and the Patriots are on bye in Week 11. Spill"
+      "notes": "W12: Robert Spillane is the green dot. He played 62 of 69 snaps (89.9%), up from 70.6% in Week 10, and had 6 tackles and a 9.7% tackle rate. He has 20 tackles and an 8.7% tackle rate over his last 4 games.  Christian Elliss played the same 62 snaps and had 7 tackle"
     },
     {
       "nflTeam": "NO",
       "greenDot": "Kaden Elliss",
-      "notes": "W10: Pete Werner suffered a hamstring injury, and his last snap came in the second quarter with 13:39 left. Danny Stutsman came on as the LB2. Kaden Elliss had the green dot and was on the field for 100% of the snaps. He had 15 tackles and a 23.1% tackle rate this\u2026"
+      "notes": "W12: Kaden Elliss is the green dot. He played all 55 snaps and had 6 tackles and a 10.9% tackle rate, and 37 tackles and a 14.9% tackle rate over his last 4 games.  Pete Werner returned but was eased in. He played 31 snaps (56.4%), up from 29.2% in Week 10, and had"
     },
     {
       "nflTeam": "NYG",
       "greenDot": "Micah McFadden",
-      "notes": "W10: Micah McFadden had the green dot and Arvell Reese was next to him, and both had a three-down role. McFadden had 10 tackles and a 14.9% tackle rate this week, and 29 tackles and a 15.4% tackle rate over his last 3 games. Reese had 13 tackles and a 19.4% tackle\u2026"
+      "notes": "W12: Micah McFadden is the green dot. He played every snap and had 11 tackles and an 18.3% tackle rate, and 36 tackles and a 13.8% tackle rate over his last 4 games.  Arvell Reese played every snap too and had 7 tackles and an 11.7% tackle rate, and 39 tackles and "
     },
     {
       "nflTeam": "NYJ",
-      "greenDot": "Demario Davis",
-      "notes": "W10: Demario Davis had the green dot and played 98% of the snaps. He had 6 tackles and an 11.3% tackle rate this week, and 25 tackles and a 10.4% tackle rate over his last 4 games. Jamien Sherwood played 98% of the snaps, with 9 tackles and a 17% tackle rate this\u2026"
+      "greenDot": "Jamien Sherwood",
+      "notes": "W12: Jamien Sherwood is the new green dot, and he wore it for most of the game. He played 50 of 67 snaps (74.6%), down from 98.2% in Week 11, because he suffered a foot injury and missed some snaps. He had 5 tackles and a 10% tackle rate, and has 34 tackles and a 1"
     },
     {
       "nflTeam": "PHI",
-      "greenDot": "Zack Baun",
-      "notes": "W10 bye. W9: Baun dot but left at 47% with back injury; Jeremiah Trotter took the dot, 95%, 10 tkl. Mondon 39%. PHI BYE W10."
+      "greenDot": "Jeremiah Trotter",
+      "notes": "W12: Jeremiah Trotter is the green dot. He played every snap and had 12 tackles and a 17.6% tackle rate, and 45 tackles and an 18% tackle rate over his last 4 games.  Jihaad Campbell played 64 of 68 snaps (94.1%), up from 82.6% in Week 11, and had 8 tackles and a 1"
     },
     {
       "nflTeam": "PIT",
       "greenDot": "Patrick Queen",
-      "notes": "W10: Patrick Queen had the green dot and was on the field for 100% of the snaps, all 65 of them. He had 14 tackles and a 21.5% tackle rate this week, and 39 tackles and a 15.2% tackle rate over his last 4 games. Pittsburgh was off in Week 9, so that stretch skips\u2026"
+      "notes": "W12: Patrick Queen is the green dot. He played every snap and had 5 tackles and a 7.2% tackle rate, and 35 tackles and a 14.3% tackle rate over his last 4 games.  Payton Wilson played 64 of 69 snaps (92.8%), up from 84% in Week 11, and had 8 tackles and a 12.5% tac"
     },
     {
       "nflTeam": "SEA",
       "greenDot": "Ernest Jones",
-      "notes": "W10: Ernest Jones had the green dot and was on the field for 100% of the snaps. He had 10 tackles and a 16.9% tackle rate this week, and 39 tackles and a 17% tackle rate over his last 4 games. Drake Thomas played just 39 snaps, or 66%. Seattle was in dime on 34%\u2026"
+      "notes": "W12: Ernest Jones is the green dot. He played all 63 snaps and had 10 tackles and a 15.9% tackle rate, and has 40 tackles and a 16.5% tackle rate over his last 4 games.  Drake Thomas played 47 of 63 snaps (74.6%), up from 66.1% in Week 10, and had 4 tackles and an "
     },
     {
       "nflTeam": "SF",
       "greenDot": "Fred Warner",
-      "notes": "W10: Fred Warner had the green dot and was on the field for 100% of the snaps. He had 11 tackles and a 14.1% tackle rate this week, and 29 tackles and a 15.4% tackle rate over his last 3 games. Dre Greenlaw played 87% of the snaps and had 8 tackles and an 11.8%\u2026"
+      "notes": "W12: Fred Warner is the green dot. He played every snap and had 9 tackles and a 14.5% tackle rate, and 33 tackles and a 13.5% tackle rate over his last 4 games.  Dre Greenlaw played 51 of 62 snaps (82.3%), down from 87.2% in Week 11, and had 7 tackles and a 13.7% t"
     },
     {
       "nflTeam": "TB",
       "greenDot": "Alex Anzalone",
-      "notes": "W10 bye. W9: Anzalone dot every snap (2 tkl, INT); Josiah Trotter 97%, 8 tkl; both blitzing a lot."
+      "notes": "W12: not in Woellert W12 piece (MNF CAR@TB / bye); W11 carried. W11: Alex Anzalone wore the dot per Woellert W11."
     },
     {
       "nflTeam": "TEN",
       "greenDot": "Anthony Hill Jr.",
-      "notes": "Nov 19 Woellert: Hill is the green dot; Gray took the job; Barton in concussion protocol."
+      "notes": "W12: Anthony Hill is the green dot. He played 48 of 56 snaps (85.7%), down from 100% in Week 11, and had 11 tackles and a 22.9% tackle rate. He had 43 tackles and a 17.5% tackle rate over his last 4 games. Hill sat for 8 snaps in the second quarter, and Dorian Maus"
     },
     {
       "nflTeam": "WAS",
       "greenDot": "Frankie Luvu",
-      "notes": "W10: Frankie Luvu had the green dot and Sonny Styles was next to him, and both had a three-down role. Styles had 13 tackles and a 20.3% tackle rate this week, and 34 tackles and a 16.8% tackle rate over his last 3 games. Luvu had 6 tackles and a 9.4% tackle rate\u2026"
+      "notes": "W12: Frankie Luvu is the green dot. He played 56 of 62 snaps (90.3%), down from 100% in Week 11, and had 5 tackles and an 8.9% tackle rate. He had 38 tackles and a 15.2% tackle rate over his last 4 games.  Sonny Styles played 56 snaps too (90.3%) and had 4 tackles "
     }
   ],
   "boxSafety": [
     {
       "player": "Kyle Hamilton",
       "nflTeam": "BAL",
-      "note": "97% W11 snaps, 20 pts."
+      "note": "100% W12 snaps, 15 pts. BYE W13."
     },
     {
       "player": "Evan Williams",
       "nflTeam": "GB",
-      "note": "Wed @LA; DB1 weekly."
+      "note": "100% W12 snaps, 20 pts. W13 @NO."
     },
     {
       "player": "Quentin Lake",
       "nflTeam": "LAR",
-      "note": "Wed vs GB; green dot; 9.5 last-3 (Fantrax)."
+      "note": "Green dot again; LAR only 44 def snaps W12, 14 pts. W13 vs KC Thu."
     }
   ],
   "news": [
     {
       "source": "Fantrax live scoring",
-      "time": "2026-11-29T14:55:00-08:00",
-      "text": "W12: Eddies 153, Pocket 121.5 (proj 174.6 vs 185.0, Pocket 65%). Pocket still has McMillan + Trotter on MNF."
+      "time": "2026-11-30T15:00:00-08:00",
+      "text": "W12: Eddies 176 final (0 left), Pocket 170.5 with McMillan (proj 13.96) + Trotter (proj 18.16) on MNF. Pocket needs 5.5+. Fantrax: Pocket 96%."
     },
     {
-      "source": "Fantrax roster/players export",
-      "time": "2026-11-29T14:57:00-08:00",
-      "text": "Correction: Justin Walley (IND) is on bye W13 with BAL/LV/NYJ, so he is not Hamilton bye cover. Gray covers IDP flex."
+      "source": "@aroundtheleague (X)",
+      "time": "2026-11-30T11:13:14-08:00",
+      "text": "Kubiak: Bowers expected back W14 vs LAC. https://x.com/i/status/2127481097378582730"
     },
     {
-      "source": "@nflrums (X)",
-      "time": "2026-11-28T21:26:58-08:00",
-      "text": "Raiders signed TE Carter Runyon to 53; Bowers (ankle) still questionable. https://x.com/i/status/2126910770386440262"
+      "source": "@SFGate / @PrysmSports (X)",
+      "time": "2026-11-30T13:30:14-08:00",
+      "text": "Purdy 'not guaranteed' for W13; will get a shot to practice Wed. https://x.com/i/status/2127515574343180589"
     },
     {
-      "source": "@Mike_Woellert (X)",
-      "time": "2026-11-29T12:01:15-08:00",
-      "text": "Greenlaw active for SF. https://x.com/i/status/2127130792048398648"
+      "source": "@DhananiZain (X)",
+      "time": "2026-11-30T14:23:13-08:00",
+      "text": "Jets: Braelon Allen was lead back in 2nd half W12 (Hall 35% snaps). https://x.com/i/status/2127528907880731025"
+    },
+    {
+      "source": "Mike Woellert Substack",
+      "time": "2026-11-30T07:43:00-08:00",
+      "text": "W12 green dots: Warner (SF), Luvu (WAS), J. Rodriguez (MIA, Brooks every snap), new dots Sherwood (NYJ), Daniels (ATL). https://mikewoellert.substack.com/p/week-12-green-dot-and-full-time-linebackers"
     }
   ]
 }
