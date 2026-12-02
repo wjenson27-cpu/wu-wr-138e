@@ -965,7 +965,7 @@
     {
       "teamId": "newman",
       "team": "Newman Lake Sleep Paralysis Demons",
-      "lastUpdated": "Last Updated: Nov 25 10:54 AM",
+      "lastUpdated": "Last Updated: Nov 30 9:04 PM",
       "players": [
         "Jordan Love QB GB",
         "Jordan Mason RB MIN",
@@ -977,7 +977,6 @@
         "Tee Higgins WR CIN",
         "Myles Price WR MIN",
         "Andrew Van Ginkel DL,LB,ID MIN",
-        "Azeez Al-Shaair LB HOU",
         "Zaire Franklin LB GB",
         "Ty'Ron Hopper LB GB",
         "Jeremiah Trotter LB PHI",
@@ -988,10 +987,9 @@
     {
       "teamId": "pocket",
       "team": "Pocket Agents",
-      "lastUpdated": "Last Updated: Oct 2 4:24 PM",
+      "lastUpdated": "Last Updated: Nov 29 9:51 AM",
       "players": [
-        "Jared Goff QB DET",
-        "Tyler Shough QB NO"
+        "Jared Goff QB DET"
       ],
       "note": "Goff & Shough both top 5 QBs through 3 weeks. Looking to potentially trade 1 for a running back."
     },
@@ -1027,8 +1025,8 @@
     }
   ],
   "leaderboard_note": "As of early HQ: Nate led all-2026 deal count (incl handshake). Fantrax official player/pick deals concentrated with Aga/Chase/Larry.",
-  "pending_note": "Pending trades 0 (Fantrax 2026-11-27 5:50 AM PT roster sync). Eagle Ridge Eddies exclusion standing: no pending offers involving Eddies in public HQ.",
+  "pending_note": "Pending trades 0 (Fantrax 2026-12-01 5:56 AM PT roster sync). Eagle Ridge Eddies exclusion standing: no pending offers involving Eddies in public HQ.",
   "fantrax_completed_view": "Newest official: Eagleridge↔LAB Cole Bishop for Dylan Sampson (Nov 25 12:52 PM); Eagleridge↔TTAB Travis Etienne for Dallas Goedert (Nov 24 5:26 PM); Doubtpfizer↔Ultron Rashee Rice for Omarion Hampton (Nov 24 2:36 PM).",
   "hqComplete": true,
-  "lastSynced": "2026-11-27 4:10 PM PT"
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }

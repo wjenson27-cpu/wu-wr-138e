@@ -2,28 +2,27 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-11-28 5:55 AM PT",
+  "asOf": "2026-12-02 5:48 AM PT",
   "faabLeft": 25,
-  "startingQB": "J.J. McCarthy",
+  "startingQB": "Brock Purdy",
   "roster": {
     "QB": [
-      "J.J. McCarthy"
+      "Brock Purdy"
     ],
     "RB": [
-      "Breece Hall",
       "Zach Charbonnet",
-      "Dylan Sampson"
+      "Dylan Sampson",
+      "Breece Hall"
     ],
     "WR": [
       "Malik Nabers",
-      "Chimere Dike",
-      "Garrett Wilson",
       "Jalen Coker",
-      "Josh Downs"
+      "Chimere Dike",
+      "Josh Downs",
+      "Garrett Wilson"
     ],
     "TE": [
-      "Dallas Goedert",
-      "Brock Bowers"
+      "AJ Barner"
     ],
     "DL": [
       "George Karlaftis"
@@ -31,8 +30,8 @@
     "LB": [
       "Fred Warner",
       "Jordyn Brooks",
-      "Frankie Luvu",
       "Cedric Gray",
+      "Frankie Luvu",
       "Trenton Simpson"
     ],
     "DB": [
@@ -41,34 +40,31 @@
       "Kyle Hamilton"
     ],
     "IR": [
-      "Brock Purdy",
-      "Kayshon Boutte",
-      "De'Zhaun Stribling"
+      "De'Zhaun Stribling",
+      "Brock Bowers",
+      "Dallas Goedert"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Dallas Goedert — Q (active)",
-    "Brock Bowers — Q (reserve)",
-    "Brock Purdy — O (IR slot)",
-    "Kayshon Boutte — O (IR slot)",
-    "De'Zhaun Stribling — IR (IR slot)"
+    "Brock Purdy — Q (active)",
+    "De'Zhaun Stribling — IR (IR slot)",
+    "Brock Bowers — Q (IR slot)",
+    "Dallas Goedert — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 5:55 AM PT (/workspace/fantrax-raw-2026-11-28-am.json)",
+  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
-    "Dallas Goedert — Q (active)",
-    "Brock Bowers — Q (reserve)"
+    "Brock Purdy — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Dallas Goedert — Q (active)",
-    "Brock Bowers — Q (reserve)",
-    "Brock Purdy — O (IR slot)",
-    "Kayshon Boutte — O (IR slot)",
-    "De'Zhaun Stribling — IR (IR slot)"
+    "Brock Purdy — Q (active)",
+    "De'Zhaun Stribling — IR (IR slot)",
+    "Brock Bowers — Q (IR slot)",
+    "Dallas Goedert — Q (IR slot)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 5:55 AM PT"
+  "updated": "2026-12-02",
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }

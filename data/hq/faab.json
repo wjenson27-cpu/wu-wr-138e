@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "source": "Fantrax Claim Budget Remaining verified live, all 14 teams, 2026-11-28 5:55 AM PT roster sync.",
+  "updated": "2026-12-02",
+  "source": "Fantrax Claim Budget Remaining verified live, all 14 teams, 2026-12-02 ~10:15 AM PT post-waiver sync.",
   "startingBudget": 115,
   "note": "Week 10 FAAB clear (Wed Nov 11, 9:00 AM PT) — spend by team: Valley Old Goats $42 (Tank Dell $26, Corey Kiner $16); Pocket Agents $16 (Troy Dye $8, Tony Adams $8); Ultron $7 (DeMarcco Hellams $6, Barion Brown $1); Little Ass Boys $6 (Marcus Jones $6); The Hypersecretors $2 (Bryce Young $2); Mrs. Doubtpfizer $2 (Hunter Wohler $2). $0 executed claims excluded from claims[]. Balances verified live against Fantrax Claim Budget Remaining at ~9:25 AM PT; all 14 reconcile exactly. Prior: Week 9 FAAB clear (Wed Nov 4, 9:00 AM PT) — spend by team: Eagle Ridge Eddie's $9 (Josh Downs $7, Devin Singletary $2); Valley Old Goats $4 (Mike Gesicki $4); Mrs. Doubtpfizer $3 (Malik Mustapha $3); Saltese Slamm $2 (Adonai Mitchell $1, Malik Willis $1). $0 executed claims excluded from claims[]. Balances verified live against Fantrax Claim Budget Remaining at 10:15 AM PT. Prior: Week 8 FAAB clear (Wed Oct 28, 9:00 AM PT) — spend by team: Substation $21 (KC Concepcion $21); The Hypersecretors $13 (Jacory Croskey-Merritt $9, Micah Parsons $4); Mrs. Doubtpfizer $10 (Kyler Gordon $5, Kaelon Black $3, Nohl Williams $2); Saltese Slamm $6 (Dee Winters $4, Colby Parkinson $1, Ty Okada $1); Little Ass Boys $5 (Greg Dulcich $5); Eagleridge Eddie's $4 (Cole Bishop $4); Pocket Agents $3 (Josh Hines-Allen $3); Newman Lake $3 (Grant Delpit $3). $0 executed claims excluded from claims[]. Balances verified live against Fantrax Claim Budget Remaining at 9:44 AM PT.",
   "excludeZeroBids": true,
@@ -24,12 +24,12 @@
       "owner": "Ryan",
       "abbrev": "NLS",
       "starting": 115,
-      "remaining": 40,
-      "spentClaims": 65,
+      "remaining": 3,
+      "spentClaims": 102,
       "tradeOut": 10,
       "tradeIn": 0,
-      "spentKnown": 75,
-      "remainingKnown": 40
+      "spentKnown": 112,
+      "remainingKnown": 3
     },
     {
       "id": "saltese",
@@ -37,12 +37,12 @@
       "owner": "Larry",
       "abbrev": "SAL",
       "starting": 115,
-      "remaining": 2,
-      "spentClaims": 104,
+      "remaining": 1,
+      "spentClaims": 105,
       "tradeOut": 34,
       "tradeIn": 25,
-      "spentKnown": 138,
-      "remainingKnown": 2
+      "spentKnown": 139,
+      "remainingKnown": 1
     },
     {
       "id": "lab",
@@ -63,12 +63,12 @@
       "owner": "Kyle",
       "abbrev": "MDP",
       "starting": 115,
-      "remaining": 64,
-      "spentClaims": 51,
+      "remaining": 56,
+      "spentClaims": 59,
       "tradeOut": 0,
       "tradeIn": 0,
-      "spentKnown": 51,
-      "remainingKnown": 64
+      "spentKnown": 59,
+      "remainingKnown": 56
     },
     {
       "id": "eddies",
@@ -76,12 +76,12 @@
       "owner": "Bill",
       "abbrev": "ERE",
       "starting": 115,
-      "remaining": 25,
-      "spentClaims": 79,
+      "remaining": 22,
+      "spentClaims": 82,
       "tradeOut": 11,
       "tradeIn": 0,
-      "spentKnown": 90,
-      "remainingKnown": 25
+      "spentKnown": 93,
+      "remainingKnown": 22
     },
     {
       "id": "dongers",
@@ -115,12 +115,12 @@
       "owner": "Jacob",
       "abbrev": "HYP",
       "starting": 115,
-      "remaining": 2,
-      "spentClaims": 125,
+      "remaining": 1,
+      "spentClaims": 126,
       "tradeOut": 0,
       "tradeIn": 17,
-      "spentKnown": 125,
-      "remainingKnown": 2
+      "spentKnown": 126,
+      "remainingKnown": 1
     },
     {
       "id": "morningside",
@@ -141,12 +141,12 @@
       "owner": "Aga",
       "abbrev": "ULT",
       "starting": 115,
-      "remaining": 4,
-      "spentClaims": 118,
+      "remaining": 0,
+      "spentClaims": 122,
       "tradeOut": 50,
       "tradeIn": 52,
-      "spentKnown": 168,
-      "remainingKnown": 4
+      "spentKnown": 172,
+      "remainingKnown": 0
     },
     {
       "id": "goats",
@@ -168,12 +168,12 @@
       "owner": "KO",
       "abbrev": "PKT",
       "starting": 115,
-      "remaining": 66,
-      "spentClaims": 43,
+      "remaining": 54,
+      "spentClaims": 55,
       "tradeOut": 20,
       "tradeIn": 14,
-      "spentKnown": 63,
-      "remainingKnown": 66
+      "spentKnown": 75,
+      "remainingKnown": 54
     },
     {
       "id": "substation",
@@ -181,12 +181,12 @@
       "owner": "Nate",
       "abbrev": "SUB",
       "starting": 115,
-      "remaining": 4,
-      "spentClaims": 135,
+      "remaining": 0,
+      "spentClaims": 139,
       "tradeOut": 35,
       "tradeIn": 59,
-      "spentKnown": 170,
-      "remainingKnown": 4
+      "spentKnown": 174,
+      "remainingKnown": 0
     }
   ],
   "claims": [
@@ -2501,6 +2501,123 @@
       "kind": "claim",
       "teamId": "slumlords",
       "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Greg Dulcich",
+      "amount": 1,
+      "team": "Ultron",
+      "kind": "claim",
+      "teamId": "ultron",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Jammie Robinson",
+      "amount": 3,
+      "team": "Ultron",
+      "kind": "claim",
+      "teamId": "ultron",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Jeremy Reaves",
+      "amount": 1,
+      "team": "Mrs. Doubtpfizer",
+      "kind": "claim",
+      "teamId": "doubtpfizer",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Bobby Wagner",
+      "amount": 7,
+      "team": "Mrs. Doubtpfizer",
+      "kind": "claim",
+      "teamId": "doubtpfizer",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Malachi Fields",
+      "amount": 7,
+      "team": "Newman Lake Sleep Paralysis Demons",
+      "kind": "claim",
+      "teamId": "newman",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Jake Hummel",
+      "amount": 15,
+      "team": "Newman Lake Sleep Paralysis Demons",
+      "kind": "claim",
+      "teamId": "newman",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Sam Roush",
+      "amount": 15,
+      "team": "Newman Lake Sleep Paralysis Demons",
+      "kind": "claim",
+      "teamId": "newman",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Tyler Higbee",
+      "amount": 4,
+      "team": "Pocket Agents",
+      "kind": "claim",
+      "teamId": "pocket",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Will Shipley",
+      "amount": 8,
+      "team": "Pocket Agents",
+      "kind": "claim",
+      "teamId": "pocket",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Makai Lemon",
+      "amount": 3,
+      "team": "Eagleridge Eddie's",
+      "kind": "claim",
+      "teamId": "eddies",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Xavier Gipson",
+      "amount": 1,
+      "team": "Saltese Slamm",
+      "kind": "claim",
+      "teamId": "saltese",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Tyrone Tracy",
+      "amount": 4,
+      "team": "Substation",
+      "kind": "claim",
+      "teamId": "substation",
+      "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Jack Gibbens",
+      "amount": 1,
+      "team": "The Hypersecretors",
+      "kind": "claim",
+      "teamId": "hyper",
+      "note": ""
     }
   ],
   "trades": [
@@ -2799,5 +2916,5 @@
     }
   ],
   "incomplete": false,
-  "lastSynced": "2026-11-28 5:55 AM PT"
+  "lastSynced": "2026-12-02 10:20 AM PT"
 }

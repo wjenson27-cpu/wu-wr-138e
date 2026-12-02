@@ -2,20 +2,19 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-11-28 5:55 AM PT",
+  "asOf": "2026-12-02 5:48 AM PT",
   "faabLeft": 66,
   "startingQB": "Jared Goff",
   "roster": {
     "QB": [
-      "Jared Goff",
-      "Tyler Shough"
+      "Jared Goff"
     ],
     "RB": [
-      "Saquon Barkley",
       "Jonah Coleman"
     ],
     "WR": [
       "CeeDee Lamb",
+      "Tetairoa McMillan",
       "Rashid Shaheed",
       "Jaylen Waddle"
     ],
@@ -36,35 +35,33 @@
     ],
     "DB": [
       "Tony Adams",
-      "Cooper DeJean",
-      "Dane Belton",
-      "Amani Hooker"
+      "Brandon Jones",
+      "Dane Belton"
     ],
     "IR": [
+      "Saquon Barkley",
       "Woody Marks",
-      "Tetairoa McMillan",
-      "Brandon Jones"
+      "Cooper DeJean"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Saquon Barkley — Q (active)",
-    "Tetairoa McMillan — Q (IR slot)",
-    "Cooper DeJean — Q (active)"
+    "Saquon Barkley — Q (IR slot)",
+    "Will Anderson Jr. — Q (active)",
+    "Cooper DeJean — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 5:55 AM PT (/workspace/fantrax-raw-2026-11-28-am.json)",
+  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
-    "Saquon Barkley — Q (active)",
-    "Cooper DeJean — Q (active)"
+    "Will Anderson Jr. — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Saquon Barkley — Q (active)",
-    "Tetairoa McMillan — Q (IR slot)",
-    "Cooper DeJean — Q (active)"
+    "Saquon Barkley — Q (IR slot)",
+    "Will Anderson Jr. — Q (active)",
+    "Cooper DeJean — Q (IR slot)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 5:55 AM PT"
+  "updated": "2026-12-02",
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }

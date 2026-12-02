@@ -2,7 +2,7 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-11-28 5:55 AM PT",
+  "asOf": "2026-12-02 5:48 AM PT",
   "faabLeft": 33,
   "startingQB": "Jayden Daniels",
   "roster": {
@@ -12,14 +12,14 @@
     ],
     "RB": [
       "Jaylen Warren",
-      "Ashton Jeanty",
-      "Kyren Williams"
+      "Kyren Williams",
+      "Ashton Jeanty"
     ],
     "WR": [
       "Mike Evans",
+      "Khalil Shakir",
       "Carnell Tate",
-      "Caleb Douglas",
-      "Khalil Shakir"
+      "Caleb Douglas"
     ],
     "TE": [
       "Isaiah Likely"
@@ -29,39 +29,38 @@
     ],
     "LB": [
       "Nathan Landman",
+      "Jihaad Campbell",
       "Demetrius Knight",
       "Drue Tranquill",
-      "Quay Walker",
       "Mike Green",
-      "Jihaad Campbell"
+      "Quay Walker"
     ],
     "DB": [
       "Cole Bishop",
-      "Minkah Fitzpatrick",
-      "Ja'Quan McMillian"
+      "Jacob Parrish",
+      "Minkah Fitzpatrick"
     ],
     "IR": [
       "Jeremiyah Love",
-      "Dee Winters",
-      "Jacob Parrish"
+      "Dee Winters"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Mike Evans — Q (active)",
+    "Kyren Williams — Q (active)",
     "Jeremiyah Love — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 5:55 AM PT (/workspace/fantrax-raw-2026-11-28-am.json)",
+  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
-    "Mike Evans — Q (active)"
+    "Kyren Williams — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Mike Evans — Q (active)",
+    "Kyren Williams — Q (active)",
     "Jeremiyah Love — IR (IR slot)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 5:55 AM PT"
+  "updated": "2026-12-02",
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }

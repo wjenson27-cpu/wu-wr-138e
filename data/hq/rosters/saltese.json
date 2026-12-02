@@ -2,7 +2,7 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-11-28 5:55 AM PT",
+  "asOf": "2026-12-02 5:48 AM PT",
   "faabLeft": 2,
   "startingQB": "C.J. Stroud",
   "roster": {
@@ -10,18 +10,16 @@
       "C.J. Stroud"
     ],
     "RB": [
-      "Chris Rodriguez Jr.",
-      "Aaron Jones",
       "David Montgomery",
-      "D'Andre Swift",
       "Tyler Allgeier",
-      "Jonathon Brooks",
+      "Aaron Jones",
+      "D'Andre Swift",
+      "Chris Rodriguez Jr.",
+      "Bhayshul Tuten",
       "Rico Dowdle",
       "Kyle Monangai"
     ],
-    "WR": [
-      "Devontez Walker"
-    ],
+    "WR": [],
     "TE": [
       "Tucker Kraft",
       "Dalton Schultz"
@@ -30,42 +28,41 @@
       "Chop Robinson"
     ],
     "LB": [
-      "Jamien Sherwood",
-      "Henry To'oTo'o",
       "Eric Wilson",
-      "Jaden Dugger"
+      "Henry To'oTo'o",
+      "Jaden Dugger",
+      "Jamien Sherwood"
     ],
     "DB": [
-      "Jonas Sanker",
-      "Joshua Williams",
-      "Emmanuel McNeil-Warren"
+      "Emmanuel McNeil-Warren",
+      "Jonas Sanker"
     ],
     "IR": [
-      "Bhayshul Tuten",
+      "Jonathon Brooks",
       "RJ Harvey",
       "Zack Baun"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Jonathon Brooks — IR (reserve)",
-    "Bhayshul Tuten — O (IR slot)",
+    "Bhayshul Tuten — Q (reserve)",
+    "Jonathon Brooks — IR (IR slot)",
     "RJ Harvey — IR (IR slot)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 5:55 AM PT (/workspace/fantrax-raw-2026-11-28-am.json)",
+  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
-    "Jonathon Brooks — IR (reserve)"
+    "Bhayshul Tuten — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Jonathon Brooks — IR (reserve)",
-    "Bhayshul Tuten — O (IR slot)",
+    "Bhayshul Tuten — Q (reserve)",
+    "Jonathon Brooks — IR (IR slot)",
     "RJ Harvey — IR (IR slot)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 5:55 AM PT"
+  "updated": "2026-12-02",
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }

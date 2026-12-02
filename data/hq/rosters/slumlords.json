@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-11-28 5:55 AM PT",
+  "asOf": "2026-12-02 5:48 AM PT",
   "faabLeft": 0,
   "startingQB": "Jacoby Brissett",
   "roster": {
@@ -26,9 +26,9 @@
     ],
     "DL": [
       "Gregory Rousseau",
-      "Maxx Crosby",
       "Carl Granderson",
       "Jeffery Simmons",
+      "Maxx Crosby",
       "Jacob Martin"
     ],
     "LB": [
@@ -41,15 +41,14 @@
       "Talanoa Hufanga"
     ],
     "IR": [
-      "Drake Maye",
-      "Leonard Williams"
+      "Drake Maye"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Drake Maye — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-11-28 5:55 AM PT (/workspace/fantrax-raw-2026-11-28-am.json)",
+  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -57,6 +56,6 @@
   "flags": [
     "Drake Maye — O (IR slot)"
   ],
-  "updated": "2026-11-28",
-  "lastSynced": "2026-11-28 5:55 AM PT"
+  "updated": "2026-12-02",
+  "lastSynced": "2026-12-02 5:48 AM PT"
 }
