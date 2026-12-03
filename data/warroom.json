@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sample": false,
-  "asOf": "2026-12-02T15:20:00-08:00",
-  "lastUpdated": "2026-12-02T15:20:00-08:00",
+  "asOf": "2026-12-03T15:10:00-08:00",
+  "lastUpdated": "2026-12-03T15:10:00-08:00",
   "season": 2026,
   "week": 13,
   "opponent": {
@@ -10,11 +10,11 @@
     "name": "The Hypersecretors"
   },
   "freshness": {
-    "plan": "2026-12-02T15:20:00-08:00",
-    "roster": "2026-12-02T14:55:00-08:00",
-    "scores": "2026-12-02T14:55:00-08:00",
-    "waivers": "2026-12-02T14:55:00-08:00",
-    "news": "2026-12-02T15:00:00-08:00"
+    "plan": "2026-12-03T15:10:00-08:00",
+    "roster": "2026-12-03T14:57:00-08:00",
+    "scores": "2026-12-03T14:57:00-08:00",
+    "waivers": "2026-12-03T14:57:00-08:00",
+    "news": "2026-12-03T14:55:00-08:00"
   },
   "lockTimes": [
     {
@@ -45,9 +45,9 @@
       "pos": "QB",
       "nflTeam": "SF",
       "verdict": "START",
-      "reason": "@NYG Sun 10:00 AM PT (opp 23rd). Limited Wed (Shanahan via @RapSheet); Mac Jones also limited (ankle). Only QB on roster: add Bryce Young now (FA). 28.9 / 41.5 FP/G (season / last 3), W12 0.0, snaps W12 n/a (3-wk 94%)",
+      "reason": "@NYG Sun 10:00 AM PT (opp 23rd). Limited Wed (Shanahan via @RapSheet); Mac Jones also limited (ankle). Only QB on roster: Bryce Young gone (Doubtpfizer Thu); Deshaun Watson is the FA backup. 28.9 / 41.5 FP/G (season / last 3), W12 0.0, snaps W12 n/a (3-wk 94%)",
       "injury": "Q (ankle)",
-      "practice": "LP Wed"
+      "practice": "LP Wed, LP Thu"
     },
     {
       "slot": "RB",
@@ -67,7 +67,7 @@
       "verdict": "START",
       "reason": "vs SF Sun 10:00 AM PT (opp 26th). DNP Wed heel; Harbaugh expects him to play (@gregp_j). Fallback Lemon. 17.27 / 12.33 FP/G (season / last 3), W12 11.0, snaps W12 77% (3-wk 78%)",
       "injury": "Q (heel)",
-      "practice": "DNP Wed"
+      "practice": "DNP Wed, DNP Thu"
     },
     {
       "slot": "TE",
@@ -87,7 +87,7 @@
       "verdict": "WATCH",
       "reason": "vs WAS Sun 10:00 AM PT (opp 13th). DNP Wed shoulder (Saleh via @RotoWireNFL). If not full by Fri, start Sampson. 15.82 / 21.0 FP/G (season / last 3), W12 21.0, snaps W12 94% (3-wk 89%)",
       "injury": "Q (shoulder)",
-      "practice": "DNP Wed"
+      "practice": "DNP Wed, DNP Thu"
     },
     {
       "slot": "FLEX",
@@ -247,7 +247,7 @@
       "verdict": "OUT",
       "reason": "OUT W13, week-to-week (Rapoport via @rotoworld_fb). 11.39 / 3.5 FP/G (season / last 3), W12 2.0, snaps W12 15% (3-wk 52%)",
       "injury": "O (shoulder)",
-      "practice": ""
+      "practice": "DNP Thu"
     },
     {
       "slot": "IR",
@@ -274,26 +274,26 @@
     {
       "player": "Brock Purdy",
       "tag": "Q (ankle), Fantrax exp Dec 6",
-      "practice": "LP Wed",
-      "note": "Shanahan: limited Wed; Mac Jones also limited (ankle) (@RapSheet, Dec 2). Only QB on roster."
+      "practice": "LP Wed, LP Thu",
+      "note": "Limited again Thu (@RotoWireNFL via @Eric_Branch); expected to play per @mattbarrows (via @PropSims). Mac Jones also hurt."
     },
     {
       "player": "Malik Nabers",
       "tag": "Q (heel), Fantrax exp Dec 6",
-      "practice": "DNP Wed",
-      "note": "Harbaugh: \"nursing through something\", expects him to play (@gregp_j)."
+      "practice": "DNP Wed, DNP Thu",
+      "note": "Second straight DNP (heel) (@mwiggins92). Friday decides it."
     },
     {
       "player": "Chimere Dike",
       "tag": "Q (shoulder), Fantrax exp Dec 6",
-      "practice": "DNP Wed",
-      "note": "Saleh: will not practice Wed (@RotoWireNFL)."
+      "practice": "DNP Wed, DNP Thu",
+      "note": "DNP Thu shoulder (Titans report via @doorman812). Fassel: KR reps may be trimmed if he plays (@PaulKuharskyNFL)."
     },
     {
       "player": "Dallas Goedert",
       "tag": "Doubtful (shoulder), IR slot",
-      "practice": "",
-      "note": "Rapoport: will miss W13, week-to-week."
+      "practice": "DNP Thu",
+      "note": "OUT W13 (shoulder), week-to-week (@aroundtheleague)."
     },
     {
       "player": "Brock Bowers",
@@ -323,16 +323,16 @@
   "waivers": [
     {
       "rank": 1,
-      "player": "Bryce Young",
+      "player": "Deshaun Watson",
       "pos": "QB",
-      "nflTeam": "CAR",
-      "why": "ROS: free agent now (instant add, $0). Purdy insurance (LP Wed, Mac Jones also hurt). W13 @MIN is the toughest QB draw (1st).",
-      "stats": "22.55 / 19.0 FP/G (season / last 3), W12 30.0, snaps W12 100% (3-wk 100%), 91.0% rostered",
+      "nflTeam": "CLE",
+      "why": "WEEKLY: free agent now ($0, instant). Purdy insurance (LP Wed/Thu); Bryce Young taken by Doubtpfizer Thu 9:25 AM PT. vs CIN (11th).",
+      "stats": "18.4 / 22.0 FP/G (season / last 3), W12 18.0, snaps W12 99% (3-wk 100%), 65% rostered",
       "faabMin": 0,
       "faabMax": 0,
       "bid": 0,
       "drop": "Josh Downs",
-      "tag": "MUST"
+      "tag": "LIKE"
     },
     {
       "rank": 2,
@@ -349,15 +349,15 @@
     },
     {
       "rank": 3,
-      "player": "Deshaun Watson",
-      "pos": "QB",
-      "nflTeam": "CLE",
-      "why": "WEEKLY: alt to Young; vs CIN (11th) softer; 22.0 last-3, 99% snaps.",
-      "stats": "18.4 / 22.0 FP/G (season / last 3), W12 18.0, snaps W12 99% (3-wk 100%), 65.0% rostered",
+      "player": "Josh Jobe",
+      "pos": "DB",
+      "nflTeam": "SEA",
+      "why": "WEEKLY: free agent now ($0). vs DAL Mon (27th vs DB). Option over Lake (vs KC, 2nd) only if done before Thu 5:15 PM PT.",
+      "stats": "11.73 / 21.0 FP/G (season / last 3), W12 22.0, snaps W12 100% (3-wk 99%), 18% rostered",
       "faabMin": 0,
       "faabMax": 0,
       "bid": 0,
-      "drop": "Josh Downs",
+      "drop": "Trenton Simpson",
       "tag": "DART"
     }
   ],
@@ -564,8 +564,33 @@
   "news": [
     {
       "source": "Fantrax",
-      "time": "2026-12-02T14:55:00-08:00",
-      "text": "Wed 9 AM claims: Eddies won Makai Lemon $3 (FAAB $22). W13 vs The Hypersecretors (6-6) 0-0, Fantrax proj 198.1-187.5."
+      "time": "2026-12-03T14:57:00-08:00",
+      "text": "Thu moves: Doubtpfizer +Bryce Young/-Hunter Henry (9:25 AM); Newman +Wade Woodaz/-Jake Hummel (10:31 AM). W13 vs Hypersecretors 0-0, proj 197.2-186.2."
+    },
+    {
+      "source": "@RotoWireNFL (X)",
+      "time": "2026-12-03T14:50:00-08:00",
+      "text": "Purdy (ankle) limited again Thu. https://x.com/i/status/2128622999234343356"
+    },
+    {
+      "source": "@mwiggins92 (X)",
+      "time": "2026-12-03T13:17:00-08:00",
+      "text": "Nabers (heel) DNP Wed and Thu. https://x.com/i/status/2128599408224698475"
+    },
+    {
+      "source": "@doorman812 (X)",
+      "time": "2026-12-03T13:12:00-08:00",
+      "text": "Dike (shoulder) DNP Thu. https://x.com/i/status/2128598252186419343"
+    },
+    {
+      "source": "@PaulKuharskyNFL (X)",
+      "time": "2026-12-03T09:16:00-08:00",
+      "text": "Fassel: Dike KR reps could be trimmed if he plays. https://x.com/i/status/2128538869616537853"
+    },
+    {
+      "source": "Mike Woellert (Substack)",
+      "time": "2026-12-03T07:23:00-08:00",
+      "text": "KC@LAR: Rams allow league-low 27.3% pressure rate; sack edge is on the Rams side. https://mikewoellert.substack.com/p/thursday-football-idp-matchup-data-kc-lar"
     },
     {
       "source": "@RapSheet (X)",

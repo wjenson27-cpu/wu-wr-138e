@@ -1,22 +1,38 @@
 {
   "sample": false,
-  "asOf": "2026-12-02T14:55:00-08:00",
+  "asOf": "2026-12-03T14:57:00-08:00",
   "source": "Fantrax",
   "players": [
-    {
-      "player": "Bryce Young",
-      "pos": "QB",
-      "team": "CAR",
-      "fpg": 22.55,
-      "last3Fpg": 19.0,
-      "rosteredPct": 91.0
-    },
     {
       "player": "Drew Lock",
       "pos": "QB",
       "team": "SEA",
       "fpg": 21.0,
       "last3Fpg": 23.0,
+      "rosteredPct": 28.0
+    },
+    {
+      "player": "Amani Hooker",
+      "pos": "DB",
+      "team": "BUF",
+      "fpg": 20.9,
+      "last3Fpg": 10.33,
+      "rosteredPct": 89.0
+    },
+    {
+      "player": "Azeez Al-Shaair",
+      "pos": "LB",
+      "team": "HOU",
+      "fpg": 20.57,
+      "last3Fpg": 0.0,
+      "rosteredPct": 68.0
+    },
+    {
+      "player": "Kyler Gordon",
+      "pos": "DB",
+      "team": "CHI",
+      "fpg": 20.0,
+      "last3Fpg": 0.0,
       "rosteredPct": 33.0
     },
     {
@@ -33,7 +49,7 @@
       "team": "NO",
       "fpg": 19.09,
       "last3Fpg": 12.0,
-      "rosteredPct": 93.0
+      "rosteredPct": 91.0
     },
     {
       "player": "Jalen Hurts",
@@ -44,6 +60,14 @@
       "rosteredPct": 58.0
     },
     {
+      "player": "Andrew Wingard",
+      "pos": "DB",
+      "team": "ARI",
+      "fpg": 18.43,
+      "last3Fpg": 25.0,
+      "rosteredPct": 23.0
+    },
+    {
       "player": "Deshaun Watson",
       "pos": "QB",
       "team": "CLE",
@@ -52,12 +76,20 @@
       "rosteredPct": 65.0
     },
     {
+      "player": "Akeem Davis-Gaither",
+      "pos": "LB",
+      "team": "IND",
+      "fpg": 18.12,
+      "last3Fpg": 0.0,
+      "rosteredPct": 46.0
+    },
+    {
       "player": "Aaron Rodgers",
       "pos": "QB",
       "team": "(N/A)",
       "fpg": 17.4,
       "last3Fpg": 18.0,
-      "rosteredPct": 79.0
+      "rosteredPct": 49.0
     },
     {
       "player": "Geno Smith",
@@ -65,1359 +97,15 @@
       "team": "NYJ",
       "fpg": 17.17,
       "last3Fpg": 17.0,
-      "rosteredPct": 70.0
-    },
-    {
-      "player": "Jaxson Dart",
-      "pos": "QB",
-      "team": "NYG",
-      "fpg": 16.5,
-      "last3Fpg": 0.0,
-      "rosteredPct": 55.0
-    },
-    {
-      "player": "Gardner Minshew",
-      "pos": "QB",
-      "team": "ARI",
-      "fpg": 15.5,
-      "last3Fpg": 0.0,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "Fernando Mendoza",
-      "pos": "QB",
-      "team": "LV",
-      "fpg": 14.5,
-      "last3Fpg": 19.0,
-      "rosteredPct": 73.0
-    },
-    {
-      "player": "Malik Willis",
-      "pos": "QB",
-      "team": "MIA",
-      "fpg": 14.38,
-      "last3Fpg": 0.0,
-      "rosteredPct": 51.0
-    },
-    {
-      "player": "Bo Nix",
-      "pos": "QB",
-      "team": "DEN",
-      "fpg": 14.36,
-      "last3Fpg": 3.0,
-      "rosteredPct": 96.0
-    },
-    {
-      "player": "Michael Penix Jr.",
-      "pos": "QB",
-      "team": "ATL",
-      "fpg": 13.11,
-      "last3Fpg": 6.0,
-      "rosteredPct": 56.0
-    },
-    {
-      "player": "Kyler Murray",
-      "pos": "QB",
-      "team": "MIN",
-      "fpg": 12.5,
-      "last3Fpg": 0.0,
-      "rosteredPct": 56.0
-    },
-    {
-      "player": "J.J. McCarthy",
-      "pos": "QB",
-      "team": "NYG",
-      "fpg": 12.43,
-      "last3Fpg": 18.0,
-      "rosteredPct": 70.0
-    },
-    {
-      "player": "Justin Herbert",
-      "pos": "QB",
-      "team": "LAC",
-      "fpg": 12.4,
-      "last3Fpg": 22.0,
-      "rosteredPct": 79.0
-    },
-    {
-      "player": "Tyler Huntley",
-      "pos": "QB",
-      "team": "BAL",
-      "fpg": 11.4,
-      "last3Fpg": 0.0,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "Athan Kaliakmanis",
-      "pos": "QB",
-      "team": "WAS",
-      "fpg": 11.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Marcus Mariota",
-      "pos": "QB",
-      "team": "WAS",
-      "fpg": 10.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 13.0
-    },
-    {
-      "player": "Max Hurleman",
-      "pos": "RB",
-      "team": "PIT",
-      "fpg": 14.5,
-      "last3Fpg": 14.5,
-      "rosteredPct": 6.0
-    },
-    {
-      "player": "Dameon Pierce",
-      "pos": "RB",
-      "team": "CHI",
-      "fpg": 12.33,
-      "last3Fpg": 0.0,
-      "rosteredPct": 14.0
-    },
-    {
-      "player": "Emanuel Wilson",
-      "pos": "RB",
-      "team": "SEA",
-      "fpg": 11.62,
-      "last3Fpg": 0.0,
-      "rosteredPct": 34.0
-    },
-    {
-      "player": "Kenneth Gainwell",
-      "pos": "RB",
-      "team": "TB",
-      "fpg": 11.0,
-      "last3Fpg": 7.5,
-      "rosteredPct": 82.0
-    },
-    {
-      "player": "Jawhar Jordan",
-      "pos": "RB",
-      "team": "HOU",
-      "fpg": 11.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 4.0
-    },
-    {
-      "player": "Anthony Tyus",
-      "pos": "RB",
-      "team": "CAR",
-      "fpg": 9.89,
-      "last3Fpg": 12.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Dylan Laube",
-      "pos": "RB",
-      "team": "LV",
-      "fpg": 9.83,
-      "last3Fpg": 8.67,
-      "rosteredPct": 7.0
-    },
-    {
-      "player": "Khalil Herbert",
-      "pos": "RB",
-      "team": "ATL",
-      "fpg": 9.4,
-      "last3Fpg": 9.0,
-      "rosteredPct": 7.0
-    },
-    {
-      "player": "Kimani Vidal",
-      "pos": "RB",
-      "team": "LAC",
-      "fpg": 9.0,
-      "last3Fpg": 7.0,
-      "rosteredPct": 52.0
-    },
-    {
-      "player": "Keaton Mitchell",
-      "pos": "RB",
-      "team": "LAC",
-      "fpg": 8.5,
-      "last3Fpg": 3.0,
-      "rosteredPct": 54.0
-    },
-    {
-      "player": "Devon Achane",
-      "pos": "RB",
-      "team": "MIA",
-      "fpg": 8.33,
-      "last3Fpg": 0.0,
-      "rosteredPct": 62.0
-    },
-    {
-      "player": "Audric Estime",
-      "pos": "RB",
-      "team": "NO",
-      "fpg": 8.0,
-      "last3Fpg": 4.0,
-      "rosteredPct": 38.0
-    },
-    {
-      "player": "Raheim Sanders",
-      "pos": "RB",
-      "team": "CLE",
-      "fpg": 7.67,
-      "last3Fpg": 0.0,
-      "rosteredPct": 15.0
-    },
-    {
-      "player": "Kendre Miller",
-      "pos": "RB",
-      "team": "DAL",
-      "fpg": 7.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 25.0
-    },
-    {
-      "player": "Elijah Mitchell",
-      "pos": "RB",
-      "team": "(N/A)",
-      "fpg": 7.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 9.0
-    },
-    {
-      "player": "Tyler Goodson",
-      "pos": "RB",
-      "team": "DAL",
-      "fpg": 6.86,
-      "last3Fpg": 0.0,
-      "rosteredPct": 10.0
-    },
-    {
-      "player": "J.K. Dobbins",
-      "pos": "RB",
-      "team": "DEN",
-      "fpg": 6.6,
-      "last3Fpg": 0.0,
-      "rosteredPct": 87.0
-    },
-    {
-      "player": "Ameer Abdullah",
-      "pos": "RB",
-      "team": "JAX",
-      "fpg": 6.55,
-      "last3Fpg": 7.33,
-      "rosteredPct": 4.0
-    },
-    {
-      "player": "Jaydon Blue",
-      "pos": "RB",
-      "team": "(N/A)",
-      "fpg": 6.5,
-      "last3Fpg": -0.5,
-      "rosteredPct": 19.0
-    },
-    {
-      "player": "Ty Johnson",
-      "pos": "RB",
-      "team": "BUF",
-      "fpg": 6.11,
-      "last3Fpg": 6.67,
-      "rosteredPct": 23.0
-    },
-    {
-      "player": "Tyler Badie",
-      "pos": "RB",
-      "team": "DEN",
-      "fpg": 6.0,
-      "last3Fpg": 10.0,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Ronnie Rivers",
-      "pos": "RB",
-      "team": "LAR",
-      "fpg": 6.0,
-      "last3Fpg": 13.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Tank Bigsby",
-      "pos": "RB",
-      "team": "PHI",
-      "fpg": 6.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 47.0
-    },
-    {
-      "player": "Israel Abanikanda",
-      "pos": "RB",
-      "team": "DAL",
-      "fpg": 6.0,
-      "last3Fpg": 6.0,
-      "rosteredPct": 4.0
-    },
-    {
-      "player": "Jacob De Jesus",
-      "pos": "RB",
-      "team": "SEA",
-      "fpg": 6.0,
-      "last3Fpg": 6.0,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Lan Larison",
-      "pos": "RB",
-      "team": "NE",
-      "fpg": 5.8,
-      "last3Fpg": 8.0,
-      "rosteredPct": 9.0
-    },
-    {
-      "player": "MarShawn Lloyd",
-      "pos": "RB",
-      "team": "GB",
-      "fpg": 5.7,
-      "last3Fpg": 4.0,
-      "rosteredPct": 58.0
-    },
-    {
-      "player": "Jordan James",
-      "pos": "RB",
-      "team": "SF",
-      "fpg": 5.67,
-      "last3Fpg": 4.67,
-      "rosteredPct": 18.0
-    },
-    {
-      "player": "Devin Singletary",
-      "pos": "RB",
-      "team": "NYG",
-      "fpg": 5.5,
-      "last3Fpg": 2.0,
-      "rosteredPct": 42.0
-    },
-    {
-      "player": "Austin Ekeler",
-      "pos": "RB",
-      "team": "WAS",
-      "fpg": 5.5,
-      "last3Fpg": 8.33,
-      "rosteredPct": 37.0
-    },
-    {
-      "player": "Jacob Saylors",
-      "pos": "RB",
-      "team": "DET",
-      "fpg": 5.4,
-      "last3Fpg": 4.67,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "George Holani",
-      "pos": "RB",
-      "team": "SEA",
-      "fpg": 5.2,
-      "last3Fpg": 0.0,
-      "rosteredPct": 22.0
-    },
-    {
-      "player": "Jabari Small",
-      "pos": "RB",
-      "team": "DET",
-      "fpg": 5.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Isaiah Davis",
-      "pos": "RB",
-      "team": "NYJ",
-      "fpg": 4.83,
-      "last3Fpg": 12.0,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "Ray Davis",
-      "pos": "RB",
-      "team": "BUF",
-      "fpg": 4.82,
-      "last3Fpg": 5.0,
-      "rosteredPct": 36.0
-    },
-    {
-      "player": "Kene Nwangwu",
-      "pos": "RB",
-      "team": "NYJ",
-      "fpg": 4.75,
-      "last3Fpg": 2.67,
-      "rosteredPct": 1.0
-    },
-    {
-      "player": "Pierre Strong Jr.",
-      "pos": "RB",
-      "team": "GB",
-      "fpg": 4.6,
-      "last3Fpg": 0.0,
-      "rosteredPct": 6.0
-    },
-    {
-      "player": "Rasheen Ali",
-      "pos": "RB",
-      "team": "BAL",
-      "fpg": 4.42,
-      "last3Fpg": 2.33,
-      "rosteredPct": 4.0
-    },
-    {
-      "player": "Kaleb Johnson",
-      "pos": "RB",
-      "team": "GB",
-      "fpg": 4.33,
-      "last3Fpg": 4.5,
-      "rosteredPct": 52.0
-    },
-    {
-      "player": "Salvon Ahmed",
-      "pos": "RB",
-      "team": "CHI",
-      "fpg": 4.33,
-      "last3Fpg": 5.5,
-      "rosteredPct": 1.0
-    },
-    {
-      "player": "Jaylin Noel",
-      "pos": "WR",
-      "team": "HOU",
-      "fpg": 15.86,
-      "last3Fpg": 0.0,
-      "rosteredPct": 33.0
-    },
-    {
-      "player": "Michael Wilson",
-      "pos": "WR",
-      "team": "ARI",
-      "fpg": 13.78,
-      "last3Fpg": 0.0,
-      "rosteredPct": 64.0
-    },
-    {
-      "player": "Kolbe Katsis",
-      "pos": "WR",
-      "team": "DEN",
-      "fpg": 13.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Tyquan Thornton",
-      "pos": "WR",
-      "team": "KC",
-      "fpg": 12.5,
-      "last3Fpg": 0.0,
-      "rosteredPct": 17.0
-    },
-    {
-      "player": "Malik Washington",
-      "pos": "WR",
-      "team": "MIA",
-      "fpg": 11.36,
-      "last3Fpg": 9.67,
-      "rosteredPct": 82.0
-    },
-    {
-      "player": "Adonai Mitchell",
-      "pos": "WR",
-      "team": "NYJ",
-      "fpg": 11.0,
-      "last3Fpg": 11.33,
-      "rosteredPct": 77.0
-    },
-    {
-      "player": "Tre Tucker",
-      "pos": "WR",
-      "team": "LV",
-      "fpg": 10.92,
-      "last3Fpg": 3.67,
-      "rosteredPct": 86.0
-    },
-    {
-      "player": "Ashton Dulin",
-      "pos": "WR",
-      "team": "IND",
-      "fpg": 10.12,
-      "last3Fpg": 12.67,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "Jaylin Lane",
-      "pos": "WR",
-      "team": "WAS",
-      "fpg": 10.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 7.0
-    },
-    {
-      "player": "Ke'Shawn Williams",
-      "pos": "WR",
-      "team": "ARI",
-      "fpg": 10.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 1.0
-    },
-    {
-      "player": "Deven Thompkins",
-      "pos": "WR",
-      "team": "LV",
-      "fpg": 10.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Mack Hollins",
-      "pos": "WR",
-      "team": "NE",
-      "fpg": 9.57,
-      "last3Fpg": 10.5,
-      "rosteredPct": 42.0
-    },
-    {
-      "player": "Kaden Wetjen",
-      "pos": "WR",
-      "team": "PIT",
-      "fpg": 9.44,
-      "last3Fpg": 13.0,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Demario Douglas",
-      "pos": "WR",
-      "team": "NE",
-      "fpg": 9.36,
-      "last3Fpg": 2.0,
-      "rosteredPct": 66.0
-    },
-    {
-      "player": "Keenan Allen",
-      "pos": "WR",
-      "team": "SF",
-      "fpg": 9.27,
-      "last3Fpg": 6.67,
-      "rosteredPct": 82.0
-    },
-    {
-      "player": "Chris Moore",
-      "pos": "WR",
-      "team": "BAL",
-      "fpg": 9.2,
-      "last3Fpg": 8.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Romeo Doubs",
-      "pos": "WR",
-      "team": "NE",
-      "fpg": 9.17,
-      "last3Fpg": 0.0,
-      "rosteredPct": 71.0
-    },
-    {
-      "player": "Isaiah Williams",
-      "pos": "WR",
-      "team": "NYJ",
-      "fpg": 9.09,
-      "last3Fpg": 3.5,
-      "rosteredPct": 11.0
-    },
-    {
-      "player": "Austin Trammell",
-      "pos": "WR",
-      "team": "JAX",
-      "fpg": 9.0,
-      "last3Fpg": 9.0,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Terry McLaurin",
-      "pos": "WR",
-      "team": "WAS",
-      "fpg": 8.8,
-      "last3Fpg": 0.0,
-      "rosteredPct": 54.0
-    },
-    {
-      "player": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "fpg": 8.73,
-      "last3Fpg": 6.67,
-      "rosteredPct": 55.0
-    },
-    {
-      "player": "Ryan Flournoy",
-      "pos": "WR",
-      "team": "DAL",
-      "fpg": 8.58,
-      "last3Fpg": 7.0,
-      "rosteredPct": 85.0
-    },
-    {
-      "player": "Skyy Moore",
-      "pos": "WR",
-      "team": "GB",
-      "fpg": 8.57,
-      "last3Fpg": 5.0,
-      "rosteredPct": 7.0
-    },
-    {
-      "player": "Jalen Brooks",
-      "pos": "WR",
-      "team": "ARI",
-      "fpg": 8.57,
-      "last3Fpg": 0.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Dontayvion Wicks",
-      "pos": "WR",
-      "team": "PHI",
-      "fpg": 8.5,
-      "last3Fpg": 0.0,
-      "rosteredPct": 44.0
-    },
-    {
-      "player": "Pat Bryant",
-      "pos": "WR",
-      "team": "DEN",
-      "fpg": 8.43,
-      "last3Fpg": 7.0,
-      "rosteredPct": 61.0
-    },
-    {
-      "player": "Wan'Dale Robinson",
-      "pos": "WR",
-      "team": "TEN",
-      "fpg": 8.33,
-      "last3Fpg": 4.0,
-      "rosteredPct": 67.0
-    },
-    {
-      "player": "Kayshon Boutte",
-      "pos": "WR",
-      "team": "HOU",
-      "fpg": 8.3,
-      "last3Fpg": 6.0,
-      "rosteredPct": 43.0
-    },
-    {
-      "player": "Kalif Raymond",
-      "pos": "WR",
-      "team": "CHI",
-      "fpg": 8.18,
-      "last3Fpg": 3.5,
-      "rosteredPct": 38.0
-    },
-    {
-      "player": "Darius Cooper",
-      "pos": "WR",
-      "team": "PHI",
-      "fpg": 8.09,
-      "last3Fpg": 7.5,
-      "rosteredPct": 23.0
-    },
-    {
-      "player": "Roman Wilson",
-      "pos": "WR",
-      "team": "PIT",
-      "fpg": 8.0,
-      "last3Fpg": 5.5,
-      "rosteredPct": 38.0
-    },
-    {
-      "player": "Jimmy Horn",
-      "pos": "WR",
-      "team": "CLE",
-      "fpg": 8.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 3.0
-    },
-    {
-      "player": "Greg Dortch",
-      "pos": "WR",
-      "team": "BUF",
-      "fpg": 7.82,
-      "last3Fpg": 6.0,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Charlie Jones",
-      "pos": "WR",
-      "team": "NYG",
-      "fpg": 7.67,
-      "last3Fpg": 0.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Tre Harris",
-      "pos": "WR",
-      "team": "LAC",
-      "fpg": 7.3,
-      "last3Fpg": 9.33,
-      "rosteredPct": 51.0
-    },
-    {
-      "player": "Keon Coleman",
-      "pos": "WR",
-      "team": "BUF",
-      "fpg": 7.09,
-      "last3Fpg": 1.67,
-      "rosteredPct": 64.0
-    },
-    {
-      "player": "Cooper Kupp",
-      "pos": "WR",
-      "team": "SEA",
-      "fpg": 7.09,
-      "last3Fpg": 11.5,
-      "rosteredPct": 49.0
-    },
-    {
-      "player": "Kyle Williams",
-      "pos": "WR",
-      "team": "NE",
-      "fpg": 7.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 20.0
-    },
-    {
-      "player": "Xavier Smith",
-      "pos": "WR",
-      "team": "LAR",
-      "fpg": 7.0,
-      "last3Fpg": 8.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "fpg": 6.8,
-      "last3Fpg": 9.0,
-      "rosteredPct": 27.0
-    },
-    {
-      "player": "Rashod Bateman",
-      "pos": "WR",
-      "team": "BAL",
-      "fpg": 6.75,
-      "last3Fpg": 9.0,
-      "rosteredPct": 38.0
-    },
-    {
-      "player": "Marvin Harrison",
-      "pos": "WR",
-      "team": "HOU",
-      "fpg": 6.75,
-      "last3Fpg": 16.0,
-      "rosteredPct": 74.0
-    },
-    {
-      "player": "Devin Duvernay",
-      "pos": "WR",
-      "team": "(N/A)",
-      "fpg": 6.58,
-      "last3Fpg": 5.67,
-      "rosteredPct": 6.0
-    },
-    {
-      "player": "Marvin Mims",
-      "pos": "WR",
-      "team": "DEN",
-      "fpg": 6.44,
-      "last3Fpg": 5.5,
-      "rosteredPct": 17.0
-    },
-    {
-      "player": "Sterling Shepard",
-      "pos": "WR",
-      "team": "NYJ",
-      "fpg": 6.33,
-      "last3Fpg": 16.0,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Dalton Schultz",
-      "pos": "TE",
-      "team": "HOU",
-      "fpg": 11.73,
-      "last3Fpg": 9.17,
-      "rosteredPct": 67.0
-    },
-    {
-      "player": "Michael Mayer",
-      "pos": "TE",
-      "team": "LV",
-      "fpg": 11.62,
-      "last3Fpg": 9.5,
-      "rosteredPct": 62.0
-    },
-    {
-      "player": "Darren Waller",
-      "pos": "TE",
-      "team": "CAR",
-      "fpg": 10.86,
-      "last3Fpg": 6.17,
-      "rosteredPct": 58.0
-    },
-    {
-      "player": "Juwan Johnson",
-      "pos": "TE",
-      "team": "NO",
-      "fpg": 10.4,
-      "last3Fpg": 2.75,
-      "rosteredPct": 76.0
-    },
-    {
-      "player": "Mason Taylor",
-      "pos": "TE",
-      "team": "NYJ",
-      "fpg": 8.1,
-      "last3Fpg": 8.0,
-      "rosteredPct": 32.0
-    },
-    {
-      "player": "Tommy Tremble",
-      "pos": "TE",
-      "team": "CAR",
-      "fpg": 7.59,
-      "last3Fpg": 5.0,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "Eli Raridon",
-      "pos": "TE",
-      "team": "NE",
-      "fpg": 7.5,
-      "last3Fpg": 6.75,
-      "rosteredPct": 29.0
-    },
-    {
-      "player": "Jake Ferguson",
-      "pos": "TE",
-      "team": "DAL",
-      "fpg": 7.39,
-      "last3Fpg": 0.0,
-      "rosteredPct": 59.0
-    },
-    {
-      "player": "Darnell Washington",
-      "pos": "TE",
-      "team": "PIT",
-      "fpg": 7.36,
-      "last3Fpg": 2.83,
-      "rosteredPct": 29.0
-    },
-    {
-      "player": "Kenyon Sadiq",
-      "pos": "TE",
-      "team": "NYJ",
-      "fpg": 6.96,
-      "last3Fpg": 4.33,
-      "rosteredPct": 56.0
-    },
-    {
-      "player": "Cade Otton",
-      "pos": "TE",
-      "team": "TB",
-      "fpg": 6.86,
-      "last3Fpg": 8.25,
-      "rosteredPct": 34.0
-    },
-    {
-      "player": "Gunnar Helm",
-      "pos": "TE",
-      "team": "TEN",
-      "fpg": 6.18,
-      "last3Fpg": 6.5,
-      "rosteredPct": 30.0
-    },
-    {
-      "player": "Colby Parkinson",
-      "pos": "TE",
-      "team": "LAR",
-      "fpg": 6.17,
-      "last3Fpg": 3.75,
-      "rosteredPct": 22.0
-    },
-    {
-      "player": "Noah Gray",
-      "pos": "TE",
-      "team": "KC",
-      "fpg": 5.95,
-      "last3Fpg": 5.17,
-      "rosteredPct": 10.0
-    },
-    {
-      "player": "Brevyn Spann-Ford",
-      "pos": "TE",
-      "team": "DAL",
-      "fpg": 5.75,
-      "last3Fpg": 5.67,
-      "rosteredPct": 15.0
-    },
-    {
-      "player": "Mitchell Evans",
-      "pos": "TE",
-      "team": "CAR",
-      "fpg": 5.73,
-      "last3Fpg": 10.33,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Elijah Higgins",
-      "pos": "TE",
-      "team": "ARI",
-      "fpg": 5.54,
-      "last3Fpg": 1.17,
-      "rosteredPct": 7.0
-    },
-    {
-      "player": "Noah Fant",
-      "pos": "TE",
-      "team": "NO",
-      "fpg": 5.45,
-      "last3Fpg": 2.0,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "Tanner Hudson",
-      "pos": "TE",
-      "team": "CIN",
-      "fpg": 5.38,
-      "last3Fpg": 0.0,
-      "rosteredPct": 1.0
-    },
-    {
-      "player": "Oronde Gadsden",
-      "pos": "TE",
-      "team": "LAC",
-      "fpg": 5.09,
-      "last3Fpg": 0.5,
-      "rosteredPct": 41.0
-    },
-    {
-      "player": "Davis Allen",
-      "pos": "TE",
-      "team": "LAR",
-      "fpg": 4.86,
-      "last3Fpg": 6.75,
-      "rosteredPct": 3.0
-    },
-    {
-      "player": "Foster Moreau",
-      "pos": "TE",
-      "team": "HOU",
-      "fpg": 4.45,
-      "last3Fpg": 0.5,
-      "rosteredPct": 3.0
-    },
-    {
-      "player": "James Mitchell",
-      "pos": "TE",
-      "team": "DAL",
-      "fpg": 4.4,
-      "last3Fpg": 2.67,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Charlie Kolar",
-      "pos": "TE",
-      "team": "LAC",
-      "fpg": 4.22,
-      "last3Fpg": 2.0,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Cole Kmet",
-      "pos": "TE",
-      "team": "CHI",
-      "fpg": 4.21,
-      "last3Fpg": 0.0,
-      "rosteredPct": 13.0
-    },
-    {
-      "player": "David Njoku",
-      "pos": "TE",
-      "team": "LAC",
-      "fpg": 4.2,
-      "last3Fpg": 1.83,
-      "rosteredPct": 25.0
-    },
-    {
-      "player": "Nate Boerkircher",
-      "pos": "TE",
-      "team": "JAX",
-      "fpg": 4.05,
-      "last3Fpg": 1.5,
-      "rosteredPct": 10.0
-    },
-    {
-      "player": "Josh Cuevas",
-      "pos": "TE",
-      "team": "BAL",
-      "fpg": 4.0,
-      "last3Fpg": 3.5,
-      "rosteredPct": 6.0
-    },
-    {
-      "player": "Dawson Knox",
-      "pos": "TE",
-      "team": "BUF",
-      "fpg": 4.0,
-      "last3Fpg": 2.67,
-      "rosteredPct": 15.0
-    },
-    {
-      "player": "Jack Endries",
-      "pos": "TE",
-      "team": "CIN",
-      "fpg": 3.81,
-      "last3Fpg": 7.0,
-      "rosteredPct": 3.0
-    },
-    {
-      "player": "D.J. Wonnum",
-      "pos": "DL",
-      "team": "DET",
-      "fpg": 15.44,
-      "last3Fpg": 27.0,
-      "rosteredPct": 47.0
-    },
-    {
-      "player": "DeForest Buckner",
-      "pos": "DL",
-      "team": "SF",
-      "fpg": 15.27,
-      "last3Fpg": 15.67,
-      "rosteredPct": 76.0
-    },
-    {
-      "player": "Lukas Van Ness",
-      "pos": "DL",
-      "team": "GB",
-      "fpg": 14.18,
-      "last3Fpg": 12.0,
-      "rosteredPct": 62.0
-    },
-    {
-      "player": "Mason Graham",
-      "pos": "DL",
-      "team": "CLE",
-      "fpg": 14.11,
-      "last3Fpg": 11.5,
-      "rosteredPct": 59.0
-    },
-    {
-      "player": "Jalen Carter",
-      "pos": "DL",
-      "team": "PHI",
-      "fpg": 14.0,
-      "last3Fpg": 10.0,
       "rosteredPct": 69.0
     },
     {
-      "player": "Jalen Redmond",
-      "pos": "DL",
-      "team": "MIN",
-      "fpg": 13.45,
-      "last3Fpg": 21.0,
-      "rosteredPct": 48.0
-    },
-    {
-      "player": "Jadeveon Clowney",
-      "pos": "DL",
-      "team": "HOU",
-      "fpg": 13.11,
-      "last3Fpg": 18.0,
-      "rosteredPct": 28.0
-    },
-    {
-      "player": "Josh Uche",
-      "pos": "DL",
-      "team": "MIA",
-      "fpg": 13.09,
-      "last3Fpg": 8.67,
-      "rosteredPct": 50.0
-    },
-    {
-      "player": "Adetomiwa Adebawore",
-      "pos": "DL",
-      "team": "IND",
-      "fpg": 13.08,
-      "last3Fpg": 20.67,
-      "rosteredPct": 37.0
-    },
-    {
-      "player": "Dexter Lawrence",
-      "pos": "DL",
-      "team": "CIN",
-      "fpg": 13.0,
-      "last3Fpg": 5.33,
-      "rosteredPct": 72.0
-    },
-    {
-      "player": "Cameron Heyward",
-      "pos": "DL",
-      "team": "PIT",
-      "fpg": 13.0,
-      "last3Fpg": 11.0,
-      "rosteredPct": 60.0
-    },
-    {
-      "player": "Byron Murphy",
-      "pos": "DL",
-      "team": "SEA",
-      "fpg": 12.73,
-      "last3Fpg": 15.0,
-      "rosteredPct": 59.0
-    },
-    {
-      "player": "Jaelan Phillips",
-      "pos": "DL",
-      "team": "CAR",
-      "fpg": 12.62,
-      "last3Fpg": 20.0,
-      "rosteredPct": 34.0
-    },
-    {
-      "player": "Tuli Tuipulotu",
-      "pos": "DL",
-      "team": "LAC",
-      "fpg": 12.55,
-      "last3Fpg": 3.33,
-      "rosteredPct": 54.0
-    },
-    {
-      "player": "Leonard Williams",
-      "pos": "DL",
-      "team": "SEA",
-      "fpg": 12.22,
-      "last3Fpg": 4.0,
-      "rosteredPct": 58.0
-    },
-    {
-      "player": "Nick Herbig",
-      "pos": "DL",
-      "team": "PIT",
-      "fpg": 12.1,
-      "last3Fpg": 12.5,
-      "rosteredPct": 26.0
-    },
-    {
-      "player": "Malcolm Roach",
-      "pos": "DL",
-      "team": "DEN",
-      "fpg": 11.82,
-      "last3Fpg": 8.5,
-      "rosteredPct": 36.0
-    },
-    {
-      "player": "Dayo Odeyingbo",
-      "pos": "DL",
-      "team": "CHI",
-      "fpg": 11.8,
-      "last3Fpg": 0.0,
-      "rosteredPct": 19.0
-    },
-    {
-      "player": "Danielle Hunter",
-      "pos": "DL",
-      "team": "HOU",
-      "fpg": 11.75,
-      "last3Fpg": 0.0,
-      "rosteredPct": 72.0
-    },
-    {
-      "player": "Nik Bonitto",
-      "pos": "DL",
-      "team": "DEN",
-      "fpg": 11.64,
-      "last3Fpg": 14.0,
-      "rosteredPct": 51.0
-    },
-    {
-      "player": "Maliek Collins",
-      "pos": "DL",
-      "team": "CLE",
-      "fpg": 11.4,
-      "last3Fpg": 13.0,
-      "rosteredPct": 17.0
-    },
-    {
-      "player": "Elijah Williams",
-      "pos": "DL",
-      "team": "MIN",
-      "fpg": 11.25,
-      "last3Fpg": 11.33,
-      "rosteredPct": 7.0
-    },
-    {
-      "player": "YaYa Diaby",
-      "pos": "DL",
-      "team": "TB",
-      "fpg": 11.1,
-      "last3Fpg": 12.0,
-      "rosteredPct": 24.0
-    },
-    {
-      "player": "Demarcus Lawrence",
-      "pos": "DL",
-      "team": "SEA",
-      "fpg": 11.0,
-      "last3Fpg": 18.5,
-      "rosteredPct": 41.0
-    },
-    {
-      "player": "Zach Sieler",
-      "pos": "DL",
-      "team": "MIA",
-      "fpg": 11.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 32.0
-    },
-    {
-      "player": "Nolan Smith",
-      "pos": "DL",
-      "team": "PHI",
-      "fpg": 10.8,
-      "last3Fpg": 11.0,
-      "rosteredPct": 22.0
-    },
-    {
-      "player": "Travis Jones",
-      "pos": "DL",
-      "team": "BAL",
-      "fpg": 10.75,
-      "last3Fpg": 19.0,
-      "rosteredPct": 21.0
-    },
-    {
-      "player": "Alim McNeill",
-      "pos": "DL",
-      "team": "DET",
-      "fpg": 10.73,
-      "last3Fpg": 8.67,
-      "rosteredPct": 35.0
-    },
-    {
-      "player": "Grover Stewart",
-      "pos": "DL",
-      "team": "IND",
-      "fpg": 10.67,
-      "last3Fpg": 18.67,
-      "rosteredPct": 17.0
-    },
-    {
-      "player": "Ashton Gillotte",
-      "pos": "DL",
+      "player": "Nohl Williams",
+      "pos": "DB",
       "team": "KC",
-      "fpg": 10.64,
-      "last3Fpg": 15.67,
-      "rosteredPct": 21.0
-    },
-    {
-      "player": "Alex Highsmith",
-      "pos": "DL",
-      "team": "PIT",
-      "fpg": 10.6,
-      "last3Fpg": 13.5,
-      "rosteredPct": 41.0
-    },
-    {
-      "player": "Tommy Togiai",
-      "pos": "DL",
-      "team": "HOU",
-      "fpg": 10.55,
-      "last3Fpg": 11.33,
-      "rosteredPct": 25.0
-    },
-    {
-      "player": "Osa Odighizuwa",
-      "pos": "DL",
-      "team": "SF",
-      "fpg": 10.55,
-      "last3Fpg": 18.0,
-      "rosteredPct": 19.0
-    },
-    {
-      "player": "Donovan Ezeiruaku",
-      "pos": "DL",
-      "team": "DAL",
-      "fpg": 10.45,
-      "last3Fpg": 12.5,
-      "rosteredPct": 57.0
-    },
-    {
-      "player": "Travon Walker",
-      "pos": "DL",
-      "team": "JAX",
-      "fpg": 10.36,
-      "last3Fpg": 11.33,
-      "rosteredPct": 57.0
-    },
-    {
-      "player": "Deone Walker",
-      "pos": "DL",
-      "team": "BUF",
-      "fpg": 10.36,
-      "last3Fpg": 8.67,
-      "rosteredPct": 39.0
-    },
-    {
-      "player": "Montez Sweat",
-      "pos": "DL",
-      "team": "CHI",
-      "fpg": 10.33,
-      "last3Fpg": 15.0,
-      "rosteredPct": 60.0
-    },
-    {
-      "player": "K'Lavon Chaisson",
-      "pos": "DL",
-      "team": "WAS",
-      "fpg": 10.18,
-      "last3Fpg": 7.0,
-      "rosteredPct": 37.0
-    },
-    {
-      "player": "Abdul Carter",
-      "pos": "DL",
-      "team": "NYG",
-      "fpg": 10.09,
+      "fpg": 16.27,
       "last3Fpg": 16.33,
-      "rosteredPct": 55.0
-    },
-    {
-      "player": "Derrick Brown",
-      "pos": "DL",
-      "team": "CAR",
-      "fpg": 10.09,
-      "last3Fpg": 12.33,
-      "rosteredPct": 55.0
-    },
-    {
-      "player": "Azeez Al-Shaair",
-      "pos": "LB",
-      "team": "HOU",
-      "fpg": 20.57,
-      "last3Fpg": 0.0,
-      "rosteredPct": 70.0
-    },
-    {
-      "player": "Akeem Davis-Gaither",
-      "pos": "LB",
-      "team": "IND",
-      "fpg": 18.12,
-      "last3Fpg": 0.0,
-      "rosteredPct": 48.0
+      "rosteredPct": 44.0
     },
     {
       "player": "Elijah Ponder",
@@ -1428,324 +116,12 @@
       "rosteredPct": 38.0
     },
     {
-      "player": "DeMarvion Overshown",
-      "pos": "LB",
-      "team": "DAL",
-      "fpg": 15.17,
-      "last3Fpg": 13.0,
-      "rosteredPct": 47.0
-    },
-    {
-      "player": "Alex Anzalone",
-      "pos": "LB",
-      "team": "TB",
-      "fpg": 13.73,
-      "last3Fpg": 8.5,
-      "rosteredPct": 54.0
-    },
-    {
-      "player": "Omar Speights",
-      "pos": "LB",
-      "team": "LAR",
-      "fpg": 13.55,
-      "last3Fpg": 9.0,
-      "rosteredPct": 24.0
-    },
-    {
-      "player": "Tavius Robinson",
-      "pos": "LB",
-      "team": "BAL",
-      "fpg": 13.17,
+      "player": "Jaylin Noel",
+      "pos": "WR",
+      "team": "HOU",
+      "fpg": 15.86,
       "last3Fpg": 0.0,
-      "rosteredPct": 14.0
-    },
-    {
-      "player": "Leo Chenal",
-      "pos": "LB",
-      "team": "WAS",
-      "fpg": 13.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 16.0
-    },
-    {
-      "player": "Derick Hall",
-      "pos": "LB",
-      "team": "SEA",
-      "fpg": 12.64,
-      "last3Fpg": 21.0,
-      "rosteredPct": 16.0
-    },
-    {
-      "player": "Justin Strnad",
-      "pos": "LB",
-      "team": "DEN",
-      "fpg": 11.73,
-      "last3Fpg": 7.0,
-      "rosteredPct": 18.0
-    },
-    {
-      "player": "Del'Shawn Phillips",
-      "pos": "LB",
-      "team": "LAC",
-      "fpg": 11.73,
-      "last3Fpg": 16.33,
-      "rosteredPct": 10.0
-    },
-    {
-      "player": "Jaden Dugger",
-      "pos": "LB",
-      "team": "SF",
-      "fpg": 11.55,
-      "last3Fpg": 6.0,
-      "rosteredPct": 33.0
-    },
-    {
-      "player": "David Walker",
-      "pos": "LB",
-      "team": "TB",
-      "fpg": 11.45,
-      "last3Fpg": 15.0,
-      "rosteredPct": 13.0
-    },
-    {
-      "player": "Danny Stutsman",
-      "pos": "LB",
-      "team": "NO",
-      "fpg": 11.0,
-      "last3Fpg": 17.33,
-      "rosteredPct": 17.0
-    },
-    {
-      "player": "Jayson Oweh",
-      "pos": "LB",
-      "team": "WAS",
-      "fpg": 10.82,
-      "last3Fpg": 11.67,
-      "rosteredPct": 27.0
-    },
-    {
-      "player": "Princely Umanmielen",
-      "pos": "LB",
-      "team": "CAR",
-      "fpg": 10.18,
-      "last3Fpg": 14.0,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "T.J. Edwards",
-      "pos": "LB",
-      "team": "CHI",
-      "fpg": 9.44,
-      "last3Fpg": 14.5,
-      "rosteredPct": 44.0
-    },
-    {
-      "player": "Patrick Jones",
-      "pos": "LB",
-      "team": "CAR",
-      "fpg": 9.25,
-      "last3Fpg": 8.5,
-      "rosteredPct": 10.0
-    },
-    {
-      "player": "Zaven Collins",
-      "pos": "LB",
-      "team": "ARI",
-      "fpg": 9.17,
-      "last3Fpg": 8.33,
-      "rosteredPct": 14.0
-    },
-    {
-      "player": "Troy Dye",
-      "pos": "LB",
-      "team": "LAC",
-      "fpg": 8.82,
-      "last3Fpg": 6.67,
-      "rosteredPct": 8.0
-    },
-    {
-      "player": "Quandarrius Robinson",
-      "pos": "LB",
-      "team": "DEN",
-      "fpg": 8.36,
-      "last3Fpg": 3.5,
-      "rosteredPct": 12.0
-    },
-    {
-      "player": "Maema Njongmeta",
-      "pos": "LB",
-      "team": "(N/A)",
-      "fpg": 8.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Jimmy Rolder",
-      "pos": "LB",
-      "team": "DET",
-      "fpg": 7.8,
-      "last3Fpg": 0.0,
-      "rosteredPct": 8.0
-    },
-    {
-      "player": "Jeremiah Moon",
-      "pos": "LB",
-      "team": "(N/A)",
-      "fpg": 7.5,
-      "last3Fpg": 0.0,
-      "rosteredPct": 0.0
-    },
-    {
-      "player": "Josaiah Stewart",
-      "pos": "LB",
-      "team": "LAR",
-      "fpg": 7.27,
-      "last3Fpg": 3.0,
-      "rosteredPct": 9.0
-    },
-    {
-      "player": "Trevor Nowaske",
-      "pos": "LB",
-      "team": "DET",
-      "fpg": 7.09,
-      "last3Fpg": 11.67,
-      "rosteredPct": 4.0
-    },
-    {
-      "player": "Jack Cochrane",
-      "pos": "LB",
-      "team": "KC",
-      "fpg": 6.73,
-      "last3Fpg": 6.0,
-      "rosteredPct": 4.0
-    },
-    {
-      "player": "Cody Barton",
-      "pos": "LB",
-      "team": "TEN",
-      "fpg": 6.7,
-      "last3Fpg": 0.5,
-      "rosteredPct": 24.0
-    },
-    {
-      "player": "Austin Ajiake",
-      "pos": "LB",
-      "team": "IND",
-      "fpg": 6.7,
-      "last3Fpg": 8.33,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Branson Combs",
-      "pos": "LB",
-      "team": "JAX",
-      "fpg": 6.64,
-      "last3Fpg": 1.33,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Jalyx Hunt",
-      "pos": "LB",
-      "team": "PHI",
-      "fpg": 6.6,
-      "last3Fpg": 4.5,
-      "rosteredPct": 18.0
-    },
-    {
-      "player": "K.J. Britt",
-      "pos": "LB",
-      "team": "DET",
-      "fpg": 6.6,
-      "last3Fpg": 10.33,
-      "rosteredPct": 4.0
-    },
-    {
-      "player": "Kayvon Thibodeaux",
-      "pos": "LB",
-      "team": "NYG",
-      "fpg": 6.55,
-      "last3Fpg": 11.67,
-      "rosteredPct": 26.0
-    },
-    {
-      "player": "Dondrea Tillman",
-      "pos": "LB",
-      "team": "DEN",
-      "fpg": 6.5,
-      "last3Fpg": 2.5,
-      "rosteredPct": 6.0
-    },
-    {
-      "player": "Dennis Gardeck",
-      "pos": "LB",
-      "team": "JAX",
-      "fpg": 6.36,
-      "last3Fpg": 7.0,
-      "rosteredPct": 9.0
-    },
-    {
-      "player": "Noah Sewell",
-      "pos": "LB",
-      "team": "CHI",
-      "fpg": 6.14,
-      "last3Fpg": 7.0,
-      "rosteredPct": 10.0
-    },
-    {
-      "player": "Jaylon Carlies",
-      "pos": "LB",
-      "team": "IND",
-      "fpg": 6.14,
-      "last3Fpg": 0.0,
-      "rosteredPct": 8.0
-    },
-    {
-      "player": "Trevis Gipson",
-      "pos": "LB",
-      "team": "CAR",
-      "fpg": 5.55,
-      "last3Fpg": 7.33,
-      "rosteredPct": 2.0
-    },
-    {
-      "player": "Jonah Elliss",
-      "pos": "LB",
-      "team": "DEN",
-      "fpg": 5.33,
-      "last3Fpg": 0.0,
-      "rosteredPct": 8.0
-    },
-    {
-      "player": "Kain Medrano",
-      "pos": "LB",
-      "team": "WAS",
-      "fpg": 5.18,
-      "last3Fpg": 4.0,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Amani Hooker",
-      "pos": "DB",
-      "team": "BUF",
-      "fpg": 20.9,
-      "last3Fpg": 10.33,
-      "rosteredPct": 90.0
-    },
-    {
-      "player": "Kyler Gordon",
-      "pos": "DB",
-      "team": "CHI",
-      "fpg": 20.0,
-      "last3Fpg": 0.0,
-      "rosteredPct": 34.0
-    },
-    {
-      "player": "Nohl Williams",
-      "pos": "DB",
-      "team": "KC",
-      "fpg": 16.27,
-      "last3Fpg": 16.33,
-      "rosteredPct": 44.0
+      "rosteredPct": 32.0
     },
     {
       "player": "Deonte Banks",
@@ -1769,7 +145,15 @@
       "team": "MIA",
       "fpg": 15.55,
       "last3Fpg": 20.33,
-      "rosteredPct": 45.0
+      "rosteredPct": 46.0
+    },
+    {
+      "player": "D.J. Wonnum",
+      "pos": "DL",
+      "team": "DET",
+      "fpg": 15.44,
+      "last3Fpg": 27.0,
+      "rosteredPct": 48.0
     },
     {
       "player": "Justin Walley",
@@ -1777,7 +161,15 @@
       "team": "IND",
       "fpg": 15.4,
       "last3Fpg": 19.33,
-      "rosteredPct": 23.0
+      "rosteredPct": 22.0
+    },
+    {
+      "player": "DeForest Buckner",
+      "pos": "DL",
+      "team": "SF",
+      "fpg": 15.27,
+      "last3Fpg": 15.67,
+      "rosteredPct": 76.0
     },
     {
       "player": "Byron Murphy",
@@ -1785,7 +177,15 @@
       "team": "MIN",
       "fpg": 15.27,
       "last3Fpg": 12.0,
-      "rosteredPct": 49.0
+      "rosteredPct": 50.0
+    },
+    {
+      "player": "DeMarvion Overshown",
+      "pos": "LB",
+      "team": "DAL",
+      "fpg": 15.17,
+      "last3Fpg": 13.0,
+      "rosteredPct": 45.0
     },
     {
       "player": "Will Lee",
@@ -1793,7 +193,7 @@
       "team": "CAR",
       "fpg": 15.11,
       "last3Fpg": 18.0,
-      "rosteredPct": 17.0
+      "rosteredPct": 19.0
     },
     {
       "player": "Ja'Quan McMillian",
@@ -1809,7 +209,7 @@
       "team": "TB",
       "fpg": 14.73,
       "last3Fpg": 9.0,
-      "rosteredPct": 40.0
+      "rosteredPct": 39.0
     },
     {
       "player": "Mansoor Delane",
@@ -1817,15 +217,15 @@
       "team": "KC",
       "fpg": 14.62,
       "last3Fpg": 7.67,
-      "rosteredPct": 50.0
+      "rosteredPct": 48.0
     },
     {
-      "player": "Corey Thornton",
-      "pos": "DB",
-      "team": "TEN",
+      "player": "Fernando Mendoza",
+      "pos": "QB",
+      "team": "LV",
       "fpg": 14.5,
-      "last3Fpg": 8.0,
-      "rosteredPct": 2.0
+      "last3Fpg": 19.0,
+      "rosteredPct": 73.0
     },
     {
       "player": "Jamel Dean",
@@ -1833,7 +233,47 @@
       "team": "PIT",
       "fpg": 14.4,
       "last3Fpg": 12.67,
-      "rosteredPct": 23.0
+      "rosteredPct": 22.0
+    },
+    {
+      "player": "Malik Willis",
+      "pos": "QB",
+      "team": "MIA",
+      "fpg": 14.38,
+      "last3Fpg": 0.0,
+      "rosteredPct": 50.0
+    },
+    {
+      "player": "Bo Nix",
+      "pos": "QB",
+      "team": "DEN",
+      "fpg": 14.36,
+      "last3Fpg": 3.0,
+      "rosteredPct": 94.0
+    },
+    {
+      "player": "Lukas Van Ness",
+      "pos": "DL",
+      "team": "GB",
+      "fpg": 14.18,
+      "last3Fpg": 12.0,
+      "rosteredPct": 64.0
+    },
+    {
+      "player": "Mason Graham",
+      "pos": "DL",
+      "team": "CLE",
+      "fpg": 14.11,
+      "last3Fpg": 11.5,
+      "rosteredPct": 59.0
+    },
+    {
+      "player": "Jalen Carter",
+      "pos": "DL",
+      "team": "PHI",
+      "fpg": 14.0,
+      "last3Fpg": 10.0,
+      "rosteredPct": 69.0
     },
     {
       "player": "Xavier Watts",
@@ -1857,15 +297,7 @@
       "team": "TEN",
       "fpg": 14.0,
       "last3Fpg": 16.67,
-      "rosteredPct": 5.0
-    },
-    {
-      "player": "Marco Wilson",
-      "pos": "DB",
-      "team": "CAR",
-      "fpg": 14.0,
-      "last3Fpg": 9.0,
-      "rosteredPct": 3.0
+      "rosteredPct": 6.0
     },
     {
       "player": "Jaquan Brisker",
@@ -1873,7 +305,7 @@
       "team": "PIT",
       "fpg": 13.91,
       "last3Fpg": 12.0,
-      "rosteredPct": 65.0
+      "rosteredPct": 63.0
     },
     {
       "player": "Bryan Cook",
@@ -1881,7 +313,7 @@
       "team": "CIN",
       "fpg": 13.9,
       "last3Fpg": 14.0,
-      "rosteredPct": 24.0
+      "rosteredPct": 23.0
     },
     {
       "player": "Trent McDuffie",
@@ -1900,12 +332,28 @@
       "rosteredPct": 15.0
     },
     {
+      "player": "Michael Wilson",
+      "pos": "WR",
+      "team": "ARI",
+      "fpg": 13.78,
+      "last3Fpg": 0.0,
+      "rosteredPct": 62.0
+    },
+    {
+      "player": "Alex Anzalone",
+      "pos": "LB",
+      "team": "TB",
+      "fpg": 13.73,
+      "last3Fpg": 8.5,
+      "rosteredPct": 53.0
+    },
+    {
       "player": "Cameron Lewis",
       "pos": "DB",
       "team": "CHI",
       "fpg": 13.7,
       "last3Fpg": 24.5,
-      "rosteredPct": 7.0
+      "rosteredPct": 12.0
     },
     {
       "player": "Michael Taaffe",
@@ -1913,7 +361,15 @@
       "team": "MIA",
       "fpg": 13.55,
       "last3Fpg": 12.33,
-      "rosteredPct": 36.0
+      "rosteredPct": 33.0
+    },
+    {
+      "player": "Omar Speights",
+      "pos": "LB",
+      "team": "LAR",
+      "fpg": 13.55,
+      "last3Fpg": 9.0,
+      "rosteredPct": 24.0
     },
     {
       "player": "Renardo Green",
@@ -1929,7 +385,15 @@
       "team": "ATL",
       "fpg": 13.5,
       "last3Fpg": 5.5,
-      "rosteredPct": 22.0
+      "rosteredPct": 21.0
+    },
+    {
+      "player": "Jalen Redmond",
+      "pos": "DL",
+      "team": "MIN",
+      "fpg": 13.45,
+      "last3Fpg": 21.0,
+      "rosteredPct": 53.0
     },
     {
       "player": "Alontae Taylor",
@@ -1937,7 +401,7 @@
       "team": "TEN",
       "fpg": 13.44,
       "last3Fpg": 8.33,
-      "rosteredPct": 46.0
+      "rosteredPct": 44.0
     },
     {
       "player": "Tyson Campbell",
@@ -1961,7 +425,39 @@
       "team": "CAR",
       "fpg": 13.2,
       "last3Fpg": 17.67,
-      "rosteredPct": 12.0
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Tavius Robinson",
+      "pos": "LB",
+      "team": "BAL",
+      "fpg": 13.17,
+      "last3Fpg": 0.0,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Michael Penix Jr.",
+      "pos": "QB",
+      "team": "ATL",
+      "fpg": 13.11,
+      "last3Fpg": 6.0,
+      "rosteredPct": 59.0
+    },
+    {
+      "player": "Jadeveon Clowney",
+      "pos": "DL",
+      "team": "HOU",
+      "fpg": 13.11,
+      "last3Fpg": 18.0,
+      "rosteredPct": 31.0
+    },
+    {
+      "player": "Josh Uche",
+      "pos": "DL",
+      "team": "MIA",
+      "fpg": 13.09,
+      "last3Fpg": 8.67,
+      "rosteredPct": 45.0
     },
     {
       "player": "Javon Bullard",
@@ -1972,12 +468,36 @@
       "rosteredPct": 29.0
     },
     {
+      "player": "Adetomiwa Adebawore",
+      "pos": "DL",
+      "team": "IND",
+      "fpg": 13.08,
+      "last3Fpg": 20.67,
+      "rosteredPct": 41.0
+    },
+    {
+      "player": "Dexter Lawrence",
+      "pos": "DL",
+      "team": "CIN",
+      "fpg": 13.0,
+      "last3Fpg": 5.33,
+      "rosteredPct": 71.0
+    },
+    {
+      "player": "Cameron Heyward",
+      "pos": "DL",
+      "team": "PIT",
+      "fpg": 13.0,
+      "last3Fpg": 11.0,
+      "rosteredPct": 60.0
+    },
+    {
       "player": "Davison Igbinosun",
       "pos": "DB",
       "team": "BUF",
       "fpg": 13.0,
       "last3Fpg": 16.33,
-      "rosteredPct": 25.0
+      "rosteredPct": 26.0
     },
     {
       "player": "Andru Phillips",
@@ -1985,7 +505,7 @@
       "team": "NYG",
       "fpg": 13.0,
       "last3Fpg": 19.0,
-      "rosteredPct": 21.0
+      "rosteredPct": 20.0
     },
     {
       "player": "Christian Gonzalez",
@@ -2012,6 +532,14 @@
       "rosteredPct": 37.0
     },
     {
+      "player": "Byron Murphy",
+      "pos": "DL",
+      "team": "SEA",
+      "fpg": 12.73,
+      "last3Fpg": 15.0,
+      "rosteredPct": 62.0
+    },
+    {
       "player": "Grant Delpit",
       "pos": "DB",
       "team": "CLE",
@@ -2025,7 +553,7 @@
       "team": "PHI",
       "fpg": 12.73,
       "last3Fpg": 7.0,
-      "rosteredPct": 35.0
+      "rosteredPct": 34.0
     },
     {
       "player": "Antoine Winfield",
@@ -2049,7 +577,31 @@
       "team": "HOU",
       "fpg": 12.64,
       "last3Fpg": 12.33,
-      "rosteredPct": 33.0
+      "rosteredPct": 32.0
+    },
+    {
+      "player": "Derick Hall",
+      "pos": "LB",
+      "team": "SEA",
+      "fpg": 12.64,
+      "last3Fpg": 21.0,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Jaelan Phillips",
+      "pos": "DL",
+      "team": "CAR",
+      "fpg": 12.62,
+      "last3Fpg": 20.0,
+      "rosteredPct": 34.0
+    },
+    {
+      "player": "Tuli Tuipulotu",
+      "pos": "DL",
+      "team": "LAC",
+      "fpg": 12.55,
+      "last3Fpg": 3.33,
+      "rosteredPct": 51.0
     },
     {
       "player": "Denzel Ward",
@@ -2065,7 +617,7 @@
       "team": "MIN",
       "fpg": 12.55,
       "last3Fpg": 17.0,
-      "rosteredPct": 7.0
+      "rosteredPct": 8.0
     },
     {
       "player": "Azareye'h Thomas",
@@ -2076,12 +628,2908 @@
       "rosteredPct": 18.0
     },
     {
+      "player": "Kyler Murray",
+      "pos": "QB",
+      "team": "MIN",
+      "fpg": 12.5,
+      "last3Fpg": 0.0,
+      "rosteredPct": 53.0
+    },
+    {
+      "player": "Tyquan Thornton",
+      "pos": "WR",
+      "team": "KC",
+      "fpg": 12.5,
+      "last3Fpg": 0.0,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "J.J. McCarthy",
+      "pos": "QB",
+      "team": "NYG",
+      "fpg": 12.43,
+      "last3Fpg": 18.0,
+      "rosteredPct": 70.0
+    },
+    {
+      "player": "Justin Herbert",
+      "pos": "QB",
+      "team": "LAC",
+      "fpg": 12.4,
+      "last3Fpg": 22.0,
+      "rosteredPct": 74.0
+    },
+    {
       "player": "Craig Woodson",
       "pos": "DB",
       "team": "NE",
       "fpg": 12.4,
       "last3Fpg": 5.0,
       "rosteredPct": 19.0
+    },
+    {
+      "player": "A.J. Haulcy",
+      "pos": "DB",
+      "team": "IND",
+      "fpg": 12.36,
+      "last3Fpg": 18.0,
+      "rosteredPct": 48.0
+    },
+    {
+      "player": "Leonard Williams",
+      "pos": "DL",
+      "team": "SEA",
+      "fpg": 12.22,
+      "last3Fpg": 4.0,
+      "rosteredPct": 57.0
+    },
+    {
+      "player": "Myles Harden",
+      "pos": "DB",
+      "team": "CLE",
+      "fpg": 12.18,
+      "last3Fpg": 10.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "M.J. Stewart",
+      "pos": "DB",
+      "team": "HOU",
+      "fpg": 12.14,
+      "last3Fpg": 10.33,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Nick Herbig",
+      "pos": "DL",
+      "team": "PIT",
+      "fpg": 12.1,
+      "last3Fpg": 12.5,
+      "rosteredPct": 27.0
+    },
+    {
+      "player": "Keionte Scott",
+      "pos": "DB",
+      "team": "TB",
+      "fpg": 12.09,
+      "last3Fpg": 7.5,
+      "rosteredPct": 21.0
+    },
+    {
+      "player": "Kamren Kinchens",
+      "pos": "DB",
+      "team": "LAR",
+      "fpg": 12.0,
+      "last3Fpg": 10.0,
+      "rosteredPct": 31.0
+    },
+    {
+      "player": "Tyrique Stevenson",
+      "pos": "DB",
+      "team": "CHI",
+      "fpg": 12.0,
+      "last3Fpg": 18.0,
+      "rosteredPct": 24.0
+    },
+    {
+      "player": "Brandon Cisse",
+      "pos": "DB",
+      "team": "GB",
+      "fpg": 11.91,
+      "last3Fpg": 2.0,
+      "rosteredPct": 33.0
+    },
+    {
+      "player": "Cam Hart",
+      "pos": "DB",
+      "team": "LAC",
+      "fpg": 11.91,
+      "last3Fpg": 15.33,
+      "rosteredPct": 15.0
+    },
+    {
+      "player": "Malcolm Roach",
+      "pos": "DL",
+      "team": "DEN",
+      "fpg": 11.82,
+      "last3Fpg": 8.5,
+      "rosteredPct": 37.0
+    },
+    {
+      "player": "Dayo Odeyingbo",
+      "pos": "DL",
+      "team": "CHI",
+      "fpg": 11.8,
+      "last3Fpg": 0.0,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Danielle Hunter",
+      "pos": "DL",
+      "team": "HOU",
+      "fpg": 11.75,
+      "last3Fpg": 0.0,
+      "rosteredPct": 70.0
+    },
+    {
+      "player": "Dalton Schultz",
+      "pos": "TE",
+      "team": "HOU",
+      "fpg": 11.73,
+      "last3Fpg": 9.17,
+      "rosteredPct": 69.0
+    },
+    {
+      "player": "Josh Jobe",
+      "pos": "DB",
+      "team": "SEA",
+      "fpg": 11.73,
+      "last3Fpg": 21.0,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Justin Strnad",
+      "pos": "LB",
+      "team": "DEN",
+      "fpg": 11.73,
+      "last3Fpg": 7.0,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Del'Shawn Phillips",
+      "pos": "LB",
+      "team": "LAC",
+      "fpg": 11.73,
+      "last3Fpg": 16.33,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Jaylen Watson",
+      "pos": "DB",
+      "team": "LAR",
+      "fpg": 11.71,
+      "last3Fpg": 0.0,
+      "rosteredPct": 16.0
+    },
+    {
+      "player": "Nik Bonitto",
+      "pos": "DL",
+      "team": "DEN",
+      "fpg": 11.64,
+      "last3Fpg": 14.0,
+      "rosteredPct": 51.0
+    },
+    {
+      "player": "Michael Mayer",
+      "pos": "TE",
+      "team": "LV",
+      "fpg": 11.62,
+      "last3Fpg": 9.5,
+      "rosteredPct": 52.0
+    },
+    {
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "team": "SEA",
+      "fpg": 11.62,
+      "last3Fpg": 0.0,
+      "rosteredPct": 32.0
+    },
+    {
+      "player": "Christian Benford",
+      "pos": "DB",
+      "team": "BUF",
+      "fpg": 11.62,
+      "last3Fpg": 7.0,
+      "rosteredPct": 20.0
+    },
+    {
+      "player": "Ar'Darius Washington",
+      "pos": "DB",
+      "team": "NYG",
+      "fpg": 11.6,
+      "last3Fpg": 21.67,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Elijah Molden",
+      "pos": "DB",
+      "team": "LAC",
+      "fpg": 11.56,
+      "last3Fpg": 12.0,
+      "rosteredPct": 24.0
+    },
+    {
+      "player": "Hunter Henry",
+      "pos": "TE",
+      "team": "NE",
+      "fpg": 11.55,
+      "last3Fpg": 8.75,
+      "rosteredPct": 75.0
+    },
+    {
+      "player": "Jaden Dugger",
+      "pos": "LB",
+      "team": "SF",
+      "fpg": 11.55,
+      "last3Fpg": 6.0,
+      "rosteredPct": 31.0
+    },
+    {
+      "player": "Marques Sigle",
+      "pos": "DB",
+      "team": "SF",
+      "fpg": 11.5,
+      "last3Fpg": 9.67,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Chauncey Gardner-Johnson",
+      "pos": "DB",
+      "team": "(N/A)",
+      "fpg": 11.5,
+      "last3Fpg": 0.0,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "David Walker",
+      "pos": "LB",
+      "team": "TB",
+      "fpg": 11.45,
+      "last3Fpg": 15.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Maliek Collins",
+      "pos": "DL",
+      "team": "CLE",
+      "fpg": 11.4,
+      "last3Fpg": 13.0,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Tyler Huntley",
+      "pos": "QB",
+      "team": "BAL",
+      "fpg": 11.4,
+      "last3Fpg": 0.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Malik Washington",
+      "pos": "WR",
+      "team": "MIA",
+      "fpg": 11.36,
+      "last3Fpg": 9.67,
+      "rosteredPct": 80.0
+    },
+    {
+      "player": "Deommodore Lenoir",
+      "pos": "DB",
+      "team": "SF",
+      "fpg": 11.36,
+      "last3Fpg": 18.67,
+      "rosteredPct": 24.0
+    },
+    {
+      "player": "Tony Jefferson",
+      "pos": "DB",
+      "team": "LAC",
+      "fpg": 11.36,
+      "last3Fpg": 10.33,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Greg Newsome",
+      "pos": "DB",
+      "team": "NYG",
+      "fpg": 11.22,
+      "last3Fpg": 5.0,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Jaylon Johnson",
+      "pos": "DB",
+      "team": "CHI",
+      "fpg": 11.18,
+      "last3Fpg": 14.5,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "YaYa Diaby",
+      "pos": "DL",
+      "team": "TB",
+      "fpg": 11.1,
+      "last3Fpg": 12.0,
+      "rosteredPct": 24.0
+    },
+    {
+      "player": "Dante Trader",
+      "pos": "DB",
+      "team": "MIA",
+      "fpg": 11.1,
+      "last3Fpg": 11.5,
+      "rosteredPct": 19.0
+    },
+    {
+      "player": "Kenneth Gainwell",
+      "pos": "RB",
+      "team": "TB",
+      "fpg": 11.0,
+      "last3Fpg": 7.5,
+      "rosteredPct": 81.0
+    },
+    {
+      "player": "Demarcus Lawrence",
+      "pos": "DL",
+      "team": "SEA",
+      "fpg": 11.0,
+      "last3Fpg": 18.5,
+      "rosteredPct": 42.0
+    },
+    {
+      "player": "Danny Stutsman",
+      "pos": "LB",
+      "team": "NO",
+      "fpg": 11.0,
+      "last3Fpg": 17.33,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Adonai Mitchell",
+      "pos": "WR",
+      "team": "NYJ",
+      "fpg": 11.0,
+      "last3Fpg": 11.33,
+      "rosteredPct": 74.0
+    },
+    {
+      "player": "Zach Sieler",
+      "pos": "DL",
+      "team": "MIA",
+      "fpg": 11.0,
+      "last3Fpg": 0.0,
+      "rosteredPct": 31.0
+    },
+    {
+      "player": "Tre Tucker",
+      "pos": "WR",
+      "team": "LV",
+      "fpg": 10.92,
+      "last3Fpg": 3.67,
+      "rosteredPct": 84.0
+    },
+    {
+      "player": "Julian Blackmon",
+      "pos": "DB",
+      "team": "NO",
+      "fpg": 10.91,
+      "last3Fpg": 9.0,
+      "rosteredPct": 28.0
+    },
+    {
+      "player": "Jayson Oweh",
+      "pos": "LB",
+      "team": "WAS",
+      "fpg": 10.91,
+      "last3Fpg": 11.67,
+      "rosteredPct": 26.0
+    },
+    {
+      "player": "Darren Waller",
+      "pos": "TE",
+      "team": "CAR",
+      "fpg": 10.86,
+      "last3Fpg": 6.17,
+      "rosteredPct": 55.0
+    },
+    {
+      "player": "Nolan Smith",
+      "pos": "DL",
+      "team": "PHI",
+      "fpg": 10.8,
+      "last3Fpg": 11.0,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Travis Jones",
+      "pos": "DL",
+      "team": "BAL",
+      "fpg": 10.75,
+      "last3Fpg": 19.0,
+      "rosteredPct": 21.0
+    },
+    {
+      "player": "Alim McNeill",
+      "pos": "DL",
+      "team": "DET",
+      "fpg": 10.73,
+      "last3Fpg": 8.67,
+      "rosteredPct": 35.0
+    },
+    {
+      "player": "Grover Stewart",
+      "pos": "DL",
+      "team": "IND",
+      "fpg": 10.67,
+      "last3Fpg": 18.67,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Eric Stokes",
+      "pos": "DB",
+      "team": "LV",
+      "fpg": 10.67,
+      "last3Fpg": 10.67,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Ashton Gillotte",
+      "pos": "DL",
+      "team": "KC",
+      "fpg": 10.64,
+      "last3Fpg": 15.67,
+      "rosteredPct": 22.0
+    },
+    {
+      "player": "Alex Highsmith",
+      "pos": "DL",
+      "team": "PIT",
+      "fpg": 10.6,
+      "last3Fpg": 13.5,
+      "rosteredPct": 41.0
+    },
+    {
+      "player": "Paulson Adebo",
+      "pos": "DB",
+      "team": "NYG",
+      "fpg": 10.6,
+      "last3Fpg": 20.0,
+      "rosteredPct": 29.0
+    },
+    {
+      "player": "Tommy Togiai",
+      "pos": "DL",
+      "team": "HOU",
+      "fpg": 10.55,
+      "last3Fpg": 11.33,
+      "rosteredPct": 25.0
+    },
+    {
+      "player": "Osa Odighizuwa",
+      "pos": "DL",
+      "team": "SF",
+      "fpg": 10.55,
+      "last3Fpg": 18.0,
+      "rosteredPct": 22.0
+    },
+    {
+      "player": "DaRon Bland",
+      "pos": "DB",
+      "team": "DAL",
+      "fpg": 10.5,
+      "last3Fpg": 4.0,
+      "rosteredPct": 35.0
+    },
+    {
+      "player": "Donovan Ezeiruaku",
+      "pos": "DL",
+      "team": "DAL",
+      "fpg": 10.45,
+      "last3Fpg": 12.5,
+      "rosteredPct": 57.0
+    },
+    {
+      "player": "Justin Reid",
+      "pos": "DB",
+      "team": "(N/A)",
+      "fpg": 10.44,
+      "last3Fpg": 3.0,
+      "rosteredPct": 20.0
+    },
+    {
+      "player": "Tarheeb Still",
+      "pos": "DB",
+      "team": "LAC",
+      "fpg": 10.44,
+      "last3Fpg": 13.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Juwan Johnson",
+      "pos": "TE",
+      "team": "NO",
+      "fpg": 10.4,
+      "last3Fpg": 2.75,
+      "rosteredPct": 67.0
+    },
+    {
+      "player": "Travon Walker",
+      "pos": "DL",
+      "team": "JAX",
+      "fpg": 10.36,
+      "last3Fpg": 11.33,
+      "rosteredPct": 57.0
+    },
+    {
+      "player": "Deone Walker",
+      "pos": "DL",
+      "team": "BUF",
+      "fpg": 10.36,
+      "last3Fpg": 8.67,
+      "rosteredPct": 38.0
+    },
+    {
+      "player": "Montez Sweat",
+      "pos": "DL",
+      "team": "CHI",
+      "fpg": 10.33,
+      "last3Fpg": 15.0,
+      "rosteredPct": 60.0
+    },
+    {
+      "player": "Malik Hooker",
+      "pos": "DB",
+      "team": "DAL",
+      "fpg": 10.3,
+      "last3Fpg": 10.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Malik Mustapha",
+      "pos": "DB",
+      "team": "SF",
+      "fpg": 10.18,
+      "last3Fpg": 12.0,
+      "rosteredPct": 47.0
+    },
+    {
+      "player": "K'Lavon Chaisson",
+      "pos": "DL",
+      "team": "WAS",
+      "fpg": 10.18,
+      "last3Fpg": 7.0,
+      "rosteredPct": 37.0
+    },
+    {
+      "player": "Princely Umanmielen",
+      "pos": "LB",
+      "team": "CAR",
+      "fpg": 10.18,
+      "last3Fpg": 14.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "T.J. Tampa",
+      "pos": "DB",
+      "team": "BAL",
+      "fpg": 10.17,
+      "last3Fpg": 15.0,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "A.J. Terrell",
+      "pos": "DB",
+      "team": "ATL",
+      "fpg": 10.14,
+      "last3Fpg": 17.5,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Patrick Surtain",
+      "pos": "DB",
+      "team": "DEN",
+      "fpg": 10.12,
+      "last3Fpg": 5.0,
+      "rosteredPct": 41.0
+    },
+    {
+      "player": "Ashton Dulin",
+      "pos": "WR",
+      "team": "IND",
+      "fpg": 10.12,
+      "last3Fpg": 12.67,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Cordale Flott",
+      "pos": "DB",
+      "team": "TEN",
+      "fpg": 10.11,
+      "last3Fpg": 10.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Charles Woods",
+      "pos": "DB",
+      "team": "NE",
+      "fpg": 10.1,
+      "last3Fpg": 7.5,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Abdul Carter",
+      "pos": "DL",
+      "team": "NYG",
+      "fpg": 10.09,
+      "last3Fpg": 16.33,
+      "rosteredPct": 56.0
+    },
+    {
+      "player": "Derrick Brown",
+      "pos": "DL",
+      "team": "CAR",
+      "fpg": 10.09,
+      "last3Fpg": 12.33,
+      "rosteredPct": 54.0
+    },
+    {
+      "player": "Kamren Curl",
+      "pos": "DB",
+      "team": "LAR",
+      "fpg": 10.09,
+      "last3Fpg": 5.0,
+      "rosteredPct": 51.0
+    },
+    {
+      "player": "Jonathan Allen",
+      "pos": "DL",
+      "team": "CIN",
+      "fpg": 10.09,
+      "last3Fpg": 9.0,
+      "rosteredPct": 48.0
+    },
+    {
+      "player": "Tariq Woolen",
+      "pos": "DB",
+      "team": "PHI",
+      "fpg": 10.09,
+      "last3Fpg": 6.5,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Gabe Jacas",
+      "pos": "DL",
+      "team": "NE",
+      "fpg": 10.0,
+      "last3Fpg": 7.0,
+      "rosteredPct": 45.0
+    },
+    {
+      "player": "Kool-Aid McKinstry",
+      "pos": "DB",
+      "team": "NO",
+      "fpg": 10.0,
+      "last3Fpg": 10.67,
+      "rosteredPct": 39.0
+    },
+    {
+      "player": "Marlon Humphrey",
+      "pos": "DB",
+      "team": "BAL",
+      "fpg": 10.0,
+      "last3Fpg": 10.0,
+      "rosteredPct": 37.0
+    },
+    {
+      "player": "Max Melton",
+      "pos": "DB",
+      "team": "ARI",
+      "fpg": 9.91,
+      "last3Fpg": 10.67,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Riley Moss",
+      "pos": "DB",
+      "team": "DEN",
+      "fpg": 9.9,
+      "last3Fpg": 9.5,
+      "rosteredPct": 32.0
+    },
+    {
+      "player": "Jameis Winston",
+      "pos": "QB",
+      "team": "NYG",
+      "fpg": 9.9,
+      "last3Fpg": 4.0,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Montaric Brown",
+      "pos": "DB",
+      "team": "JAX",
+      "fpg": 9.89,
+      "last3Fpg": 11.33,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Anthony Tyus",
+      "pos": "RB",
+      "team": "CAR",
+      "fpg": 9.89,
+      "last3Fpg": 12.0,
+      "rosteredPct": 2.0
+    },
+    {
+      "player": "Dylan Laube",
+      "pos": "RB",
+      "team": "LV",
+      "fpg": 9.83,
+      "last3Fpg": 8.67,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Trevon Moehrig",
+      "pos": "DB",
+      "team": "CAR",
+      "fpg": 9.73,
+      "last3Fpg": 11.67,
+      "rosteredPct": 47.0
+    },
+    {
+      "player": "Ty Okada",
+      "pos": "DB",
+      "team": "SEA",
+      "fpg": 9.71,
+      "last3Fpg": 8.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Hezekiah Masses",
+      "pos": "DB",
+      "team": "LV",
+      "fpg": 9.67,
+      "last3Fpg": 1.67,
+      "rosteredPct": 26.0
+    },
+    {
+      "player": "Kingsley Enagbare",
+      "pos": "DL",
+      "team": "NYJ",
+      "fpg": 9.64,
+      "last3Fpg": 5.67,
+      "rosteredPct": 22.0
+    },
+    {
+      "player": "Sheldon Rankins",
+      "pos": "DL",
+      "team": "HOU",
+      "fpg": 9.64,
+      "last3Fpg": 2.33,
+      "rosteredPct": 19.0
+    },
+    {
+      "player": "Mack Hollins",
+      "pos": "WR",
+      "team": "NE",
+      "fpg": 9.57,
+      "last3Fpg": 10.5,
+      "rosteredPct": 41.0
+    },
+    {
+      "player": "Alohi Gilman",
+      "pos": "DB",
+      "team": "KC",
+      "fpg": 9.55,
+      "last3Fpg": 13.67,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Isaiah McGuire",
+      "pos": "DL",
+      "team": "CLE",
+      "fpg": 9.55,
+      "last3Fpg": 12.5,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Marcus Harris",
+      "pos": "DB",
+      "team": "TEN",
+      "fpg": 9.55,
+      "last3Fpg": 4.0,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "JT Tuimoloau",
+      "pos": "DL",
+      "team": "IND",
+      "fpg": 9.5,
+      "last3Fpg": 10.0,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Jartavius Martin",
+      "pos": "DB",
+      "team": "WAS",
+      "fpg": 9.45,
+      "last3Fpg": 9.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "T.J. Edwards",
+      "pos": "LB",
+      "team": "CHI",
+      "fpg": 9.44,
+      "last3Fpg": 14.5,
+      "rosteredPct": 44.0
+    },
+    {
+      "player": "Kaden Wetjen",
+      "pos": "WR",
+      "team": "PIT",
+      "fpg": 9.44,
+      "last3Fpg": 13.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Ahmad Gardner",
+      "pos": "DB",
+      "team": "IND",
+      "fpg": 9.4,
+      "last3Fpg": 8.0,
+      "rosteredPct": 24.0
+    },
+    {
+      "player": "Gracen Halton",
+      "pos": "DL",
+      "team": "SF",
+      "fpg": 9.38,
+      "last3Fpg": 0.0,
+      "rosteredPct": 20.0
+    },
+    {
+      "player": "Demario Douglas",
+      "pos": "WR",
+      "team": "NE",
+      "fpg": 9.36,
+      "last3Fpg": 2.0,
+      "rosteredPct": 64.0
+    },
+    {
+      "player": "Daylen Everette",
+      "pos": "DB",
+      "team": "PIT",
+      "fpg": 9.36,
+      "last3Fpg": 14.67,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Denzel Burke",
+      "pos": "DB",
+      "team": "ARI",
+      "fpg": 9.33,
+      "last3Fpg": 9.67,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Brandon Stephens",
+      "pos": "DB",
+      "team": "NYJ",
+      "fpg": 9.33,
+      "last3Fpg": 12.33,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Malik Muhammad",
+      "pos": "DB",
+      "team": "CHI",
+      "fpg": 9.33,
+      "last3Fpg": 5.5,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Jaylinn Hawkins",
+      "pos": "DB",
+      "team": "BAL",
+      "fpg": 9.33,
+      "last3Fpg": 0.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Nick Scott",
+      "pos": "DB",
+      "team": "CAR",
+      "fpg": 9.3,
+      "last3Fpg": 0.67,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Keenan Allen",
+      "pos": "WR",
+      "team": "SF",
+      "fpg": 9.27,
+      "last3Fpg": 6.67,
+      "rosteredPct": 79.0
+    },
+    {
+      "player": "Patrick Jones",
+      "pos": "LB",
+      "team": "CAR",
+      "fpg": 9.25,
+      "last3Fpg": 8.5,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Martin Emerson",
+      "pos": "DB",
+      "team": "NO",
+      "fpg": 9.22,
+      "last3Fpg": 3.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Jaishawn Barham",
+      "pos": "DL",
+      "team": "DAL",
+      "fpg": 9.2,
+      "last3Fpg": 3.0,
+      "rosteredPct": 45.0
+    },
+    {
+      "player": "Mike Hughes",
+      "pos": "DB",
+      "team": "ATL",
+      "fpg": 9.18,
+      "last3Fpg": 3.0,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "D.J. Reader",
+      "pos": "DL",
+      "team": "NYG",
+      "fpg": 9.18,
+      "last3Fpg": 11.67,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Josh Wallace",
+      "pos": "DB",
+      "team": "LAR",
+      "fpg": 9.18,
+      "last3Fpg": 4.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Zaven Collins",
+      "pos": "LB",
+      "team": "ARI",
+      "fpg": 9.17,
+      "last3Fpg": 8.33,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Romeo Doubs",
+      "pos": "WR",
+      "team": "NE",
+      "fpg": 9.17,
+      "last3Fpg": 0.0,
+      "rosteredPct": 73.0
+    },
+    {
+      "player": "Rock Ya-Sin",
+      "pos": "DB",
+      "team": "DET",
+      "fpg": 9.1,
+      "last3Fpg": 13.33,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Isaiah Williams",
+      "pos": "WR",
+      "team": "NYJ",
+      "fpg": 9.09,
+      "last3Fpg": 3.5,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Robert Spears-Jennings",
+      "pos": "DB",
+      "team": "PIT",
+      "fpg": 9.09,
+      "last3Fpg": 12.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Kimani Vidal",
+      "pos": "RB",
+      "team": "LAC",
+      "fpg": 9.0,
+      "last3Fpg": 7.0,
+      "rosteredPct": 50.0
+    },
+    {
+      "player": "Keion White",
+      "pos": "DL",
+      "team": "SF",
+      "fpg": 9.0,
+      "last3Fpg": 8.67,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "DJ Turner",
+      "pos": "DB",
+      "team": "CIN",
+      "fpg": 9.0,
+      "last3Fpg": 11.67,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Christian Izien",
+      "pos": "DB",
+      "team": "DET",
+      "fpg": 9.0,
+      "last3Fpg": 2.67,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Colby Wooden",
+      "pos": "DL",
+      "team": "NO",
+      "fpg": 8.91,
+      "last3Fpg": 15.67,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Troy Dye",
+      "pos": "LB",
+      "team": "LAC",
+      "fpg": 8.82,
+      "last3Fpg": 6.67,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Marcus Epps",
+      "pos": "DB",
+      "team": "PHI",
+      "fpg": 8.78,
+      "last3Fpg": 16.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Markquese Bell",
+      "pos": "DB",
+      "team": "DAL",
+      "fpg": 8.75,
+      "last3Fpg": 11.67,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Xavier Hutchinson",
+      "pos": "WR",
+      "team": "HOU",
+      "fpg": 8.73,
+      "last3Fpg": 6.67,
+      "rosteredPct": 50.0
+    },
+    {
+      "player": "Asante Samuel",
+      "pos": "DB",
+      "team": "PIT",
+      "fpg": 8.73,
+      "last3Fpg": 5.67,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Camryn Bynum",
+      "pos": "DB",
+      "team": "IND",
+      "fpg": 8.67,
+      "last3Fpg": 7.67,
+      "rosteredPct": 42.0
+    },
+    {
+      "player": "Josh Sweat",
+      "pos": "DL",
+      "team": "ARI",
+      "fpg": 8.67,
+      "last3Fpg": 8.0,
+      "rosteredPct": 27.0
+    },
+    {
+      "player": "Akayleb Evans",
+      "pos": "DB",
+      "team": "CAR",
+      "fpg": 8.67,
+      "last3Fpg": 0.0,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Akheem Mesidor",
+      "pos": "DL",
+      "team": "LAC",
+      "fpg": 8.6,
+      "last3Fpg": 2.0,
+      "rosteredPct": 49.0
+    },
+    {
+      "player": "Ryan Flournoy",
+      "pos": "WR",
+      "team": "DAL",
+      "fpg": 8.58,
+      "last3Fpg": 7.0,
+      "rosteredPct": 81.0
+    },
+    {
+      "player": "Taron Johnson",
+      "pos": "DB",
+      "team": "LV",
+      "fpg": 8.58,
+      "last3Fpg": 9.33,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Skyy Moore",
+      "pos": "WR",
+      "team": "GB",
+      "fpg": 8.57,
+      "last3Fpg": 5.0,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Jalen Brooks",
+      "pos": "WR",
+      "team": "ARI",
+      "fpg": 8.57,
+      "last3Fpg": 0.0,
+      "rosteredPct": 2.0
+    },
+    {
+      "player": "Dani Dennis-Sutton",
+      "pos": "DL",
+      "team": "GB",
+      "fpg": 8.55,
+      "last3Fpg": 3.5,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Keeanu Benton",
+      "pos": "DL",
+      "team": "PIT",
+      "fpg": 8.55,
+      "last3Fpg": 5.67,
+      "rosteredPct": 21.0
+    },
+    {
+      "player": "Keaton Mitchell",
+      "pos": "RB",
+      "team": "LAC",
+      "fpg": 8.5,
+      "last3Fpg": 3.0,
+      "rosteredPct": 51.0
+    },
+    {
+      "player": "Dontayvion Wicks",
+      "pos": "WR",
+      "team": "PHI",
+      "fpg": 8.5,
+      "last3Fpg": 0.0,
+      "rosteredPct": 43.0
+    },
+    {
+      "player": "Derek Stingley Jr.",
+      "pos": "DB",
+      "team": "HOU",
+      "fpg": 8.45,
+      "last3Fpg": 7.67,
+      "rosteredPct": 35.0
+    },
+    {
+      "player": "Isaiah Rodgers",
+      "pos": "DB",
+      "team": "MIN",
+      "fpg": 8.44,
+      "last3Fpg": 9.0,
+      "rosteredPct": 15.0
+    },
+    {
+      "player": "Pat Bryant",
+      "pos": "WR",
+      "team": "DEN",
+      "fpg": 8.43,
+      "last3Fpg": 7.0,
+      "rosteredPct": 60.0
+    },
+    {
+      "player": "Laiatu Latu",
+      "pos": "DL",
+      "team": "IND",
+      "fpg": 8.42,
+      "last3Fpg": 7.67,
+      "rosteredPct": 61.0
+    },
+    {
+      "player": "Decobie Durant",
+      "pos": "DB",
+      "team": "DAL",
+      "fpg": 8.38,
+      "last3Fpg": 13.67,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Chris Jones",
+      "pos": "DL",
+      "team": "KC",
+      "fpg": 8.36,
+      "last3Fpg": 6.33,
+      "rosteredPct": 40.0
+    },
+    {
+      "player": "Lacale London",
+      "pos": "DL",
+      "team": "ATL",
+      "fpg": 8.36,
+      "last3Fpg": 3.0,
+      "rosteredPct": 21.0
+    },
+    {
+      "player": "Cameron Thomas",
+      "pos": "DL",
+      "team": "ATL",
+      "fpg": 8.36,
+      "last3Fpg": 9.0,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Quandarrius Robinson",
+      "pos": "LB",
+      "team": "DEN",
+      "fpg": 8.36,
+      "last3Fpg": 3.5,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Adin Huntington",
+      "pos": "DL",
+      "team": "CLE",
+      "fpg": 8.36,
+      "last3Fpg": 10.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Jarrian Jones",
+      "pos": "DB",
+      "team": "JAX",
+      "fpg": 8.36,
+      "last3Fpg": 2.67,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Darius Robinson",
+      "pos": "DL",
+      "team": "ARI",
+      "fpg": 8.33,
+      "last3Fpg": 9.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Dante Stills",
+      "pos": "DL",
+      "team": "ARI",
+      "fpg": 8.33,
+      "last3Fpg": 10.67,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Wan'Dale Robinson",
+      "pos": "WR",
+      "team": "TEN",
+      "fpg": 8.33,
+      "last3Fpg": 4.0,
+      "rosteredPct": 62.0
+    },
+    {
+      "player": "Kayshon Boutte",
+      "pos": "WR",
+      "team": "HOU",
+      "fpg": 8.3,
+      "last3Fpg": 6.0,
+      "rosteredPct": 41.0
+    },
+    {
+      "player": "Khristian Boyd",
+      "pos": "DL",
+      "team": "NO",
+      "fpg": 8.3,
+      "last3Fpg": 9.33,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Khalil Mack",
+      "pos": "DL",
+      "team": "LAC",
+      "fpg": 8.27,
+      "last3Fpg": 4.0,
+      "rosteredPct": 25.0
+    },
+    {
+      "player": "Roy Lopez",
+      "pos": "DL",
+      "team": "ARI",
+      "fpg": 8.25,
+      "last3Fpg": 10.33,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Kalif Raymond",
+      "pos": "WR",
+      "team": "CHI",
+      "fpg": 8.18,
+      "last3Fpg": 3.5,
+      "rosteredPct": 37.0
+    },
+    {
+      "player": "Jourdan Lewis",
+      "pos": "DB",
+      "team": "JAX",
+      "fpg": 8.18,
+      "last3Fpg": 6.0,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Barryn Sorrell",
+      "pos": "DL",
+      "team": "GB",
+      "fpg": 8.18,
+      "last3Fpg": 10.5,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Kwity Paye",
+      "pos": "DL",
+      "team": "LV",
+      "fpg": 8.17,
+      "last3Fpg": 11.0,
+      "rosteredPct": 29.0
+    },
+    {
+      "player": "Mason Taylor",
+      "pos": "TE",
+      "team": "NYJ",
+      "fpg": 8.1,
+      "last3Fpg": 8.0,
+      "rosteredPct": 29.0
+    },
+    {
+      "player": "Upton Stout",
+      "pos": "DB",
+      "team": "SF",
+      "fpg": 8.1,
+      "last3Fpg": 7.67,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Darius Cooper",
+      "pos": "WR",
+      "team": "PHI",
+      "fpg": 8.09,
+      "last3Fpg": 7.5,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Darrell Jackson",
+      "pos": "DL",
+      "team": "NYJ",
+      "fpg": 8.08,
+      "last3Fpg": 10.33,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "T.J. Parker",
+      "pos": "DL",
+      "team": "BUF",
+      "fpg": 8.0,
+      "last3Fpg": 12.0,
+      "rosteredPct": 41.0
+    },
+    {
+      "player": "Jahdae Barron",
+      "pos": "DB",
+      "team": "DEN",
+      "fpg": 8.0,
+      "last3Fpg": 3.0,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Dre'Mont Jones",
+      "pos": "DL",
+      "team": "NE",
+      "fpg": 8.0,
+      "last3Fpg": 17.0,
+      "rosteredPct": 20.0
+    },
+    {
+      "player": "Justin Madubuike",
+      "pos": "DL",
+      "team": "BAL",
+      "fpg": 8.0,
+      "last3Fpg": 2.0,
+      "rosteredPct": 30.0
+    },
+    {
+      "player": "James Houston",
+      "pos": "DL",
+      "team": "DAL",
+      "fpg": 8.0,
+      "last3Fpg": 13.0,
+      "rosteredPct": 15.0
+    },
+    {
+      "player": "Roman Wilson",
+      "pos": "WR",
+      "team": "PIT",
+      "fpg": 8.0,
+      "last3Fpg": 5.5,
+      "rosteredPct": 35.0
+    },
+    {
+      "player": "Rashan Gary",
+      "pos": "DL",
+      "team": "DAL",
+      "fpg": 7.92,
+      "last3Fpg": 5.67,
+      "rosteredPct": 28.0
+    },
+    {
+      "player": "Jowon Briggs",
+      "pos": "DL",
+      "team": "NYJ",
+      "fpg": 7.92,
+      "last3Fpg": 8.0,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "Jermaine Johnson",
+      "pos": "DL",
+      "team": "TEN",
+      "fpg": 7.91,
+      "last3Fpg": 5.0,
+      "rosteredPct": 28.0
+    },
+    {
+      "player": "Za'Darius Smith",
+      "pos": "DL",
+      "team": "ATL",
+      "fpg": 7.9,
+      "last3Fpg": 2.5,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Gervon Dexter",
+      "pos": "DL",
+      "team": "ATL",
+      "fpg": 7.82,
+      "last3Fpg": 5.5,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Brenton Cox Jr.",
+      "pos": "DL",
+      "team": "GB",
+      "fpg": 7.82,
+      "last3Fpg": 5.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Zayne Anderson",
+      "pos": "DB",
+      "team": "MIA",
+      "fpg": 7.82,
+      "last3Fpg": 17.67,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Greg Dortch",
+      "pos": "WR",
+      "team": "BUF",
+      "fpg": 7.82,
+      "last3Fpg": 6.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Will McDonald IV",
+      "pos": "DL",
+      "team": "NYJ",
+      "fpg": 7.75,
+      "last3Fpg": 8.67,
+      "rosteredPct": 34.0
+    },
+    {
+      "player": "Myles Murphy",
+      "pos": "DL",
+      "team": "CIN",
+      "fpg": 7.73,
+      "last3Fpg": 12.67,
+      "rosteredPct": 19.0
+    },
+    {
+      "player": "Christian Roland-Wallace",
+      "pos": "DB",
+      "team": "KC",
+      "fpg": 7.73,
+      "last3Fpg": 9.33,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Kyle Van Noy",
+      "pos": "DL",
+      "team": "MIN",
+      "fpg": 7.73,
+      "last3Fpg": 6.33,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Walter Nolen",
+      "pos": "DL",
+      "team": "ARI",
+      "fpg": 7.7,
+      "last3Fpg": 9.33,
+      "rosteredPct": 27.0
+    },
+    {
+      "player": "Julius Brents",
+      "pos": "DB",
+      "team": "MIA",
+      "fpg": 7.7,
+      "last3Fpg": 7.5,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Milton Williams",
+      "pos": "DL",
+      "team": "NE",
+      "fpg": 7.64,
+      "last3Fpg": 13.0,
+      "rosteredPct": 24.0
+    },
+    {
+      "player": "Logan Hall",
+      "pos": "DL",
+      "team": "HOU",
+      "fpg": 7.64,
+      "last3Fpg": 14.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Tommy Tremble",
+      "pos": "TE",
+      "team": "CAR",
+      "fpg": 7.59,
+      "last3Fpg": 5.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Harrison Phillips",
+      "pos": "DL",
+      "team": "NYJ",
+      "fpg": 7.58,
+      "last3Fpg": 15.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Uchenna Nwosu",
+      "pos": "DL",
+      "team": "SEA",
+      "fpg": 7.56,
+      "last3Fpg": 5.0,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Rayuan Lane",
+      "pos": "DB",
+      "team": "JAX",
+      "fpg": 7.55,
+      "last3Fpg": 4.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "fpg": 7.5,
+      "last3Fpg": 6.75,
+      "rosteredPct": 30.0
+    },
+    {
+      "player": "Charvarius Ward",
+      "pos": "DB",
+      "team": "IND",
+      "fpg": 7.5,
+      "last3Fpg": 9.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Daniel Jones",
+      "pos": "QB",
+      "team": "ATL",
+      "fpg": 7.45,
+      "last3Fpg": 1.5,
+      "rosteredPct": 44.0
+    },
+    {
+      "player": "Devonte Wyatt",
+      "pos": "DL",
+      "team": "GB",
+      "fpg": 7.45,
+      "last3Fpg": 5.5,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Braden Fiske",
+      "pos": "DL",
+      "team": "LAR",
+      "fpg": 7.45,
+      "last3Fpg": 8.0,
+      "rosteredPct": 19.0
+    },
+    {
+      "player": "Joey Porter Jr.",
+      "pos": "DB",
+      "team": "DAL",
+      "fpg": 7.43,
+      "last3Fpg": 8.33,
+      "rosteredPct": 22.0
+    },
+    {
+      "player": "Jake Ferguson",
+      "pos": "TE",
+      "team": "DAL",
+      "fpg": 7.39,
+      "last3Fpg": 0.0,
+      "rosteredPct": 59.0
+    },
+    {
+      "player": "Darnell Washington",
+      "pos": "TE",
+      "team": "PIT",
+      "fpg": 7.36,
+      "last3Fpg": 2.83,
+      "rosteredPct": 27.0
+    },
+    {
+      "player": "Levi Drake Rodriguez",
+      "pos": "DL",
+      "team": "MIN",
+      "fpg": 7.36,
+      "last3Fpg": 11.67,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Tre Harris",
+      "pos": "WR",
+      "team": "LAC",
+      "fpg": 7.3,
+      "last3Fpg": 9.33,
+      "rosteredPct": 49.0
+    },
+    {
+      "player": "Christian Barmore",
+      "pos": "DL",
+      "team": "NE",
+      "fpg": 7.3,
+      "last3Fpg": 2.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Kobie Turner",
+      "pos": "DL",
+      "team": "LAR",
+      "fpg": 7.29,
+      "last3Fpg": 5.0,
+      "rosteredPct": 44.0
+    },
+    {
+      "player": "Nate Wiggins",
+      "pos": "DB",
+      "team": "BAL",
+      "fpg": 7.27,
+      "last3Fpg": 6.67,
+      "rosteredPct": 33.0
+    },
+    {
+      "player": "Josaiah Stewart",
+      "pos": "LB",
+      "team": "LAR",
+      "fpg": 7.27,
+      "last3Fpg": 3.0,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "Aaron Donald",
+      "pos": "DL",
+      "team": "LAR",
+      "fpg": 7.22,
+      "last3Fpg": 14.0,
+      "rosteredPct": 47.0
+    },
+    {
+      "player": "James Lynch",
+      "pos": "DL",
+      "team": "CHI",
+      "fpg": 7.2,
+      "last3Fpg": 10.0,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Dalvin Tomlinson",
+      "pos": "DL",
+      "team": "LAC",
+      "fpg": 7.11,
+      "last3Fpg": 13.33,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Keon Coleman",
+      "pos": "WR",
+      "team": "BUF",
+      "fpg": 7.09,
+      "last3Fpg": 1.67,
+      "rosteredPct": 61.0
+    },
+    {
+      "player": "Cooper Kupp",
+      "pos": "WR",
+      "team": "SEA",
+      "fpg": 7.09,
+      "last3Fpg": 11.5,
+      "rosteredPct": 57.0
+    },
+    {
+      "player": "Sam Williams",
+      "pos": "DL",
+      "team": "CLE",
+      "fpg": 7.09,
+      "last3Fpg": 0.5,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Teair Tart",
+      "pos": "DL",
+      "team": "LAC",
+      "fpg": 7.09,
+      "last3Fpg": 11.33,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Trevor Nowaske",
+      "pos": "LB",
+      "team": "DET",
+      "fpg": 7.09,
+      "last3Fpg": 11.67,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Kyle Williams",
+      "pos": "WR",
+      "team": "NE",
+      "fpg": 7.0,
+      "last3Fpg": 0.0,
+      "rosteredPct": 20.0
+    },
+    {
+      "player": "A'Shawn Robinson",
+      "pos": "DL",
+      "team": "TB",
+      "fpg": 7.0,
+      "last3Fpg": 2.5,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Trey Hendrickson",
+      "pos": "DL",
+      "team": "BAL",
+      "fpg": 7.0,
+      "last3Fpg": 9.0,
+      "rosteredPct": 54.0
+    },
+    {
+      "player": "Kris Abrams-Draine",
+      "pos": "DB",
+      "team": "DEN",
+      "fpg": 7.0,
+      "last3Fpg": 1.0,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Josh Newton",
+      "pos": "DB",
+      "team": "CIN",
+      "fpg": 7.0,
+      "last3Fpg": 11.0,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Kenyon Sadiq",
+      "pos": "TE",
+      "team": "NYJ",
+      "fpg": 6.96,
+      "last3Fpg": 4.33,
+      "rosteredPct": 55.0
+    },
+    {
+      "player": "Jordan Davis",
+      "pos": "DL",
+      "team": "JAX",
+      "fpg": 6.91,
+      "last3Fpg": 3.0,
+      "rosteredPct": 46.0
+    },
+    {
+      "player": "Darien Porter",
+      "pos": "DB",
+      "team": "LV",
+      "fpg": 6.91,
+      "last3Fpg": 5.33,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Sydney Brown",
+      "pos": "DB",
+      "team": "ATL",
+      "fpg": 6.91,
+      "last3Fpg": 2.5,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "K'Von Wallace",
+      "pos": "DB",
+      "team": "BAL",
+      "fpg": 6.88,
+      "last3Fpg": 7.0,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Cade Otton",
+      "pos": "TE",
+      "team": "TB",
+      "fpg": 6.86,
+      "last3Fpg": 8.25,
+      "rosteredPct": 33.0
+    },
+    {
+      "player": "Karl Brooks",
+      "pos": "DL",
+      "team": "GB",
+      "fpg": 6.82,
+      "last3Fpg": 8.0,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Devon Key",
+      "pos": "DB",
+      "team": "DEN",
+      "fpg": 6.82,
+      "last3Fpg": 3.5,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Jahan Dotson",
+      "pos": "WR",
+      "team": "ATL",
+      "fpg": 6.8,
+      "last3Fpg": 9.0,
+      "rosteredPct": 26.0
+    },
+    {
+      "player": "Rashod Bateman",
+      "pos": "WR",
+      "team": "BAL",
+      "fpg": 6.75,
+      "last3Fpg": 9.0,
+      "rosteredPct": 38.0
+    },
+    {
+      "player": "Marvin Harrison",
+      "pos": "WR",
+      "team": "HOU",
+      "fpg": 6.75,
+      "last3Fpg": 16.0,
+      "rosteredPct": 78.0
+    },
+    {
+      "player": "Bradley Chubb",
+      "pos": "DL",
+      "team": "BUF",
+      "fpg": 6.73,
+      "last3Fpg": 8.0,
+      "rosteredPct": 30.0
+    },
+    {
+      "player": "Jason Marshall",
+      "pos": "DB",
+      "team": "MIA",
+      "fpg": 6.73,
+      "last3Fpg": 7.33,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "Jack Cochrane",
+      "pos": "LB",
+      "team": "KC",
+      "fpg": 6.73,
+      "last3Fpg": 6.0,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Cody Barton",
+      "pos": "LB",
+      "team": "TEN",
+      "fpg": 6.7,
+      "last3Fpg": 0.5,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Zach Harrison",
+      "pos": "DL",
+      "team": "ATL",
+      "fpg": 6.7,
+      "last3Fpg": 6.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Austin Ajiake",
+      "pos": "LB",
+      "team": "IND",
+      "fpg": 6.7,
+      "last3Fpg": 8.33,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Jaden Hicks",
+      "pos": "DB",
+      "team": "KC",
+      "fpg": 6.64,
+      "last3Fpg": 2.33,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Branson Combs",
+      "pos": "LB",
+      "team": "JAX",
+      "fpg": 6.64,
+      "last3Fpg": 1.33,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Yahya Black",
+      "pos": "DL",
+      "team": "PIT",
+      "fpg": 6.64,
+      "last3Fpg": 7.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Ed Oliver",
+      "pos": "DL",
+      "team": "BUF",
+      "fpg": 6.62,
+      "last3Fpg": 4.33,
+      "rosteredPct": 35.0
+    },
+    {
+      "player": "Jonathan Greenard",
+      "pos": "DL",
+      "team": "PHI",
+      "fpg": 6.62,
+      "last3Fpg": 14.5,
+      "rosteredPct": 26.0
+    },
+    {
+      "player": "J.K. Dobbins",
+      "pos": "RB",
+      "team": "(N/A)",
+      "fpg": 6.6,
+      "last3Fpg": 0.0,
+      "rosteredPct": 78.0
+    },
+    {
+      "player": "Jalyx Hunt",
+      "pos": "LB",
+      "team": "PHI",
+      "fpg": 6.6,
+      "last3Fpg": 4.5,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Devin Duvernay",
+      "pos": "WR",
+      "team": "(N/A)",
+      "fpg": 6.58,
+      "last3Fpg": 5.67,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Tyler Nubin",
+      "pos": "DB",
+      "team": "NYG",
+      "fpg": 6.56,
+      "last3Fpg": 3.0,
+      "rosteredPct": 28.0
+    },
+    {
+      "player": "Elijah Garcia",
+      "pos": "DL",
+      "team": "DAL",
+      "fpg": 6.56,
+      "last3Fpg": 9.0,
+      "rosteredPct": 2.0
+    },
+    {
+      "player": "Kayvon Thibodeaux",
+      "pos": "LB",
+      "team": "NYG",
+      "fpg": 6.55,
+      "last3Fpg": 11.67,
+      "rosteredPct": 25.0
+    },
+    {
+      "player": "Ameer Abdullah",
+      "pos": "RB",
+      "team": "JAX",
+      "fpg": 6.55,
+      "last3Fpg": 7.33,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Genesis Smith",
+      "pos": "DB",
+      "team": "LAC",
+      "fpg": 6.55,
+      "last3Fpg": 5.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Andre Cisco",
+      "pos": "DB",
+      "team": "DET",
+      "fpg": 6.5,
+      "last3Fpg": 2.67,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Jamaree Caldwell",
+      "pos": "DL",
+      "team": "LAC",
+      "fpg": 6.5,
+      "last3Fpg": 10.0,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Dondrea Tillman",
+      "pos": "LB",
+      "team": "DEN",
+      "fpg": 6.5,
+      "last3Fpg": 2.5,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Donte Jackson",
+      "pos": "DB",
+      "team": "LAC",
+      "fpg": 6.5,
+      "last3Fpg": 5.67,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Byron Young",
+      "pos": "DL",
+      "team": "PHI",
+      "fpg": 6.45,
+      "last3Fpg": 23.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Shy Tuttle",
+      "pos": "DL",
+      "team": "WAS",
+      "fpg": 6.45,
+      "last3Fpg": 4.0,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Cory Durden",
+      "pos": "DL",
+      "team": "NE",
+      "fpg": 6.45,
+      "last3Fpg": 6.5,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Marvin Mims",
+      "pos": "WR",
+      "team": "DEN",
+      "fpg": 6.44,
+      "last3Fpg": 5.5,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "DeAundre Alford",
+      "pos": "DB",
+      "team": "BUF",
+      "fpg": 6.44,
+      "last3Fpg": 3.67,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Otito Ogbonnia",
+      "pos": "DL",
+      "team": "DAL",
+      "fpg": 6.42,
+      "last3Fpg": 3.67,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Dennis Gardeck",
+      "pos": "LB",
+      "team": "JAX",
+      "fpg": 6.36,
+      "last3Fpg": 7.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Brandon Dorlus",
+      "pos": "DL",
+      "team": "ATL",
+      "fpg": 6.27,
+      "last3Fpg": 5.0,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Harrison Smith",
+      "pos": "DB",
+      "team": "MIN",
+      "fpg": 6.27,
+      "last3Fpg": 5.33,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Quincy Riley",
+      "pos": "DB",
+      "team": "NO",
+      "fpg": 6.27,
+      "last3Fpg": 5.67,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Maason Smith",
+      "pos": "DL",
+      "team": "ATL",
+      "fpg": 6.27,
+      "last3Fpg": 6.0,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Damar Hamlin",
+      "pos": "DB",
+      "team": "BUF",
+      "fpg": 6.27,
+      "last3Fpg": 6.33,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Malachi Corley",
+      "pos": "WR",
+      "team": "CLE",
+      "fpg": 6.27,
+      "last3Fpg": 5.5,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Hunter Wohler",
+      "pos": "DB",
+      "team": "IND",
+      "fpg": 6.25,
+      "last3Fpg": 5.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Zachariah Branch",
+      "pos": "WR",
+      "team": "ATL",
+      "fpg": 6.25,
+      "last3Fpg": 0.0,
+      "rosteredPct": 31.0
+    },
+    {
+      "player": "Treylon Burks",
+      "pos": "WR",
+      "team": "WAS",
+      "fpg": 6.22,
+      "last3Fpg": 3.67,
+      "rosteredPct": 36.0
+    },
+    {
+      "player": "Chau Smith-Wade",
+      "pos": "DB",
+      "team": "CAR",
+      "fpg": 6.2,
+      "last3Fpg": 11.33,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Gunnar Helm",
+      "pos": "TE",
+      "team": "TEN",
+      "fpg": 6.18,
+      "last3Fpg": 6.5,
+      "rosteredPct": 28.0
+    },
+    {
+      "player": "Calijah Kancey",
+      "pos": "DL",
+      "team": "TB",
+      "fpg": 6.18,
+      "last3Fpg": 12.0,
+      "rosteredPct": 19.0
+    },
+    {
+      "player": "Ethan Burke",
+      "pos": "DL",
+      "team": "BAL",
+      "fpg": 6.17,
+      "last3Fpg": 15.33,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR",
+      "fpg": 6.17,
+      "last3Fpg": 3.75,
+      "rosteredPct": 23.0
+    },
+    {
+      "player": "Ty Johnson",
+      "pos": "RB",
+      "team": "BUF",
+      "fpg": 6.11,
+      "last3Fpg": 6.67,
+      "rosteredPct": 24.0
+    },
+    {
+      "player": "Britain Covey",
+      "pos": "WR",
+      "team": "PHI",
+      "fpg": 6.11,
+      "last3Fpg": 11.5,
+      "rosteredPct": 1.0
+    },
+    {
+      "player": "R.J. Mickens",
+      "pos": "DB",
+      "team": "LAC",
+      "fpg": 6.1,
+      "last3Fpg": 5.33,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Kei'Trel Clark",
+      "pos": "DB",
+      "team": "ARI",
+      "fpg": 6.0,
+      "last3Fpg": 9.0,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Moro Ojomo",
+      "pos": "DL",
+      "team": "PHI",
+      "fpg": 6.0,
+      "last3Fpg": 3.0,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Dorance Armstrong",
+      "pos": "DL",
+      "team": "WAS",
+      "fpg": 6.0,
+      "last3Fpg": 2.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Vernon Broughton",
+      "pos": "DL",
+      "team": "NO",
+      "fpg": 6.0,
+      "last3Fpg": 10.67,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "fpg": 6.0,
+      "last3Fpg": 8.33,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Tonka Hemingway",
+      "pos": "DL",
+      "team": "LV",
+      "fpg": 6.0,
+      "last3Fpg": 4.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Noah Gray",
+      "pos": "TE",
+      "team": "KC",
+      "fpg": 5.95,
+      "last3Fpg": 5.17,
+      "rosteredPct": 10.0
+    },
+    {
+      "player": "Chris Godwin",
+      "pos": "WR",
+      "team": "TB",
+      "fpg": 5.91,
+      "last3Fpg": 6.0,
+      "rosteredPct": 75.0
+    },
+    {
+      "player": "Nehemiah Pritchett",
+      "pos": "DB",
+      "team": "SEA",
+      "fpg": 5.91,
+      "last3Fpg": 0.0,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Bo Melton",
+      "pos": "WR",
+      "team": "GB",
+      "fpg": 5.91,
+      "last3Fpg": 5.5,
+      "rosteredPct": 2.0
+    },
+    {
+      "player": "Theo Jackson",
+      "pos": "DB",
+      "team": "MIN",
+      "fpg": 5.89,
+      "last3Fpg": 4.5,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Jordan Phillips",
+      "pos": "DL",
+      "team": "MIA",
+      "fpg": 5.89,
+      "last3Fpg": 5.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Charles Omenihu",
+      "pos": "DL",
+      "team": "WAS",
+      "fpg": 5.89,
+      "last3Fpg": 6.67,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Baron Browning",
+      "pos": "DL",
+      "team": "ARI",
+      "fpg": 5.83,
+      "last3Fpg": 7.67,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Jared Verse",
+      "pos": "DL",
+      "team": "CLE",
+      "fpg": 5.82,
+      "last3Fpg": 6.0,
+      "rosteredPct": 60.0
+    },
+    {
+      "player": "Felix Anudike-Uzomah",
+      "pos": "DL",
+      "team": "KC",
+      "fpg": 5.82,
+      "last3Fpg": 6.33,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Wesley Bailey",
+      "pos": "DL",
+      "team": "LAR",
+      "fpg": 5.82,
+      "last3Fpg": 6.0,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Quentin Johnston",
+      "pos": "WR",
+      "team": "LAC",
+      "fpg": 5.8,
+      "last3Fpg": 1.67,
+      "rosteredPct": 63.0
+    },
+    {
+      "player": "Jarran Reed",
+      "pos": "DL",
+      "team": "SEA",
+      "fpg": 5.8,
+      "last3Fpg": 1.0,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Brevyn Spann-Ford",
+      "pos": "TE",
+      "team": "DAL",
+      "fpg": 5.75,
+      "last3Fpg": 5.67,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Devontez Walker",
+      "pos": "WR",
+      "team": "BAL",
+      "fpg": 5.73,
+      "last3Fpg": 16.0,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "Mitchell Evans",
+      "pos": "TE",
+      "team": "CAR",
+      "fpg": 5.73,
+      "last3Fpg": 10.33,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "D.J. Jones",
+      "pos": "DL",
+      "team": "DEN",
+      "fpg": 5.73,
+      "last3Fpg": 5.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Tim Settle",
+      "pos": "DL",
+      "team": "WAS",
+      "fpg": 5.73,
+      "last3Fpg": 9.33,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "MarShawn Lloyd",
+      "pos": "RB",
+      "team": "GB",
+      "fpg": 5.7,
+      "last3Fpg": 4.0,
+      "rosteredPct": 57.0
+    },
+    {
+      "player": "Shelby Harris",
+      "pos": "DL",
+      "team": "NYG",
+      "fpg": 5.7,
+      "last3Fpg": 10.5,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Jordan James",
+      "pos": "RB",
+      "team": "SF",
+      "fpg": 5.67,
+      "last3Fpg": 4.67,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Courtland Sutton",
+      "pos": "WR",
+      "team": "DEN",
+      "fpg": 5.64,
+      "last3Fpg": 0.5,
+      "rosteredPct": 82.0
+    },
+    {
+      "player": "Tez Johnson",
+      "pos": "WR",
+      "team": "TB",
+      "fpg": 5.64,
+      "last3Fpg": 3.5,
+      "rosteredPct": 17.0
+    },
+    {
+      "player": "Emmanuel Forbes",
+      "pos": "DB",
+      "team": "LAR",
+      "fpg": 5.64,
+      "last3Fpg": 8.0,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Jaylen McCollough",
+      "pos": "DB",
+      "team": "LAR",
+      "fpg": 5.64,
+      "last3Fpg": 6.5,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "L.J. Collier",
+      "pos": "DL",
+      "team": "ARI",
+      "fpg": 5.58,
+      "last3Fpg": 7.67,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Caden Curry",
+      "pos": "DL",
+      "team": "IND",
+      "fpg": 5.55,
+      "last3Fpg": 4.0,
+      "rosteredPct": 8.0
+    },
+    {
+      "player": "Trevis Gipson",
+      "pos": "LB",
+      "team": "CAR",
+      "fpg": 5.55,
+      "last3Fpg": 7.33,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Tremon Smith",
+      "pos": "DB",
+      "team": "HOU",
+      "fpg": 5.55,
+      "last3Fpg": 5.0,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Elijah Higgins",
+      "pos": "TE",
+      "team": "ARI",
+      "fpg": 5.54,
+      "last3Fpg": 1.17,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Justin Eboigbe",
+      "pos": "DL",
+      "team": "LAC",
+      "fpg": 5.5,
+      "last3Fpg": 2.5,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Noah Fant",
+      "pos": "TE",
+      "team": "NO",
+      "fpg": 5.45,
+      "last3Fpg": 2.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Jacob Saylors",
+      "pos": "RB",
+      "team": "DET",
+      "fpg": 5.4,
+      "last3Fpg": 4.67,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Vita Vea",
+      "pos": "DL",
+      "team": "TB",
+      "fpg": 5.36,
+      "last3Fpg": 6.5,
+      "rosteredPct": 21.0
+    },
+    {
+      "player": "DeWayne Carter",
+      "pos": "DL",
+      "team": "BUF",
+      "fpg": 5.36,
+      "last3Fpg": 6.0,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Tyrion Ingram-Dawkins",
+      "pos": "DL",
+      "team": "MIN",
+      "fpg": 5.3,
+      "last3Fpg": 4.5,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Broderick Washington",
+      "pos": "DL",
+      "team": "BAL",
+      "fpg": 5.3,
+      "last3Fpg": 7.33,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Nikko Remigio",
+      "pos": "WR",
+      "team": "HOU",
+      "fpg": 5.27,
+      "last3Fpg": 10.0,
+      "rosteredPct": 1.0
+    },
+    {
+      "player": "George Holani",
+      "pos": "RB",
+      "team": "SEA",
+      "fpg": 5.2,
+      "last3Fpg": 0.0,
+      "rosteredPct": 21.0
+    },
+    {
+      "player": "John Franklin-Myers",
+      "pos": "DL",
+      "team": "TEN",
+      "fpg": 5.18,
+      "last3Fpg": 1.67,
+      "rosteredPct": 18.0
+    },
+    {
+      "player": "Kain Medrano",
+      "pos": "LB",
+      "team": "WAS",
+      "fpg": 5.18,
+      "last3Fpg": 4.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Kameron Johnson",
+      "pos": "WR",
+      "team": "TB",
+      "fpg": 5.18,
+      "last3Fpg": 2.0,
+      "rosteredPct": 2.0
+    },
+    {
+      "player": "Folorunso Fatukasi",
+      "pos": "DL",
+      "team": "LV",
+      "fpg": 5.17,
+      "last3Fpg": 9.0,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Oronde Gadsden",
+      "pos": "TE",
+      "team": "LAC",
+      "fpg": 5.09,
+      "last3Fpg": 0.5,
+      "rosteredPct": 40.0
+    },
+    {
+      "player": "Tyleik Williams",
+      "pos": "DL",
+      "team": "DET",
+      "fpg": 5.09,
+      "last3Fpg": 6.0,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "Keyon Martin",
+      "pos": "DB",
+      "team": "BAL",
+      "fpg": 5.0,
+      "last3Fpg": 9.0,
+      "rosteredPct": 2.0
+    },
+    {
+      "player": "Grady Jarrett",
+      "pos": "DL",
+      "team": "CHI",
+      "fpg": 5.0,
+      "last3Fpg": 10.0,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Tyler Davis",
+      "pos": "DL",
+      "team": "LAR",
+      "fpg": 5.0,
+      "last3Fpg": 8.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Malcolm Koonce",
+      "pos": "DL",
+      "team": "LV",
+      "fpg": 4.92,
+      "last3Fpg": 3.0,
+      "rosteredPct": 12.0
+    },
+    {
+      "player": "Davis Allen",
+      "pos": "TE",
+      "team": "LAR",
+      "fpg": 4.86,
+      "last3Fpg": 6.75,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Isaiah Davis",
+      "pos": "RB",
+      "team": "NYJ",
+      "fpg": 4.83,
+      "last3Fpg": 12.0,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Kalen King",
+      "pos": "DB",
+      "team": "ARI",
+      "fpg": 4.83,
+      "last3Fpg": 8.33,
+      "rosteredPct": 2.0
+    },
+    {
+      "player": "Ray Davis",
+      "pos": "RB",
+      "team": "BUF",
+      "fpg": 4.82,
+      "last3Fpg": 5.0,
+      "rosteredPct": 36.0
+    },
+    {
+      "player": "Jack Sawyer",
+      "pos": "LB",
+      "team": "PIT",
+      "fpg": 4.82,
+      "last3Fpg": 5.33,
+      "rosteredPct": 14.0
+    },
+    {
+      "player": "Darius Muasau",
+      "pos": "LB",
+      "team": "NE",
+      "fpg": 4.82,
+      "last3Fpg": 7.5,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Arik Armstead",
+      "pos": "DL",
+      "team": "JAX",
+      "fpg": 4.82,
+      "last3Fpg": 3.33,
+      "rosteredPct": 7.0
+    },
+    {
+      "player": "Chris McClellan",
+      "pos": "DL",
+      "team": "GB",
+      "fpg": 4.73,
+      "last3Fpg": 12.5,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Mike Sainristil",
+      "pos": "DB",
+      "team": "WAS",
+      "fpg": 4.64,
+      "last3Fpg": 2.67,
+      "rosteredPct": 26.0
+    },
+    {
+      "player": "Kevin Coleman",
+      "pos": "WR",
+      "team": "MIA",
+      "fpg": 4.64,
+      "last3Fpg": 1.67,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Michael Hoecht",
+      "pos": "DL",
+      "team": "BUF",
+      "fpg": 4.64,
+      "last3Fpg": 7.0,
+      "rosteredPct": 9.0
+    },
+    {
+      "player": "Shaun Dolac",
+      "pos": "LB",
+      "team": "LAR",
+      "fpg": 4.64,
+      "last3Fpg": 9.0,
+      "rosteredPct": 6.0
+    },
+    {
+      "player": "Al-Quadin Muhammad",
+      "pos": "DL",
+      "team": "TB",
+      "fpg": 4.64,
+      "last3Fpg": 3.0,
+      "rosteredPct": 5.0
+    },
+    {
+      "player": "Cody Simon",
+      "pos": "LB",
+      "team": "ARI",
+      "fpg": 4.58,
+      "last3Fpg": 9.0,
+      "rosteredPct": 22.0
+    },
+    {
+      "player": "Lee Hunter",
+      "pos": "DL",
+      "team": "CAR",
+      "fpg": 4.55,
+      "last3Fpg": 5.0,
+      "rosteredPct": 13.0
+    },
+    {
+      "player": "Khyiris Tonga",
+      "pos": "DL",
+      "team": "KC",
+      "fpg": 4.55,
+      "last3Fpg": 5.0,
+      "rosteredPct": 3.0
+    },
+    {
+      "player": "Kenny Clark",
+      "pos": "DL",
+      "team": "DAL",
+      "fpg": 4.5,
+      "last3Fpg": 2.67,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Calais Campbell",
+      "pos": "DL",
+      "team": "BAL",
+      "fpg": 4.5,
+      "last3Fpg": 5.0,
+      "rosteredPct": 11.0
+    },
+    {
+      "player": "Rasheen Ali",
+      "pos": "RB",
+      "team": "BAL",
+      "fpg": 4.42,
+      "last3Fpg": 2.33,
+      "rosteredPct": 4.0
+    },
+    {
+      "player": "Mike Washington",
+      "pos": "RB",
+      "team": "LV",
+      "fpg": 4.17,
+      "last3Fpg": 3.67,
+      "rosteredPct": 73.0
+    },
+    {
+      "player": "Tommy Eichenberg",
+      "pos": "LB",
+      "team": "LV",
+      "fpg": 4.17,
+      "last3Fpg": 0.33,
+      "rosteredPct": 5.0
     }
   ]
 }
