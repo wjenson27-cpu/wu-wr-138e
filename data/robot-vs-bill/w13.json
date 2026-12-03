@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "week": 13,
+  "window": {
+    "start": "2026-12-03",
+    "end": "2026-12-07",
+    "label": "Dec 3–7"
+  },
+  "status": "pending",
+  "robotLockedAt": "2026-12-03T13:49:50-08:00",
+  "firstKickoff": "2026-12-03T17:15:00-08:00",
+  "robot": [
+    {
+      "slot": "QB",
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "team": "SF",
+      "points": null
+    },
+    {
+      "slot": "RB",
+      "player": "Zach Charbonnet",
+      "pos": "RB",
+      "team": "SEA",
+      "points": null
+    },
+    {
+      "slot": "WR",
+      "player": "Malik Nabers",
+      "pos": "WR",
+      "team": "NYG",
+      "points": null
+    },
+    {
+      "slot": "TE",
+      "player": "AJ Barner",
+      "pos": "TE",
+      "team": "SEA",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Jalen Coker",
+      "pos": "WR",
+      "team": "CAR",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Makai Lemon",
+      "pos": "WR",
+      "team": "PHI",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Chimere Dike",
+      "pos": "WR",
+      "team": "TEN",
+      "points": null
+    },
+    {
+      "slot": "DL",
+      "player": "George Karlaftis",
+      "pos": "DL",
+      "team": "KC",
+      "points": null
+    },
+    {
+      "slot": "LB",
+      "player": "Fred Warner",
+      "pos": "LB",
+      "team": "SF",
+      "points": null
+    },
+    {
+      "slot": "DB",
+      "player": "Evan Williams",
+      "pos": "DB",
+      "team": "GB",
+      "points": null
+    },
+    {
+      "slot": "DB",
+      "player": "Quentin Lake",
+      "pos": "DB",
+      "team": "LAR",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Cedric Gray",
+      "pos": "LB",
+      "team": "TEN",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Jordyn Brooks",
+      "pos": "LB",
+      "team": "MIA",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Frankie Luvu",
+      "pos": "LB",
+      "team": "WAS",
+      "points": null
+    }
+  ],
+  "actual": [],
+  "totals": {
+    "robot": null,
+    "eddies": null
+  },
+  "margin": null,
+  "result": null,
+  "winner": null,
+  "decisions": []
+}

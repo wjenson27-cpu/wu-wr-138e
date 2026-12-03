@@ -309,6 +309,24 @@
           "swing": -5.0
         }
       ]
+    },
+    {
+      "week": 13,
+      "file": "w13.json",
+      "window": {
+        "start": "2026-12-03",
+        "end": "2026-12-07",
+        "label": "Dec 3–7"
+      },
+      "status": "pending",
+      "locked": true,
+      "robotLockedAt": "2026-12-03T13:49:50-08:00",
+      "result": null,
+      "winner": null,
+      "robotPoints": null,
+      "eddiesPoints": null,
+      "margin": null,
+      "decisions": []
     }
   ]
 }
