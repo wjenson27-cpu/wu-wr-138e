@@ -48,6 +48,22 @@
       "reason": null,
       "since": "2026-11-24",
       "source": "https://x.com/i/status/2125343780526272757"
+    },
+    {
+      "name": "Deshaun Watson",
+      "pos": "QB",
+      "team": "CLE",
+      "reason": "Fractured tibial plateau, season-ending surgery; IR Dec 1",
+      "since": "2026-12-01",
+      "source": "clevelandbrowns.com Nov 30 2026 + Browns IR release Dec 1 2026"
+    },
+    {
+      "name": "Chimere Dike",
+      "pos": "WR",
+      "team": "TEN",
+      "reason": "Shoulder, season-ending surgery; IR",
+      "since": "2026-12-04",
+      "source": "https://x.com/ProFootballTalk/status/2128893052240724137"
     }
   ]
 }
