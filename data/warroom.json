@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sample": false,
-  "asOf": "2026-12-05T15:10:00-08:00",
-  "lastUpdated": "2026-12-05T15:10:00-08:00",
+  "asOf": "2026-12-06T15:10:00-08:00",
+  "lastUpdated": "2026-12-06T15:10:00-08:00",
   "season": 2026,
   "week": 13,
   "opponent": {
@@ -10,11 +10,11 @@
     "name": "The Hypersecretors"
   },
   "freshness": {
-    "plan": "2026-12-05T15:10:00-08:00",
-    "roster": "2026-12-05T14:59:00-08:00",
-    "scores": "2026-12-05T14:59:00-08:00",
-    "waivers": "2026-12-05T14:59:00-08:00",
-    "news": "2026-12-05T15:00:00-08:00"
+    "plan": "2026-12-06T15:10:00-08:00",
+    "roster": "2026-12-06T14:50:00-08:00",
+    "scores": "2026-12-06T14:50:00-08:00",
+    "waivers": "2026-12-06T14:50:00-08:00",
+    "news": "2026-12-06T14:47:00-08:00"
   },
   "lockTimes": [
     {
@@ -40,9 +40,9 @@
       "player": "Brock Purdy",
       "pos": "QB",
       "nflTeam": "SF",
-      "verdict": "START",
-      "reason": "@NYG Sun 10:00 AM PT (opp 23rd). Stayed home Fri (wife expecting), listed Q; flying to NJ Sat and will play (PFT, @CamInman). 28.9 / 28.0 FP/G, snaps 3-wk 94%",
-      "injury": "Q (personal, not injury)",
+      "verdict": "DONE",
+      "reason": "W13 final: 43 pts. 25/34, 308 yds, 4 TD in 33-23 win @NYG. 30.2 / 35.5 FP/G, snaps 94%",
+      "injury": null,
       "practice": "LP Wed, LP Thu, FP Fri"
     },
     {
@@ -51,7 +51,7 @@
       "pos": "RB",
       "nflTeam": "SEA",
       "verdict": "START",
-      "reason": "vs DAL Mon 5:15 PM PT (opp 26th). Jadarian Price knee injury (reported torn ACL) leaves Charbonnet as lead back (@gbellseattle, Athlon). 9.25 / 11.0 FP/G, snaps 3-wk 68%",
+      "reason": "vs DAL Mon 5:15 PM PT (Fantrax opp 25th). Price out for season (Macdonald via @base_nfl); lead back. 9.3 / 11.0 FP/G, snaps 68%",
       "injury": "",
       "practice": ""
     },
@@ -60,9 +60,9 @@
       "player": "Malik Nabers",
       "pos": "WR",
       "nflTeam": "NYG",
-      "verdict": "WATCH",
-      "reason": "vs SF Sun 10:00 AM PT (opp 26th). Q (heel) after 3 DNPs; Giants elevated no PS WRs (@UnderdogNFL). Inactives ~8:30 AM PT; if out, start Dylan Sampson. 17.27 / 14.5 FP/G, snaps 3-wk 78%",
-      "injury": "Q (heel)",
+      "verdict": "DONE",
+      "reason": "W13 final: 6 pts. Played through heel Q. 16.3 / 11.7 FP/G, snaps 78%",
+      "injury": null,
       "practice": "DNP Wed, DNP Thu, DNP Fri"
     },
     {
@@ -71,7 +71,7 @@
       "pos": "TE",
       "nflTeam": "SEA",
       "verdict": "START",
-      "reason": "vs DAL Mon (opp 11th). Goedert OUT W13 (Rapoport). 8.14 / 7.0 FP/G (season / last 3), W12 7.5, snaps W12 100% (3-wk 92%)",
+      "reason": "vs DAL Mon 5:15 PM PT (Fantrax opp 11th). 8.1 / 7.5 FP/G, snaps 92%",
       "injury": "",
       "practice": ""
     },
@@ -80,8 +80,8 @@
       "player": "Jalen Coker",
       "pos": "WR",
       "nflTeam": "CAR",
-      "verdict": "START",
-      "reason": "@MIN Sun 1:25 PM PT (opp 6th). 14.0 / 21.0 FP/G, snaps 3-wk 80%",
+      "verdict": "LIVE",
+      "reason": "@MIN in progress (0 pts at ~2:50 PM PT). 12.7 / 14.0 FP/G, snaps 80%",
       "injury": "",
       "practice": ""
     },
@@ -90,8 +90,8 @@
       "player": "Makai Lemon",
       "pos": "WR",
       "nflTeam": "PHI",
-      "verdict": "START",
-      "reason": "@ARI Sun 1:05 PM PT (opp 11th). Goedert OUT, DeVonta Smith Q: more volume (@FantasySquawk). 8.45 / 9.5 FP/G, snaps 3-wk 85%",
+      "verdict": "LIVE",
+      "reason": "@ARI in progress (2 pts at ~2:50 PM PT). 7.9 / 7.0 FP/G, snaps 85%",
       "injury": "",
       "practice": ""
     },
@@ -100,8 +100,8 @@
       "player": "Dylan Sampson",
       "pos": "RB",
       "nflTeam": "CLE",
-      "verdict": "WATCH",
-      "reason": "vs CIN Sun 10:00 AM PT (opp 15th). First fill-in if Nabers is inactive. 8.83 / 6.0 FP/G, snaps 3-wk 54%",
+      "verdict": "SIT",
+      "reason": "Played vs CIN (bench); no swap needed.",
       "injury": "",
       "practice": ""
     },
@@ -110,9 +110,9 @@
       "player": "Josh Downs",
       "pos": "WR",
       "nflTeam": "KC",
-      "verdict": "START",
-      "reason": "Played TNF @LA: 18 pts (8 rec, 86 yds). Locked.",
-      "injury": "",
+      "verdict": "DONE",
+      "reason": "W13 final: 18 pts. TNF. 9.2 / 10.0 FP/G",
+      "injury": null,
       "practice": ""
     },
     {
@@ -120,9 +120,9 @@
       "player": "George Karlaftis",
       "pos": "DL",
       "nflTeam": "KC",
-      "verdict": "START",
-      "reason": "Played TNF @LA: 20 pts (1 sk, 2 TFL, 3 QBH). Locked.",
-      "injury": "",
+      "verdict": "DONE",
+      "reason": "W13 final: 20 pts. TNF. 22.2 / 21.7 FP/G",
+      "injury": null,
       "practice": ""
     },
     {
@@ -130,9 +130,9 @@
       "player": "Fred Warner",
       "pos": "LB",
       "nflTeam": "SF",
-      "verdict": "START",
-      "reason": "@NYG Sun 10 AM PT; green dot (Woellert W12, STALE). Weekly LB8 / ROS LB11. 24.27 / 21.5 FP/G, snaps 3-wk 97%",
-      "injury": "",
+      "verdict": "DONE",
+      "reason": "W13 final: 13 pts. Green dot. 23.3 / 18.7 FP/G, snaps 97%",
+      "injury": null,
       "practice": ""
     },
     {
@@ -140,9 +140,9 @@
       "player": "Evan Williams",
       "pos": "DB",
       "nflTeam": "GB",
-      "verdict": "START",
-      "reason": "@NO Sun 10 AM PT (opp 32nd). Weekly DB2 / ROS DB1. 23.55 / 20.0 FP/G, snaps 3-wk 100%",
-      "injury": "",
+      "verdict": "DONE",
+      "reason": "W13 final: 27 pts. 23.8 / 23.5 FP/G, snaps 100%",
+      "injury": null,
       "practice": ""
     },
     {
@@ -150,9 +150,9 @@
       "player": "Quentin Lake",
       "pos": "DB",
       "nflTeam": "LAR",
-      "verdict": "START",
-      "reason": "Played TNF vs KC: 42 pts (13 tkl, INT, PD). Locked.",
-      "injury": "",
+      "verdict": "DONE",
+      "reason": "W13 final: 42 pts. TNF. 21.0 / 28.0 FP/G",
+      "injury": null,
       "practice": ""
     },
     {
@@ -160,9 +160,9 @@
       "player": "Cedric Gray",
       "pos": "LB",
       "nflTeam": "TEN",
-      "verdict": "START",
-      "reason": "vs WAS Sun 10 AM PT; every down. WAS allows 36 LB tkl pts/g (lg 32). Weekly LB13 / ROS LB27. 15.1 / 16.0 FP/G, snaps 3-wk 97%",
-      "injury": "",
+      "verdict": "DONE",
+      "reason": "W13 final: 15 pts. 15.1 / 15.7 FP/G, snaps 97%",
+      "injury": null,
       "practice": ""
     },
     {
@@ -170,8 +170,8 @@
       "player": "Jordyn Brooks",
       "pos": "LB",
       "nflTeam": "MIA",
-      "verdict": "START",
-      "reason": "@DEN Sun 1:05 PM PT; every down. Weekly LB25 / ROS LB18. 20.55 / 19.0 FP/G, snaps 3-wk 99%",
+      "verdict": "LIVE",
+      "reason": "@DEN in progress (8 pts at ~2:50 PM PT). 19.5 / 15.3 FP/G, snaps 99%",
       "injury": "",
       "practice": ""
     },
@@ -180,9 +180,9 @@
       "player": "Frankie Luvu",
       "pos": "LB",
       "nflTeam": "WAS",
-      "verdict": "START",
-      "reason": "@TEN Sun 10 AM PT (opp 6th); green dot. Weekly LB27 / ROS LB30. 20.44 / 20.5 FP/G, snaps 3-wk 97%",
-      "injury": "",
+      "verdict": "DONE",
+      "reason": "W13 final: 15 pts. Green dot. 19.9 / 18.7 FP/G, snaps 97%",
+      "injury": null,
       "practice": ""
     },
     {
@@ -251,7 +251,7 @@
       "pos": "DB",
       "nflTeam": "NYG",
       "verdict": "SIT",
-      "reason": "vs SF (opp 1st, toughest). Suggested drop for Josh Hines-Allen (Hamilton back W14). 11.6 / 19.0 FP/G, snaps 3-wk 93%"
+      "reason": "Bench vs SF. Cut candidate once Hamilton returns W14. 12.5 / 19.7 FP/G, snaps 93%"
     },
     {
       "slot": "IR",
@@ -265,34 +265,28 @@
   ],
   "injuryWatch": [
     {
-      "player": "Malik Nabers",
-      "tag": "Q (heel)",
-      "practice": "DNP Wed, DNP Thu, DNP Fri",
-      "note": "No PS WR elevations (Garafolo via @UnderdogNFL). Inactives ~8:30 AM PT Sun."
-    },
-    {
-      "player": "Brock Purdy",
-      "tag": "Q (personal)",
-      "practice": "LP Wed, LP Thu, FP Fri",
-      "note": "Flying to NJ Sat, will play (PFT, @CamInman)."
-    },
-    {
       "player": "Tank Bigsby",
-      "tag": "OUT W13 (abdomen), IR slot",
+      "tag": "OUT W13, IR slot",
       "practice": "n/a",
-      "note": "Downgraded to OUT Sat (@AdamSchefter)."
+      "note": "Inactive Sun (@KultureKastHQ)."
     },
     {
       "player": "Dallas Goedert",
       "tag": "OUT W13 (shoulder), IR slot",
       "practice": "DNP",
-      "note": "Fantrax exp Dec 13."
+      "note": "Inactive Sun (@DaveMReports)."
     },
     {
       "player": "Brock Bowers",
       "tag": "Q (ankle), IR slot",
       "practice": "n/a (bye)",
-      "note": "LV bye W13; Fantrax exp Dec 13."
+      "note": "LV bye W13; watch W14 practice."
+    },
+    {
+      "player": "Malik Nabers",
+      "tag": "Q (heel)",
+      "practice": "played W13",
+      "note": "6 pts W13 final; monitor W14 practice."
     }
   ],
   "byes": [
@@ -310,29 +304,16 @@
   "waivers": [
     {
       "rank": 1,
-      "player": "Josh Hines-Allen",
-      "pos": "DL",
-      "nflTeam": "JAX",
-      "tag": "LIKE",
-      "why": "ROS: cut by TTAB Sat ~2 PM, FA (instant). @CHI (Fantrax opp 25th; model neutral x1.04). Weekly DL5 / ROS DL4 (model, projection only). Not on JAX injury report (Jaguars Wire). Bench W13 behind Gray.",
-      "stats": "15.0 / 30.0 FP/G (season / last 3), W12 31, snaps 3-wk 85%",
-      "faabMin": 0,
-      "faabMax": 0,
-      "bid": 0,
-      "drop": "Ar'Darius Washington"
-    },
-    {
-      "rank": 2,
-      "player": "Cooper Kupp",
-      "pos": "WR",
+      "player": "Derick Hall",
+      "pos": "LB",
       "nflTeam": "SEA",
       "tag": "DART",
-      "why": "WEEKLY: Monday Nabers hedge vs DAL (31st). Needs same drop.",
-      "stats": "7.09 / 13.0 FP/G, W12 13, snaps 3-wk 71%",
+      "why": "WEEKLY watch: LB-eligible edge, plays MNF vs DAL (Fantrax opp 5th). Low 53% snap share; revisit Tue bid sheet after MNF.",
+      "stats": "12.6 / 22.0 FP/G (season / last 3), W12 22, snaps 3-wk 53%",
       "faabMin": 0,
-      "faabMax": 0,
+      "faabMax": 1,
       "bid": 0,
-      "drop": "Ar'Darius Washington (only if not used on JHA)"
+      "drop": "Ar'Darius Washington"
     }
   ],
   "drops": [
@@ -340,7 +321,7 @@
       "rank": 1,
       "player": "Ar'Darius Washington",
       "pos": "DB",
-      "reason": "Bench DB; Hamilton returns W14. Suggested drop for Josh Hines-Allen."
+      "reason": "Bench DB; Hamilton returns W14."
     }
   ],
   "trades": [],
@@ -526,6 +507,31 @@
   "news": [
     {
       "source": "Fantrax",
+      "time": "2026-12-06T14:50:00-08:00",
+      "text": "W13 live ~2:50 PM PT Sun: Eddies 209 (proj 253.8) vs Hypersecretors 193 (proj 243.1). Hyper +Josh Hines-Allen -Herbert (Sat 6:07 PM). New Sun: LAB +Anzalone -D. Winters; TTAB +Singletary (Milton add/drop shuffle); Ultron -Jammie Robinson; Newman +Kupp -Woodaz; Goats +Jobe -A. Hooker."
+    },
+    {
+      "source": "@donfamous95 (X)",
+      "time": "2026-12-06T14:14:00-08:00",
+      "text": "Purdy 25/34, 308 yds, 4 TD, 0 INT in win over NYG. https://x.com/donfamous95/status/2129700913270944180"
+    },
+    {
+      "source": "@base_nfl (X)",
+      "time": "2026-12-06T12:00:00-08:00",
+      "text": "Jadarian Price torn ACL, season-ending (Macdonald). https://x.com/base_nfl/status/2129667270175502410"
+    },
+    {
+      "source": "@Mike_Woellert (X)",
+      "time": "2026-12-06T13:59:00-08:00",
+      "text": "Jihaad Campbell with the dot; Trotter out (concussion). https://x.com/Mike_Woellert/status/2129697178293604410"
+    },
+    {
+      "source": "@Mike_Woellert (X)",
+      "time": "2026-12-06T12:40:00-08:00",
+      "text": "Macarenas-Arnold wearing the dot for CLE after Schwesinger carted off (knee). https://x.com/Mike_Woellert/status/2129677330247213081"
+    },
+    {
+      "source": "Fantrax",
       "time": "2026-12-05T14:59:00-08:00",
       "text": "W13 live: Eddies 80 vs Hypersecretors 21 (proj 237.7-195.6). Sat moves: TTAB +Quinnen Williams -Josh Hines-Allen +Ji'Ayir Brown; Muff Divers -J. Price +T. Burks; Substation +Redmond -Singletary; Ultron +H. Henry -J. Thompson; Goats +Emanuel Wilson. Fri: Eddies -Dike +Bigsby; Hyper +X. Watts -Gibbens."
     },
@@ -543,31 +549,6 @@
       "source": "@AdamSchefter (X)",
       "time": "2026-12-05T13:02:00-08:00",
       "text": "Eagles downgrade Tank Bigsby to OUT, elevate A.J. Dillon. https://x.com/AdamSchefter/status/2129320599583600984"
-    },
-    {
-      "source": "@UnderdogNFL (X)",
-      "time": "2026-12-05T14:14:00-08:00",
-      "text": "Giants elevate no PS WRs; Nabers remains Q. https://x.com/UnderdogNFL/status/2129338533361967476"
-    },
-    {
-      "source": "Fantrax",
-      "time": "2026-12-04T14:50:00-08:00",
-      "text": "W13 live: Eddies 80 (Lake 42, Karlaftis 20, Downs 18) vs Hypersecretors 21 (K. Walker). Fri moves: Eddies -Stribling +Ar'Darius Washington; Goats -Kamara +Amani Hooker; Substation Singletary/Abdullah churn."
-    },
-    {
-      "source": "@ProFootballTalk (X)",
-      "time": "2026-12-04T08:43:00-08:00",
-      "text": "Dike out for season (shoulder). https://x.com/ProFootballTalk/status/2128893052240724137"
-    },
-    {
-      "source": "@CamInman (X)",
-      "time": "2026-12-04T12:48:00-08:00",
-      "text": "Purdy good to go, no designation. https://x.com/CamInman/status/2128954651559317753"
-    },
-    {
-      "source": "@Patricia_Traina (X)",
-      "time": "2026-12-04T13:06:00-08:00",
-      "text": "Nabers questionable (heel); Skattebo out. https://x.com/Patricia_Traina/status/2128959095441129598"
     }
   ]
 }
