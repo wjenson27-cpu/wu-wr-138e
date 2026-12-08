@@ -9,14 +9,14 @@
   "firstWeek": 9,
   "record": {
     "wins": 1,
-    "losses": 2,
+    "losses": 3,
     "ties": 0,
-    "label": "1-2-0"
+    "label": "1-3-0"
   },
   "points": {
-    "robot": 751.5,
-    "eddies": 805.5,
-    "margin": -54.0
+    "robot": 1008.5,
+    "eddies": 1080.5,
+    "margin": -72.0
   },
   "weeks": [
     {
@@ -318,15 +318,107 @@
         "end": "2026-12-07",
         "label": "Dec 3–7"
       },
-      "status": "pending",
+      "status": "final",
       "locked": true,
       "robotLockedAt": "2026-12-03T13:49:50-08:00",
-      "result": null,
-      "winner": null,
-      "robotPoints": null,
-      "eddiesPoints": null,
-      "margin": null,
-      "decisions": []
+      "result": "L",
+      "winner": "Eddies",
+      "robotPoints": 257.0,
+      "eddiesPoints": 275.0,
+      "margin": -18.0,
+      "decisions": [
+        {
+          "slot": "WR",
+          "index": 2,
+          "robotPlayer": "Malik Nabers",
+          "robotPos": "WR",
+          "robotTeam": "NYG",
+          "robotPoints": 6.0,
+          "eddiesPlayer": "Makai Lemon",
+          "eddiesPos": "WR",
+          "eddiesTeam": "PHI",
+          "eddiesPoints": 5.0,
+          "swing": 1.0
+        },
+        {
+          "slot": "FLEX",
+          "index": 5,
+          "robotPlayer": "Makai Lemon",
+          "robotPos": "WR",
+          "robotTeam": "PHI",
+          "robotPoints": 5.0,
+          "eddiesPlayer": "Josh Downs",
+          "eddiesPos": "WR",
+          "eddiesTeam": "KC",
+          "eddiesPoints": 18.0,
+          "swing": -13.0
+        },
+        {
+          "slot": "FLEX",
+          "index": 6,
+          "robotPlayer": "Chimere Dike",
+          "robotPos": "WR",
+          "robotTeam": "TEN",
+          "robotPoints": 0.0,
+          "eddiesPlayer": "Malik Nabers",
+          "eddiesPos": "WR",
+          "eddiesTeam": "NYG",
+          "eddiesPoints": 6.0,
+          "swing": -6.0
+        },
+        {
+          "slot": "DB",
+          "index": 9,
+          "robotPlayer": "Evan Williams",
+          "robotPos": "DB",
+          "robotTeam": "GB",
+          "robotPoints": 27.0,
+          "eddiesPlayer": "Quentin Lake",
+          "eddiesPos": "DB",
+          "eddiesTeam": "LAR",
+          "eddiesPoints": 42.0,
+          "swing": -15.0
+        },
+        {
+          "slot": "DB",
+          "index": 10,
+          "robotPlayer": "Quentin Lake",
+          "robotPos": "DB",
+          "robotTeam": "LAR",
+          "robotPoints": 42.0,
+          "eddiesPlayer": "Evan Williams",
+          "eddiesPos": "DB",
+          "eddiesTeam": "GB",
+          "eddiesPoints": 27.0,
+          "swing": 15.0
+        },
+        {
+          "slot": "IDP",
+          "index": 11,
+          "robotPlayer": "Cedric Gray",
+          "robotPos": "LB",
+          "robotTeam": "TEN",
+          "robotPoints": 15.0,
+          "eddiesPlayer": "Jordyn Brooks",
+          "eddiesPos": "LB",
+          "eddiesTeam": "MIA",
+          "eddiesPoints": 17.0,
+          "swing": -2.0
+        },
+        {
+          "slot": "IDP",
+          "index": 12,
+          "robotPlayer": "Jordyn Brooks",
+          "robotPos": "LB",
+          "robotTeam": "MIA",
+          "robotPoints": 17.0,
+          "eddiesPlayer": "Cedric Gray",
+          "eddiesPos": "LB",
+          "eddiesTeam": "TEN",
+          "eddiesPoints": 15.0,
+          "swing": 2.0
+        }
+      ]
     }
   ]
 }
