@@ -2,24 +2,25 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 33,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 27,
   "startingQB": "Jayden Daniels",
   "roster": {
     "QB": [
       "Jayden Daniels",
-      "Matthew Stafford"
+      "Matthew Stafford",
+      "Fernando Mendoza"
     ],
     "RB": [
       "Jaylen Warren",
-      "Kyren Williams",
-      "Ashton Jeanty"
+      "Ashton Jeanty",
+      "Kyren Williams"
     ],
     "WR": [
       "Mike Evans",
-      "Khalil Shakir",
+      "Caleb Douglas",
       "Carnell Tate",
-      "Caleb Douglas"
+      "Khalil Shakir"
     ],
     "TE": [
       "Isaiah Likely"
@@ -30,37 +31,45 @@
     "LB": [
       "Nathan Landman",
       "Jihaad Campbell",
-      "Demetrius Knight",
       "Drue Tranquill",
+      "Quay Walker",
       "Mike Green",
-      "Quay Walker"
+      "Alex Anzalone"
     ],
     "DB": [
-      "Cole Bishop",
+      "Minkah Fitzpatrick",
       "Jacob Parrish",
-      "Minkah Fitzpatrick"
+      "Cole Bishop"
     ],
     "IR": [
       "Jeremiyah Love",
-      "Dee Winters"
+      "Demetrius Knight"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Kyren Williams — Q (active)",
-    "Jeremiyah Love — IR (IR slot)"
+    "Jayden Daniels — Q (active)",
+    "Matthew Stafford — Q (reserve)",
+    "Kyren Williams — Q (reserve)",
+    "Jeremiyah Love — IR (IR slot)",
+    "Demetrius Knight — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
-    "Kyren Williams — Q (active)"
+    "Jayden Daniels — Q (active)",
+    "Matthew Stafford — Q (reserve)",
+    "Kyren Williams — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Kyren Williams — Q (active)",
-    "Jeremiyah Love — IR (IR slot)"
+    "Jayden Daniels — Q (active)",
+    "Matthew Stafford — Q (reserve)",
+    "Kyren Williams — Q (reserve)",
+    "Jeremiyah Love — IR (IR slot)",
+    "Demetrius Knight — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

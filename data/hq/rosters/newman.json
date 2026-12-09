@@ -2,38 +2,39 @@
   "teamId": "newman",
   "teamName": "Newman Lake Sleep Paralysis Demons",
   "owner": "Ryan",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 40,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 0,
   "startingQB": "Jordan Love",
   "roster": {
     "QB": [
       "Jordan Love"
     ],
     "RB": [
-      "Jordan Mason",
-      "Dylan Laube",
-      "Jonathan Taylor"
+      "Jonathan Taylor",
+      "Jordan Mason"
     ],
     "WR": [
       "Matthew Golden",
+      "Keenan Allen",
+      "Zay Flowers",
       "Tee Higgins",
-      "Xavier Hutchinson",
-      "Myles Price",
-      "Zay Flowers"
+      "Myles Price"
     ],
     "TE": [
-      "Tyler Warren"
+      "Tyler Warren",
+      "Sam Roush"
     ],
     "DL": [
-      "Andrew Van Ginkel"
+      "Kyle Van Noy"
     ],
     "LB": [
       "Ty'Ron Hopper",
-      "Tyrel Dodson",
       "Zaire Franklin",
+      "Roquan Smith",
       "Jeremiah Trotter",
-      "Danny Stutsman",
-      "Roquan Smith"
+      "Tyrel Dodson",
+      "Smael Mondon",
+      "T.J. Edwards"
     ],
     "DB": [
       "Jordan Battle",
@@ -48,26 +49,29 @@
   "notes": "",
   "injuryFlags": [
     "Tee Higgins — Q (active)",
+    "Myles Price — Q (reserve)",
     "Davante Adams — IR (IR slot)",
     "A.J. Brown — IR (IR slot)",
-    "Zaire Franklin — Q (active)",
+    "Jeremiah Trotter — Q (active)",
     "Jake Hansen — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "kwaohsfwmsb3ulv4",
   "lineupFlags": [
     "Tee Higgins — Q (active)",
-    "Zaire Franklin — Q (active)"
+    "Myles Price — Q (reserve)",
+    "Jeremiah Trotter — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Tee Higgins — Q (active)",
+    "Myles Price — Q (reserve)",
     "Davante Adams — IR (IR slot)",
     "A.J. Brown — IR (IR slot)",
-    "Zaire Franklin — Q (active)",
+    "Jeremiah Trotter — Q (active)",
     "Jake Hansen — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

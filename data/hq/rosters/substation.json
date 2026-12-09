@@ -2,66 +2,66 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 4,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 0,
   "startingQB": "Trevor Lawrence",
   "roster": {
     "QB": [
       "Trevor Lawrence"
     ],
     "RB": [
-      "Kenneth Gainwell"
+      "Breece Hall",
+      "Ameer Abdullah",
+      "J.K. Dobbins"
     ],
     "WR": [
-      "Ja'Marr Chase",
+      "Malik Nabers",
       "KC Concepcion",
       "Jakobi Meyers",
       "Jordyn Tyson",
+      "Brandon Aiyuk",
       "Germie Bernard"
     ],
     "TE": [
-      "Mike Gesicki"
+      "David Njoku"
     ],
-    "DL": [],
+    "DL": [
+      "Jalen Redmond"
+    ],
     "LB": [
-      "Carson Schwesinger",
-      "Kaden Elliss",
       "Dre Greenlaw",
-      "Malcolm Rodriguez",
-      "Alex Anzalone"
+      "Kaden Elliss",
+      "Devin White",
+      "Easton Mascarenas-Arnold"
     ],
     "DB": [
-      "Jalen Pitre",
-      "Tykee Smith",
       "Jeremy Chinn",
-      "D.J. Reed"
+      "Tykee Smith",
+      "Kyle Hamilton",
+      "Jalen Pitre"
     ],
     "IR": [
-      "Cameron Skattebo",
+      "Tyrone Tracy",
       "Jack Campbell",
-      "Devin White"
+      "Carson Schwesinger"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Kenneth Gainwell — Q (active)",
-    "Cameron Skattebo — Q (IR slot)",
+    "Tyrone Tracy — IR (IR slot)",
     "Jack Campbell — IR (IR slot)",
-    "Devin White — Q (IR slot)"
+    "Carson Schwesinger — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
-  "lineupFlags": [
-    "Kenneth Gainwell — Q (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Kenneth Gainwell — Q (active)",
-    "Cameron Skattebo — Q (IR slot)",
+    "Tyrone Tracy — IR (IR slot)",
     "Jack Campbell — IR (IR slot)",
-    "Devin White — Q (IR slot)"
+    "Carson Schwesinger — IR (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

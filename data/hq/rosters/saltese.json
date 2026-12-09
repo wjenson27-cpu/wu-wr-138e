@@ -2,67 +2,64 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 2,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 9,
   "startingQB": "C.J. Stroud",
   "roster": {
     "QB": [
       "C.J. Stroud"
     ],
     "RB": [
-      "David Montgomery",
-      "Tyler Allgeier",
+      "Chris Rodriguez Jr.",
+      "RJ Harvey",
       "Aaron Jones",
       "D'Andre Swift",
-      "Chris Rodriguez Jr.",
-      "Bhayshul Tuten",
       "Rico Dowdle",
       "Kyle Monangai"
     ],
-    "WR": [],
+    "WR": [
+      "Pat Bryant"
+    ],
     "TE": [
-      "Tucker Kraft",
-      "Dalton Schultz"
+      "Tucker Kraft"
     ],
     "DL": [
-      "Chop Robinson"
+      "Jalen Carter"
     ],
     "LB": [
       "Eric Wilson",
-      "Henry To'oTo'o",
-      "Jaden Dugger",
-      "Jamien Sherwood"
+      "Jamien Sherwood",
+      "Henry To'oTo'o"
     ],
     "DB": [
-      "Emmanuel McNeil-Warren",
-      "Jonas Sanker"
+      "Keisean Nixon",
+      "Andru Phillips",
+      "Michael Taaffe",
+      "Will Lee"
     ],
     "IR": [
-      "Jonathon Brooks",
-      "RJ Harvey",
+      "Bhayshul Tuten",
       "Zack Baun"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Bhayshul Tuten — Q (reserve)",
-    "Jonathon Brooks — IR (IR slot)",
-    "RJ Harvey — IR (IR slot)",
+    "Rico Dowdle — Q (reserve)",
+    "Bhayshul Tuten — Q (IR slot)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
-    "Bhayshul Tuten — Q (reserve)"
+    "Rico Dowdle — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Bhayshul Tuten — Q (reserve)",
-    "Jonathon Brooks — IR (IR slot)",
-    "RJ Harvey — IR (IR slot)",
+    "Rico Dowdle — Q (reserve)",
+    "Bhayshul Tuten — Q (IR slot)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

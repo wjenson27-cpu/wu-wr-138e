@@ -2,11 +2,12 @@
   "teamId": "doubtpfizer",
   "teamName": "Mrs. Doubtpfizer",
   "owner": "Kyle",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 64,
-  "startingQB": "Dak Prescott",
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 55,
+  "startingQB": "Bryce Young",
   "roster": {
     "QB": [
+      "Bryce Young",
       "Dak Prescott"
     ],
     "RB": [
@@ -23,21 +24,21 @@
     ],
     "TE": [
       "Kyle Pitts",
-      "Hunter Henry"
+      "Darren Waller"
     ],
     "DL": [
       "Byron Young"
     ],
     "LB": [
       "Alex Singleton",
-      "DeMarvion Overshown",
+      "Nakobe Dean",
       "Sonny Styles",
-      "Nakobe Dean"
+      "Bobby Wagner"
     ],
     "DB": [
       "Reed Blankenship",
       "Kamari Lassiter",
-      "Antonio Johnson"
+      "Jeremy Reaves"
     ],
     "IR": [
       "TreVeyon Henderson",
@@ -49,7 +50,7 @@
     "TreVeyon Henderson — IR (IR slot)",
     "Colston Loveland — O (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "xg1akj6omsb3ulv5",
   "lineupFlags": [],
   "pendingClaim": null,
@@ -58,6 +59,6 @@
     "TreVeyon Henderson — IR (IR slot)",
     "Colston Loveland — O (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-02 5:48 AM PT",
+  "asOf": "2026-12-09 10:25 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -10,62 +10,59 @@
       "Caleb Williams"
     ],
     "RB": [
-      "Javonte Williams",
-      "Travis Etienne"
+      "Travis Etienne",
+      "Devin Singletary",
+      "Javonte Williams"
     ],
     "WR": [
       "Christian Watson",
       "Stefon Diggs",
       "DeVonta Smith",
-      "Jameson Williams"
+      "Jameson Williams",
+      "Devaughn Vele"
     ],
     "TE": [
-      "Mark Andrews"
+      "Evan Engram"
     ],
-    "DL": [],
+    "DL": [
+      "Quinnen Williams"
+    ],
     "LB": [
       "Micah McFadden",
-      "Demario Davis",
-      "Patrick Queen",
-      "Divine Deablo",
       "Harold Perkins",
+      "Patrick Queen",
+      "Demario Davis",
       "Dorian Williams"
     ],
     "DB": [
       "Brian Branch",
       "Dillon Thieneman",
-      "Caleb Downs",
-      "Zayne Anderson"
+      "Ji'Ayir Brown",
+      "Caleb Downs"
     ],
     "IR": [
-      "Omar Cooper Jr.",
-      "Quinnen Williams"
+      "Omar Cooper Jr."
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Caleb Williams — Q (active)",
-    "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)",
-    "Omar Cooper Jr. — Q (IR slot)",
-    "Quinnen Williams — Q (IR slot)"
+    "Javonte Williams — Q (reserve)",
+    "Omar Cooper Jr. — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
   "lineupFlags": [
     "Caleb Williams — Q (active)",
-    "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)"
+    "Javonte Williams — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Caleb Williams — Q (active)",
-    "Christian Watson — Q (active)",
-    "DeVonta Smith — Q (active)",
-    "Omar Cooper Jr. — Q (IR slot)",
-    "Quinnen Williams — Q (IR slot)"
+    "Javonte Williams — Q (reserve)",
+    "Omar Cooper Jr. — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

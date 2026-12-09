@@ -1,86 +1,86 @@
 {
-  "updated": "2026-12-01",
-  "asOf": "2026-12-01",
-  "week": 12,
+  "updated": "2026-12-08",
+  "asOf": "2026-12-08",
+  "week": 13,
   "season": 2026,
   "weekStatus": "final",
   "complete": true,
   "source": "Fantrax",
-  "note": "Week 12 FINAL from Fantrax standings page Tue Dec 1 7:23 AM PT (MNF complete; all 14 scores and official PF/PA recounted from the Standings page). Kitty Mrs. Doubtpfizer 334.5; survivor-low The Eddies 176 (alive pool).",
+  "note": "Week 13 FINAL from Fantrax standings page Tue Dec 8 7:17 AM PT (MNF complete; all 14 scores and official PF/PA recounted from the Standings page). Kitty Eagleridge Eddie's 275; survivor-low Pocket Agents 207.5 (alive pool).",
   "kitty": {
-    "team": "Doubtpfizer",
-    "teamFull": "Mrs. Doubtpfizer",
-    "teamId": "doubtpfizer",
-    "score": 334.5
+    "team": "Eddies",
+    "teamFull": "Eagleridge Eddie's",
+    "teamId": "eddies",
+    "score": 275
   },
   "survivorLowest": {
-    "team": "Eagleridge Eddie's",
-    "teamId": "eddies",
-    "score": 176
+    "team": "Pocket Agents",
+    "teamId": "pocket",
+    "score": 207.5
   },
   "matchups": [
     {
-      "home": "Towner Top Aga Bottom",
-      "away": "Ultron",
-      "homeScore": 319.5,
-      "awayScore": 230.5,
-      "winner": "Towner Top Aga Bottom",
-      "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
-    },
-    {
-      "home": "Valley Old Goats",
-      "away": "Substation",
-      "homeScore": 193,
-      "awayScore": 172,
-      "winner": "Valley Old Goats",
-      "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
-    },
-    {
       "home": "Eagleridge Eddie's",
-      "away": "Pocket Agents",
-      "homeScore": 176,
-      "awayScore": 219.5,
-      "winner": "Pocket Agents",
+      "away": "The Hypersecretors",
+      "homeScore": 275,
+      "awayScore": 266,
+      "winner": "Eagleridge Eddie's",
       "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
+      "notes": "Fantrax Week 13 final · standings page Tue Dec 8 7:17 AM PT"
     },
     {
-      "home": "Drummond Dongers",
-      "away": "Mrs. Doubtpfizer",
-      "homeScore": 274.5,
-      "awayScore": 334.5,
-      "winner": "Mrs. Doubtpfizer",
+      "home": "Pocket Agents",
+      "away": "Morningside Muff Divers",
+      "homeScore": 207.5,
+      "awayScore": 219,
+      "winner": "Morningside Muff Divers",
       "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
+      "notes": "Fantrax Week 13 final · standings page Tue Dec 8 7:17 AM PT"
     },
     {
       "home": "Saltese Slamm",
-      "away": "Little Ass Boys",
-      "homeScore": 214.5,
-      "awayScore": 208,
+      "away": "Ultron",
+      "homeScore": 203,
+      "awayScore": 148,
       "winner": "Saltese Slamm",
       "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
+      "notes": "Fantrax Week 13 final · standings page Tue Dec 8 7:17 AM PT"
     },
     {
-      "home": "The Hypersecretors",
-      "away": "Morningside Muff Divers",
-      "homeScore": 262.5,
-      "awayScore": 214.5,
-      "winner": "The Hypersecretors",
+      "home": "Towner Top Aga Bottom",
+      "away": "Newman Lake Sleep Paralysis Demons",
+      "homeScore": 216,
+      "awayScore": 219,
+      "winner": "Newman Lake Sleep Paralysis Demons",
       "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
+      "notes": "Fantrax Week 13 final · standings page Tue Dec 8 7:17 AM PT"
+    },
+    {
+      "home": "Drummond Dongers",
+      "away": "Valley Old Goats",
+      "homeScore": 217.5,
+      "awayScore": 238.5,
+      "winner": "Valley Old Goats",
+      "status": "final",
+      "notes": "Fantrax Week 13 final · standings page Tue Dec 8 7:17 AM PT"
     },
     {
       "home": "Indian Trail Slumlords",
-      "away": "Newman Lake Sleep Paralysis Demons",
-      "homeScore": 251.5,
-      "awayScore": 289,
-      "winner": "Newman Lake Sleep Paralysis Demons",
+      "away": "Little Ass Boys",
+      "homeScore": 237.5,
+      "awayScore": 246.5,
+      "winner": "Little Ass Boys",
       "status": "final",
-      "notes": "Fantrax Week 12 final · standings page Tue Dec 1 7:23 AM PT"
+      "notes": "Fantrax Week 13 final · standings page Tue Dec 8 7:17 AM PT"
+    },
+    {
+      "home": "Mrs. Doubtpfizer",
+      "away": "Substation",
+      "homeScore": 226,
+      "awayScore": 215,
+      "winner": "Mrs. Doubtpfizer",
+      "status": "final",
+      "notes": "Fantrax Week 13 final · standings page Tue Dec 8 7:17 AM PT"
     }
   ]
 }

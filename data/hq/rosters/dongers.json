@@ -2,7 +2,7 @@
   "teamId": "dongers",
   "teamName": "Drummond Dongers",
   "owner": "Big Show",
-  "asOf": "2026-12-02 5:48 AM PT",
+  "asOf": "2026-12-09 10:25 AM PT",
   "faabLeft": 1,
   "startingQB": "Joe Burrow",
   "roster": {
@@ -13,12 +13,11 @@
       "Tony Pollard"
     ],
     "WR": [
-      "Ladd McConkey",
       "D.J. Moore",
+      "Ladd McConkey",
       "Chris Olave",
       "Jaxon Smith-Njigba",
-      "Parker Washington",
-      "KaVontae Turpin"
+      "Parker Washington"
     ],
     "TE": [
       "T.J. Hockenson",
@@ -29,44 +28,45 @@
       "David Bailey"
     ],
     "LB": [
-      "Christian Elliss",
-      "Isaiah McDuffie"
+      "Isaiah McDuffie",
+      "Christian Elliss"
     ],
     "DB": [
       "Nick Cross",
       "Xavier McKinney",
+      "Chuck Clark",
       "Jevon Holland",
       "Jalen Ramsey"
     ],
     "IR": [
-      "Chuck Clark"
+      "KaVontae Turpin"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Joe Burrow — Q (active)",
     "Parker Washington — Q (reserve)",
     "Brenton Strange — Q (reserve)",
-    "David Bailey — Q (active)",
-    "Chuck Clark — Q (IR slot)"
+    "KaVontae Turpin — Q (IR slot)",
+    "Christian Elliss — Q (active)",
+    "David Bailey — Q (reserve)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "lreem0zbmsb3ulv5",
   "lineupFlags": [
-    "Joe Burrow — Q (active)",
     "Parker Washington — Q (reserve)",
     "Brenton Strange — Q (reserve)",
-    "David Bailey — Q (active)"
+    "Christian Elliss — Q (active)",
+    "David Bailey — Q (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Joe Burrow — Q (active)",
     "Parker Washington — Q (reserve)",
     "Brenton Strange — Q (reserve)",
-    "David Bailey — Q (active)",
-    "Chuck Clark — Q (IR slot)"
+    "KaVontae Turpin — Q (IR slot)",
+    "Christian Elliss — Q (active)",
+    "David Bailey — Q (reserve)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

@@ -2,22 +2,24 @@
   "teamId": "morningside",
   "teamName": "Morningside Muff Divers",
   "owner": "Grizz",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 3,
-  "startingQB": null,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 0,
+  "startingQB": "Baker Mayfield",
   "roster": {
-    "QB": [],
+    "QB": [
+      "Baker Mayfield"
+    ],
     "RB": [
       "Ollie Gordon",
-      "Jadarian Price",
-      "Max Hurleman"
+      "Sione Vaki"
     ],
     "WR": [
       "Justin Jefferson",
+      "Jordan Addison",
       "Elic Ayomanor",
-      "Deebo Samuel",
-      "Ted Hurst",
       "Denzel Boston",
+      "Treylon Burks",
+      "Ted Hurst",
       "Xavier Worthy"
     ],
     "TE": [
@@ -28,48 +30,45 @@
     ],
     "LB": [
       "Ventrell Miller",
-      "Derrick Barnes",
       "Terrel Bernard",
+      "Bobby Okereke",
       "Pete Werner",
-      "Daiyan Henley"
+      "Derrick Barnes"
     ],
     "DB": [
       "Jessie Bates",
-      "Roger McCreary",
-      "Malaki Starks"
+      "Malaki Starks",
+      "Roger McCreary"
     ],
     "IR": [
-      "Jordan Addison",
+      "Deebo Samuel",
       "Derwin James",
-      "Bobby Okereke"
+      "Daiyan Henley"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Deebo Samuel — Q (active)",
-    "Denzel Boston — Q (reserve)",
-    "Jordan Addison — Q (IR slot)",
-    "Daiyan Henley — Q (reserve)",
+    "Ollie Gordon — Q (active)",
+    "Deebo Samuel — Q (IR slot)",
+    "Terrel Bernard — Q (active)",
     "Derwin James — IR (IR slot)",
-    "Bobby Okereke — Q (IR slot)"
+    "Daiyan Henley — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "3hpc63ermsb3ulv5",
   "lineupFlags": [
-    "Deebo Samuel — Q (active)",
-    "Denzel Boston — Q (reserve)",
-    "Daiyan Henley — Q (reserve)"
+    "Ollie Gordon — Q (active)",
+    "Terrel Bernard — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Deebo Samuel — Q (active)",
-    "Denzel Boston — Q (reserve)",
-    "Jordan Addison — Q (IR slot)",
-    "Daiyan Henley — Q (reserve)",
+    "Ollie Gordon — Q (active)",
+    "Deebo Samuel — Q (IR slot)",
+    "Terrel Bernard — Q (active)",
     "Derwin James — IR (IR slot)",
-    "Bobby Okereke — Q (IR slot)"
+    "Daiyan Henley — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

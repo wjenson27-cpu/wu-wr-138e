@@ -2,8 +2,8 @@
   "teamId": "hyper",
   "teamName": "The Hypersecretors",
   "owner": "Jacob",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 2,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 1,
   "startingQB": "Josh Allen",
   "roster": {
     "QB": [
@@ -18,7 +18,6 @@
     "WR": [
       "Drake London",
       "Emeka Egbuka",
-      "Konata Mumpfield",
       "Zavion Thomas",
       "Travis Hunter"
     ],
@@ -27,13 +26,15 @@
     ],
     "DL": [
       "Micah Parsons",
+      "Josh Hines-Allen",
       "Chase Young"
     ],
     "LB": [
       "Jacob Rodriguez",
-      "Shemar James",
       "Ivan Pace",
-      "Payton Wilson"
+      "Payton Wilson",
+      "Shemar James",
+      "Swayze Bozeman"
     ],
     "DB": [
       "Nick Emmanwori",
@@ -41,23 +42,26 @@
     ],
     "IR": [
       "Seth McGowan",
+      "Brian Robinson Jr.",
       "Blake Cashman"
     ]
   },
   "notes": "",
   "injuryFlags": [
     "Seth McGowan — Q (IR slot)",
+    "Brian Robinson Jr. — IR (IR slot)",
     "Blake Cashman — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "xz2uv87rmsb3ulv4",
   "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
     "Seth McGowan — Q (IR slot)",
+    "Brian Robinson Jr. — IR (IR slot)",
     "Blake Cashman — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

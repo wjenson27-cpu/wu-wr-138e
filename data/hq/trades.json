@@ -4,6 +4,42 @@
   "season": 2026,
   "trades": [
     {
+      "date": "2026-12-08",
+      "time": "9:32 PM PST",
+      "week": 13,
+      "status": "completed",
+      "official": true,
+      "teamA": "Pocket Agents",
+      "teamB": "Saltese Slamm",
+      "givesA": [
+        "$10 FAAB"
+      ],
+      "givesB": [
+        "Tyler Allgeier (RB)"
+      ],
+      "summary": "Week 13 — Pocket Agents sent $10 FAAB to Saltese Slamm for Tyler Allgeier (RB) (Dec 8 9:32 PM PST)."
+    },
+    {
+      "date": "2026-12-07",
+      "time": "8:14 PM PST",
+      "week": 13,
+      "status": "completed",
+      "official": true,
+      "teamA": "Eagleridge Eddie's",
+      "teamB": "Substation",
+      "givesA": [
+        "Malik Nabers (WR)",
+        "Kyle Hamilton (DB)",
+        "Breece Hall (RB)",
+        "$10 FAAB"
+      ],
+      "givesB": [
+        "Ja'Marr Chase (WR)",
+        "Cameron Skattebo (RB)"
+      ],
+      "summary": "Week 13 — Eagleridge Eddie's sent Malik Nabers (WR), Kyle Hamilton (DB), Breece Hall (RB), $10 FAAB to Substation for Ja'Marr Chase (WR), Cameron Skattebo (RB) (Dec 7 8:14 PM PST)."
+    },
+    {
       "date": "2026-11-25",
       "time": "12:52 PM PST",
       "week": 12,
@@ -1026,7 +1062,7 @@
   ],
   "leaderboard_note": "As of early HQ: Nate led all-2026 deal count (incl handshake). Fantrax official player/pick deals concentrated with Aga/Chase/Larry.",
   "pending_note": "Pending trades 0 (Fantrax 2026-12-01 5:56 AM PT roster sync). Eagle Ridge Eddies exclusion standing: no pending offers involving Eddies in public HQ.",
-  "fantrax_completed_view": "Newest official: Eagleridge↔LAB Cole Bishop for Dylan Sampson (Nov 25 12:52 PM); Eagleridge↔TTAB Travis Etienne for Dallas Goedert (Nov 24 5:26 PM); Doubtpfizer↔Ultron Rashee Rice for Omarion Hampton (Nov 24 2:36 PM).",
+  "fantrax_completed_view": "Newest official: Pocket↔Saltese $10 FAAB for Tyler Allgeier (Dec 8 9:32 PM); Eagleridge↔Substation Malik Nabers+Kyle Hamilton+Breece Hall+$10 FAAB for Ja'Marr Chase+Cameron Skattebo (Dec 7 8:14 PM); Eagleridge↔LAB Cole Bishop for Dylan Sampson (Nov 25 12:52 PM).",
   "hqComplete": true,
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "lastSynced": "2026-12-09 5:54 AM PT"
 }

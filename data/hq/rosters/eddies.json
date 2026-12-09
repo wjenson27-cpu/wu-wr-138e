@@ -2,8 +2,8 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 25,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 8,
   "startingQB": "Brock Purdy",
   "roster": {
     "QB": [
@@ -12,17 +12,17 @@
     "RB": [
       "Zach Charbonnet",
       "Dylan Sampson",
-      "Breece Hall"
+      "Audric Estime"
     ],
     "WR": [
-      "Malik Nabers",
+      "Ja'Marr Chase",
       "Jalen Coker",
-      "Chimere Dike",
       "Josh Downs",
-      "Garrett Wilson"
+      "Garrett Wilson",
+      "Makai Lemon"
     ],
     "TE": [
-      "AJ Barner"
+      "Brock Bowers"
     ],
     "DL": [
       "George Karlaftis"
@@ -31,40 +31,41 @@
       "Fred Warner",
       "Jordyn Brooks",
       "Cedric Gray",
-      "Frankie Luvu",
-      "Trenton Simpson"
+      "Trenton Simpson",
+      "Frankie Luvu"
     ],
     "DB": [
       "Quentin Lake",
       "Evan Williams",
-      "Kyle Hamilton"
+      "Ar'Darius Washington",
+      "A.J. Haulcy"
     ],
     "IR": [
-      "De'Zhaun Stribling",
-      "Brock Bowers",
-      "Dallas Goedert"
+      "Tank Bigsby",
+      "Dallas Goedert",
+      "Cameron Skattebo"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Brock Purdy — Q (active)",
-    "De'Zhaun Stribling — IR (IR slot)",
-    "Brock Bowers — Q (IR slot)",
-    "Dallas Goedert — Q (IR slot)"
+    "Brock Bowers — Q (active)",
+    "Tank Bigsby — IR (IR slot)",
+    "Dallas Goedert — Q (IR slot)",
+    "Cameron Skattebo — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
   "lineupFlags": [
-    "Brock Purdy — Q (active)"
+    "Brock Bowers — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Brock Purdy — Q (active)",
-    "De'Zhaun Stribling — IR (IR slot)",
-    "Brock Bowers — Q (IR slot)",
-    "Dallas Goedert — Q (IR slot)"
+    "Brock Bowers — Q (active)",
+    "Tank Bigsby — IR (IR slot)",
+    "Dallas Goedert — Q (IR slot)",
+    "Cameron Skattebo — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

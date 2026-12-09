@@ -2,15 +2,17 @@
   "teamId": "pocket",
   "teamName": "Pocket Agents",
   "owner": "KO",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 66,
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 44,
   "startingQB": "Jared Goff",
   "roster": {
     "QB": [
       "Jared Goff"
     ],
     "RB": [
-      "Jonah Coleman"
+      "Jonah Coleman",
+      "Tyler Allgeier",
+      "Will Shipley"
     ],
     "WR": [
       "CeeDee Lamb",
@@ -19,8 +21,9 @@
       "Jaylen Waddle"
     ],
     "TE": [
-      "Chigoziem Okonkwo",
+      "Tyler Higbee",
       "Trey McBride",
+      "Chigoziem Okonkwo",
       "Dalton Kincaid"
     ],
     "DL": [
@@ -46,22 +49,18 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Saquon Barkley — Q (IR slot)",
-    "Will Anderson Jr. — Q (active)",
-    "Cooper DeJean — Q (IR slot)"
+    "CeeDee Lamb — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "20zozmjgmsb3ulv4",
   "lineupFlags": [
-    "Will Anderson Jr. — Q (active)"
+    "CeeDee Lamb — Q (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Saquon Barkley — Q (IR slot)",
-    "Will Anderson Jr. — Q (active)",
-    "Cooper DeJean — Q (IR slot)"
+    "CeeDee Lamb — Q (active)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

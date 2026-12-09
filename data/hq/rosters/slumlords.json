@@ -2,13 +2,13 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-02 5:48 AM PT",
+  "asOf": "2026-12-09 10:25 AM PT",
   "faabLeft": 0,
-  "startingQB": "Jacoby Brissett",
+  "startingQB": "Cam Ward",
   "roster": {
     "QB": [
-      "Jacoby Brissett",
-      "Cam Ward"
+      "Cam Ward",
+      "Jacoby Brissett"
     ],
     "RB": [
       "Jahmyr Gibbs",
@@ -46,16 +46,26 @@
   },
   "notes": "",
   "injuryFlags": [
-    "Drake Maye — O (IR slot)"
+    "Jahmyr Gibbs — Q (active)",
+    "Barion Brown — Q (reserve)",
+    "Drake Maye — O (IR slot)",
+    "Gregory Rousseau — Q (active)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "59frnthimsb3ulv4",
-  "lineupFlags": [],
+  "lineupFlags": [
+    "Jahmyr Gibbs — Q (active)",
+    "Barion Brown — Q (reserve)",
+    "Gregory Rousseau — Q (active)"
+  ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Drake Maye — O (IR slot)"
+    "Jahmyr Gibbs — Q (active)",
+    "Barion Brown — Q (reserve)",
+    "Drake Maye — O (IR slot)",
+    "Gregory Rousseau — Q (active)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }

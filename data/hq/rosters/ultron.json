@@ -2,64 +2,63 @@
   "teamId": "ultron",
   "teamName": "Ultron",
   "owner": "Aga",
-  "asOf": "2026-12-02 5:48 AM PT",
-  "faabLeft": 4,
-  "startingQB": "Sam Darnold",
+  "asOf": "2026-12-09 10:25 AM PT",
+  "faabLeft": 0,
+  "startingQB": "Kirk Cousins",
   "roster": {
     "QB": [
-      "Sam Darnold",
       "Kirk Cousins"
     ],
     "RB": [
-      "Emmett Johnson",
-      "Rhamondre Stevenson"
+      "Rhamondre Stevenson",
+      "Emmett Johnson"
     ],
     "WR": [
       "Amon-Ra St. Brown",
       "Luther Burden",
-      "George Pickens",
-      "Rashee Rice"
+      "Rashee Rice",
+      "George Pickens"
     ],
     "TE": [
+      "Hunter Henry",
       "Pat Freiermuth"
     ],
     "DL": [
       "Dallas Turner"
     ],
     "LB": [
-      "Foyesade Oluokun",
       "Nick Bolton",
+      "CJ Allen",
       "Kendal Daniels",
-      "Mack Wilson",
-      "CJ Allen"
+      "Foyesade Oluokun",
+      "Mack Wilson"
     ],
     "DB": [
-      "Ronnie Hickman",
+      "DeMarcco Hellams",
       "Josh Metellus",
-      "Cameron Lewis"
+      "Ronnie Hickman",
+      "Amani Hooker",
+      "Zakee Wheatley"
     ],
     "IR": [
       "Antonio Williams",
-      "Myles Garrett",
-      "DeMarcco Hellams"
+      "Myles Garrett"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Antonio Williams — Q (IR slot)",
-    "Myles Garrett — Q (IR slot)",
-    "DeMarcco Hellams — Q (IR slot)"
+    "Antonio Williams — O (IR slot)",
+    "Myles Garrett — Q (IR slot)"
   ],
-  "source": "Fantrax roster sync 2026-12-02 5:48 AM PT (/workspace/fantrax-raw-2026-12-02-am.json)",
+  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
   "fantraxTeamId": "k9i4qjrlmsb3ulv5",
   "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Antonio Williams — Q (IR slot)",
-    "Myles Garrett — Q (IR slot)",
-    "DeMarcco Hellams — Q (IR slot)"
+    "Antonio Williams — O (IR slot)",
+    "Myles Garrett — Q (IR slot)"
   ],
-  "updated": "2026-12-02",
-  "lastSynced": "2026-12-02 5:48 AM PT"
+  "updated": "2026-12-09",
+  "lastSynced": "2026-12-09 10:25 AM PT"
 }
