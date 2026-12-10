@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "week": 14,
+  "window": {
+    "start": "2026-12-10",
+    "end": "2026-12-14",
+    "label": "Dec 10–14"
+  },
+  "status": "pending",
+  "robotLockedAt": "2026-12-10T13:51:02-08:00",
+  "firstKickoff": "2026-12-10T17:15:00-08:00",
+  "robot": [
+    {
+      "slot": "QB",
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "team": "SF",
+      "points": null
+    },
+    {
+      "slot": "RB",
+      "player": "Zach Charbonnet",
+      "pos": "RB",
+      "team": "SEA",
+      "points": null
+    },
+    {
+      "slot": "WR",
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "team": "CIN",
+      "points": null
+    },
+    {
+      "slot": "TE",
+      "player": "Brock Bowers",
+      "pos": "TE",
+      "team": "LV",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Garrett Wilson",
+      "pos": "WR",
+      "team": "NYJ",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Josh Downs",
+      "pos": "WR",
+      "team": "KC",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Dylan Sampson",
+      "pos": "RB",
+      "team": "CLE",
+      "points": null
+    },
+    {
+      "slot": "DL",
+      "player": "George Karlaftis",
+      "pos": "DL",
+      "team": "KC",
+      "points": null
+    },
+    {
+      "slot": "LB",
+      "player": "Fred Warner",
+      "pos": "LB",
+      "team": "SF",
+      "points": null
+    },
+    {
+      "slot": "DB",
+      "player": "Evan Williams",
+      "pos": "DB",
+      "team": "GB",
+      "points": null
+    },
+    {
+      "slot": "DB",
+      "player": "Quentin Lake",
+      "pos": "DB",
+      "team": "LAR",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Jordyn Brooks",
+      "pos": "LB",
+      "team": "MIA",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Cedric Gray",
+      "pos": "LB",
+      "team": "TEN",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Trenton Simpson",
+      "pos": "LB",
+      "team": "BAL",
+      "points": null
+    }
+  ],
+  "actual": [],
+  "totals": {
+    "robot": null,
+    "eddies": null
+  },
+  "margin": null,
+  "result": null,
+  "winner": null,
+  "decisions": []
+}
