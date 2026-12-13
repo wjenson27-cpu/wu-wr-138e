@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sample": false,
-  "asOf": "2026-12-12T15:10:00-08:00",
-  "lastUpdated": "2026-12-12T15:10:00-08:00",
+  "asOf": "2026-12-13T15:10:00-08:00",
+  "lastUpdated": "2026-12-13T15:10:00-08:00",
   "season": 2026,
   "week": 14,
   "opponent": {
@@ -10,27 +10,15 @@
     "name": "Saltese Slamm"
   },
   "freshness": {
-    "plan": "2026-12-12T15:10:00-08:00",
-    "roster": "2026-12-12T14:57:00-08:00",
-    "scores": "2026-12-12T14:57:00-08:00",
-    "waivers": "2026-12-12T15:10:00-08:00",
-    "news": "2026-12-12T15:00:00-08:00"
+    "plan": "2026-12-13T15:10:00-08:00",
+    "roster": "2026-12-13T14:58:00-08:00",
+    "scores": "2026-12-13T14:58:00-08:00",
+    "waivers": "2026-12-13T15:10:00-08:00",
+    "news": "2026-12-13T14:52:00-08:00"
   },
   "lockTimes": [
     {
-      "label": "W14 Sun 10:00 AM PT (Chase, Coker, Wilson, Sampson, Downs, Karlaftis, Brooks, Simpson, Luvu, Gray)",
-      "at": "2026-12-13T10:00:00-08:00"
-    },
-    {
-      "label": "W14 Sun 1:05 PM PT (Bowers vs LAC; inactives ~11:35 AM PT)",
-      "at": "2026-12-13T13:05:00-08:00"
-    },
-    {
-      "label": "W14 Sun 1:25 PM PT (Purdy, Warner, Lake, Charbonnet)",
-      "at": "2026-12-13T13:25:00-08:00"
-    },
-    {
-      "label": "W14 Sun 5:20 PM PT (E. Williams vs BUF)",
+      "label": "Sunday night (E. Williams, BUF @ GB)",
       "at": "2026-12-13T17:20:00-08:00"
     }
   ],
@@ -41,7 +29,7 @@
       "pos": "QB",
       "nflTeam": "SF",
       "verdict": "START",
-      "reason": "vs LAR (Fantrax 6th vs QB). 30.2 / 35.5 FP/G, 3-wk snaps 94%.",
+      "reason": "20 live at half vs LAR (SF up 17-6).",
       "injury": null,
       "practice": ""
     },
@@ -51,7 +39,7 @@
       "pos": "RB",
       "nflTeam": "SEA",
       "verdict": "START",
-      "reason": "vs NYG (7th). 14.4 / 23.0, 60%; 35 last wk; SEA -9.5.",
+      "reason": "12 live at half vs NYG (SEA up 17-10).",
       "injury": null,
       "practice": ""
     },
@@ -61,7 +49,7 @@
       "pos": "WR",
       "nflTeam": "CIN",
       "verdict": "START",
-      "reason": "@KC (1st, toughest). 22.2 / 16.0, 89%; volume beats matchup.",
+      "reason": "Final: 15 pts in CIN 30-20 win @ KC.",
       "injury": null,
       "practice": ""
     },
@@ -71,28 +59,8 @@
       "pos": "TE",
       "nflTeam": "LV",
       "verdict": "START",
-      "reason": "vs LAC (13th). 25.7 FP/G; 0 last wk (ankle, missed 2). Full practice Fri, Kubiak expects him to play. If inactive ~11:35 AM PT: add AJ Barner (SEA 1:25 PM) for Bigsby.",
+      "reason": "Active (ankle); 11 live, 3rd qtr vs LAC.",
       "injury": "Q",
-      "practice": "FP Fri"
-    },
-    {
-      "slot": "FLEX",
-      "player": "Dylan Sampson",
-      "pos": "RB",
-      "nflTeam": "CLE",
-      "verdict": "START",
-      "reason": "vs ATL (28th). 9.3 / 9.0, 45%; Judkins OUT, Sampson + Sanders get the work.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "FLEX",
-      "player": "Garrett Wilson",
-      "pos": "WR",
-      "nflTeam": "NYJ",
-      "verdict": "START",
-      "reason": "vs DEN (6th). 14.3 / 8.0, 83%; 0 last wk = NYJ bye.",
-      "injury": null,
       "practice": ""
     },
     {
@@ -100,18 +68,28 @@
       "player": "Jalen Coker",
       "pos": "WR",
       "nflTeam": "CAR",
-      "verdict": "SWAP",
-      "reason": "In for Downs: vs NO (14th). 12.9 / 14.7, 85% snaps.",
+      "verdict": "START",
+      "reason": "Final: 17 pts vs NO.",
       "injury": null,
       "practice": ""
     },
     {
-      "slot": "BN",
+      "slot": "FLEX",
       "player": "Josh Downs",
       "pos": "WR",
       "nflTeam": "KC",
-      "verdict": "SIT",
-      "reason": "@CIN (16th). 9.2 / 10.0, 32% snaps.",
+      "verdict": "START",
+      "reason": "Final: 3 pts @ CIN.",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "FLEX",
+      "player": "Dylan Sampson",
+      "pos": "RB",
+      "nflTeam": "CLE",
+      "verdict": "START",
+      "reason": "Final: 16 pts vs ATL.",
       "injury": null,
       "practice": ""
     },
@@ -121,7 +99,7 @@
       "pos": "DL",
       "nflTeam": "KC",
       "verdict": "START",
-      "reason": "@CIN (7th). 22.2 / 21.7; snaps unverified.",
+      "reason": "Final: 26 pts, 7 pressures (one sack wiped by penalty).",
       "injury": null,
       "practice": ""
     },
@@ -131,17 +109,7 @@
       "pos": "LB",
       "nflTeam": "SF",
       "verdict": "START",
-      "reason": "vs LAR (14th). 23.3 / 18.7, 97%; SF green dot (Woellert W13).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "DB",
-      "player": "Evan Williams",
-      "pos": "DB",
-      "nflTeam": "GB",
-      "verdict": "START",
-      "reason": "vs BUF (14th) SNF. 23.8 / 23.5, 98%.",
+      "reason": "11 live at half vs LAR; SF green dot.",
       "injury": null,
       "practice": ""
     },
@@ -151,7 +119,17 @@
       "pos": "DB",
       "nflTeam": "LAR",
       "verdict": "START",
-      "reason": "@SF (2nd). 21.0 / 28.0, 100%.",
+      "reason": "9 live at half @ SF.",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "DB",
+      "player": "Evan Williams",
+      "pos": "DB",
+      "nflTeam": "GB",
+      "verdict": "START",
+      "reason": "SNF vs BUF, 5:20 PM PT.",
       "injury": null,
       "practice": ""
     },
@@ -161,7 +139,17 @@
       "pos": "LB",
       "nflTeam": "MIA",
       "verdict": "START",
-      "reason": "vs CHI (13th). 20.3 / 18.3, 97%; full-time next to Rodriguez (dot).",
+      "reason": "Final: 22 pts vs CHI.",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "IDP",
+      "player": "Cedric Gray",
+      "pos": "LB",
+      "nflTeam": "TEN",
+      "verdict": "START",
+      "reason": "Final: 24 pts @ DET (kept over Luvu, paid off).",
       "injury": null,
       "practice": ""
     },
@@ -171,27 +159,67 @@
       "pos": "LB",
       "nflTeam": "BAL",
       "verdict": "START",
-      "reason": "vs TB (30th, soft). 17.8 / 20.0, 82%; 0 last wk = BAL bye.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "IDP",
-      "player": "Frankie Luvu",
-      "pos": "LB",
-      "nflTeam": "WAS",
-      "verdict": "SWAP",
-      "reason": "In for Gray: vs HOU (11th). 19.9 / 18.7, 97%; WAS green dot; no Friday designation (illness cleared).",
+      "reason": "Final: 38 pts vs TB.",
       "injury": null,
       "practice": ""
     },
     {
       "slot": "BN",
-      "player": "Cedric Gray",
+      "player": "Frankie Luvu",
       "pos": "LB",
-      "nflTeam": "TEN",
+      "nflTeam": "WAS",
       "verdict": "SIT",
-      "reason": "@DET (20th). 15.1 / 15.7, 100% full-time; close call, Luvu has the higher floor.",
+      "reason": "Bench (lineup locked).",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "BN",
+      "player": "Garrett Wilson",
+      "pos": "WR",
+      "nflTeam": "NYJ",
+      "verdict": "SIT",
+      "reason": "Bench (lineup locked).",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "BN",
+      "player": "Jalen Pitre",
+      "pos": "DB",
+      "nflTeam": "HOU",
+      "verdict": "SIT",
+      "reason": "Bench (lineup locked).",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "BN",
+      "player": "Ar'Darius Washington",
+      "pos": "DB",
+      "nflTeam": "NYG",
+      "verdict": "SIT",
+      "reason": "Bench (lineup locked).",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "BN",
+      "player": "Audric Estime",
+      "pos": "RB",
+      "nflTeam": "NO",
+      "verdict": "SIT",
+      "reason": "Bench (lineup locked).",
+      "injury": null,
+      "practice": ""
+    },
+    {
+      "slot": "BN",
+      "player": "Makai Lemon",
+      "pos": "WR",
+      "nflTeam": "PHI",
+      "verdict": "SIT",
+      "reason": "Bench (lineup locked).",
       "injury": null,
       "practice": ""
     }
@@ -199,59 +227,44 @@
   "injuryWatch": [
     {
       "player": "Brock Bowers",
-      "tag": "Q (ankle), active slot",
+      "tag": "Q",
       "practice": "FP Fri",
-      "note": "Kubiak expects him to play (@aroundtheleague Dec 11). Check 11:35 AM PT inactives; fallback add Barner."
+      "note": "Active Sun vs LAC (ankle)."
     },
     {
       "player": "Ollie Gordon",
-      "tag": "IR slot",
-      "practice": "n/a",
-      "note": "Status unverified on Fantrax; 12.6 / 11.3 FP/G, 34% snaps W13."
+      "tag": "IR",
+      "practice": "",
+      "note": "Inactive W14; IR slot."
     },
     {
       "player": "Dallas Goedert",
-      "tag": "Injured (shoulder), IR slot",
-      "practice": "n/a",
-      "note": "3.5 last-3 FP/G."
-    },
-    {
-      "player": "Tank Bigsby",
-      "tag": "IR-R (abdomen)",
-      "practice": "n/a",
-      "note": "0 last 3 wks."
+      "tag": "IR",
+      "practice": "",
+      "note": "Inactive W14; IR slot."
     }
   ],
   "byes": [
     {
-      "week": 14,
+      "week": 15,
+      "players": []
+    },
+    {
+      "week": 16,
       "players": []
     }
   ],
   "waivers": [
     {
       "rank": 1,
-      "player": "AJ Barner",
-      "pos": "TE",
-      "nflTeam": "SEA",
-      "tag": "DART",
-      "why": "WEEKLY: Bowers insurance only if Bowers is inactive. vs NYG (19th vs TE), 1:25 PM PT kickoff.",
-      "stats": "8.9 / 12.3 FP/G, 17 last wk, 95% snaps",
-      "faabMin": 0,
-      "faabMax": 0,
-      "bid": 0,
-      "drop": "Tank Bigsby"
-    },
-    {
-      "rank": 2,
       "player": "Tyrel Dodson",
       "pos": "LB",
       "nflTeam": "CAR",
       "tag": "DART",
-      "why": "WEEKLY: vs NO (31st vs LB). Would only beat Gray (15.1 / 15.7) on recent form; verify CAR report first.",
-      "stats": "13.6 / 29.3 FP/G, 17 last wk, 87% snaps",
+      "why": "ROS watch for playoff depth: every-down CAR LB; only beats Gray/Luvu on last-3 form. Verify W15 matchup Tue.",
+      "stats": "13.6 / 29.3 FP/G, 17 wk13, ~11 live wk14, 87% 3-wk snaps",
       "faabMin": 0,
-      "faabMax": 0,
+      "faabMax": 1,
       "bid": 0,
       "drop": null
     }
@@ -316,7 +329,7 @@
     {
       "nflTeam": "DAL",
       "greenDot": "Shemar James",
-      "notes": "W12: Shemar James is the green dot in Mike Pettine’s defense. He played all 56 snaps and had 4 tackles and a 7.1% tackle rate, and 20 tackles and an 8.7% tackle rate over his last 4 games.  Barham moved to the edge and was a healthy scratch, so he’s out of favor wi"
+      "notes": "W12: Shemar James is the green dot in Mike Pettine\u2019s defense. He played all 56 snaps and had 4 tackles and a 7.1% tackle rate, and 20 tackles and an 8.7% tackle rate over his last 4 games.  Barham moved to the edge and was a healthy scratch, so he\u2019s out of favor wi"
     },
     {
       "nflTeam": "DEN",
@@ -335,7 +348,7 @@
     },
     {
       "nflTeam": "HOU",
-      "greenDot": "Henry To’oTo’o",
+      "greenDot": "Henry To\u2019oTo\u2019o",
       "notes": "W13 (Woellert Dec 7)"
     },
     {
@@ -448,6 +461,30 @@
   ],
   "news": [
     {
+      "at": "2026-12-13T13:03:00-08:00",
+      "player": "Brock Bowers",
+      "text": "Active vs LAC; Raiders inactive list does not include him.",
+      "source": "https://x.com/i/status/2132234918885298645"
+    },
+    {
+      "at": "2026-12-13T14:11:00-08:00",
+      "player": "George Karlaftis",
+      "text": "7 pressures in the early window (tied top-4).",
+      "source": "https://x.com/i/status/2132237075475018157"
+    },
+    {
+      "at": "2026-12-13T09:53:00-08:00",
+      "player": "D'Andre Swift (opp)",
+      "text": "Swift inactive (knee) vs MIA.",
+      "source": "https://x.com/i/status/2132169288568242359"
+    },
+    {
+      "at": "2026-12-13T09:51:00-08:00",
+      "player": "Bhayshul Tuten (opp)",
+      "text": "Q (ankle/foot), reportedly likely to play MNF.",
+      "source": "https://x.com/i/status/2132171649235431507"
+    },
+    {
       "at": "2026-12-11T21:15:00-08:00",
       "player": "Brock Bowers",
       "text": "Full practice Fri, Kubiak expects him to play.",
@@ -470,12 +507,6 @@
       "player": "Bhayshul Tuten (opp)",
       "text": "Questionable MNF (foot/ankle).",
       "source": "https://x.com/jaxdotcom/status/2131864181791973724"
-    },
-    {
-      "at": "2026-12-12T14:32:00-08:00",
-      "player": "D'Andre Swift (opp)",
-      "text": "Limited 3 days, questionable vs MIA.",
-      "source": "https://x.com/usefantasyapp/status/2131879829100249392"
     }
   ]
 }
