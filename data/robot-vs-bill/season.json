@@ -9,14 +9,14 @@
   "firstWeek": 9,
   "record": {
     "wins": 1,
-    "losses": 3,
+    "losses": 4,
     "ties": 0,
-    "label": "1-3-0"
+    "label": "1-4-0"
   },
   "points": {
-    "robot": 1008.5,
-    "eddies": 1080.5,
-    "margin": -72.0
+    "robot": 1274.5,
+    "eddies": 1354.5,
+    "margin": -80.0
   },
   "weeks": [
     {
@@ -428,15 +428,55 @@
         "end": "2026-12-14",
         "label": "Dec 10–14"
       },
-      "status": "pending",
+      "status": "final",
       "locked": true,
       "robotLockedAt": "2026-12-10T13:51:02-08:00",
-      "result": null,
-      "winner": null,
-      "robotPoints": null,
-      "eddiesPoints": null,
-      "margin": null,
-      "decisions": []
+      "result": "L",
+      "winner": "Eddies",
+      "robotPoints": 266.0,
+      "eddiesPoints": 274.0,
+      "margin": -8.0,
+      "decisions": [
+        {
+          "slot": "FLEX",
+          "index": 4,
+          "robotPlayer": "Garrett Wilson",
+          "robotPos": "WR",
+          "robotTeam": "NYJ",
+          "robotPoints": 9.0,
+          "eddiesPlayer": "Jalen Coker",
+          "eddiesPos": "WR",
+          "eddiesTeam": "CAR",
+          "eddiesPoints": 17.0,
+          "swing": -8.0
+        },
+        {
+          "slot": "DB",
+          "index": 9,
+          "robotPlayer": "Evan Williams",
+          "robotPos": "DB",
+          "robotTeam": "GB",
+          "robotPoints": 10.0,
+          "eddiesPlayer": "Quentin Lake",
+          "eddiesPos": "DB",
+          "eddiesTeam": "LAR",
+          "eddiesPoints": 29.0,
+          "swing": -19.0
+        },
+        {
+          "slot": "DB",
+          "index": 10,
+          "robotPlayer": "Quentin Lake",
+          "robotPos": "DB",
+          "robotTeam": "LAR",
+          "robotPoints": 29.0,
+          "eddiesPlayer": "Evan Williams",
+          "eddiesPos": "DB",
+          "eddiesTeam": "GB",
+          "eddiesPoints": 10.0,
+          "swing": 19.0
+        }
+      ]
     }
   ]
 }
