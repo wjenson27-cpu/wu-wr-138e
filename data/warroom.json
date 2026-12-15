@@ -1,512 +1,562 @@
 {
-  "schemaVersion": 1,
-  "sample": false,
-  "asOf": "2026-12-13T15:10:00-08:00",
-  "lastUpdated": "2026-12-13T15:10:00-08:00",
-  "season": 2026,
-  "week": 14,
-  "opponent": {
-    "teamId": "saltese",
-    "name": "Saltese Slamm"
+ "schemaVersion": 1,
+ "sample": false,
+ "asOf": "2026-12-15T15:05:00-08:00",
+ "lastUpdated": "2026-12-15T15:05:00-08:00",
+ "season": 2026,
+ "week": 15,
+ "opponent": {
+  "teamId": "hyper",
+  "name": "The Hypersecretors"
+ },
+ "freshness": {
+  "plan": "2026-12-15T15:05:00-08:00",
+  "roster": "2026-12-15T14:47:00-08:00",
+  "scores": null,
+  "waivers": "2026-12-15T15:05:00-08:00",
+  "news": "2026-12-15T14:55:00-08:00"
+ },
+ "lockTimes": [
+  {
+   "label": "Thursday (Purdy, Warner @LAC)",
+   "at": "2026-12-17T17:15:00-08:00"
   },
-  "freshness": {
-    "plan": "2026-12-13T15:10:00-08:00",
-    "roster": "2026-12-13T14:58:00-08:00",
-    "scores": "2026-12-13T14:58:00-08:00",
-    "waivers": "2026-12-13T15:10:00-08:00",
-    "news": "2026-12-13T14:52:00-08:00"
+  {
+   "label": "Saturday (Charbonnet @PHI)",
+   "at": "2026-12-19T14:00:00-08:00"
   },
-  "lockTimes": [
-    {
-      "label": "Sunday night (E. Williams, BUF @ GB)",
-      "at": "2026-12-13T17:20:00-08:00"
-    }
-  ],
-  "lineup": [
-    {
-      "slot": "QB",
-      "player": "Brock Purdy",
-      "pos": "QB",
-      "nflTeam": "SF",
-      "verdict": "START",
-      "reason": "20 live at half vs LAR (SF up 17-6).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "RB",
-      "player": "Zach Charbonnet",
-      "pos": "RB",
-      "nflTeam": "SEA",
-      "verdict": "START",
-      "reason": "12 live at half vs NYG (SEA up 17-10).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "WR",
-      "player": "Ja'Marr Chase",
-      "pos": "WR",
-      "nflTeam": "CIN",
-      "verdict": "START",
-      "reason": "Final: 15 pts in CIN 30-20 win @ KC.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "TE",
-      "player": "Brock Bowers",
-      "pos": "TE",
-      "nflTeam": "LV",
-      "verdict": "START",
-      "reason": "Active (ankle); 11 live, 3rd qtr vs LAC.",
-      "injury": "Q",
-      "practice": ""
-    },
-    {
-      "slot": "FLEX",
-      "player": "Jalen Coker",
-      "pos": "WR",
-      "nflTeam": "CAR",
-      "verdict": "START",
-      "reason": "Final: 17 pts vs NO.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "FLEX",
-      "player": "Josh Downs",
-      "pos": "WR",
-      "nflTeam": "KC",
-      "verdict": "START",
-      "reason": "Final: 3 pts @ CIN.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "FLEX",
-      "player": "Dylan Sampson",
-      "pos": "RB",
-      "nflTeam": "CLE",
-      "verdict": "START",
-      "reason": "Final: 16 pts vs ATL.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "DL",
-      "player": "George Karlaftis",
-      "pos": "DL",
-      "nflTeam": "KC",
-      "verdict": "START",
-      "reason": "Final: 26 pts, 7 pressures (one sack wiped by penalty).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "LB",
-      "player": "Fred Warner",
-      "pos": "LB",
-      "nflTeam": "SF",
-      "verdict": "START",
-      "reason": "11 live at half vs LAR; SF green dot.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "DB",
-      "player": "Quentin Lake",
-      "pos": "DB",
-      "nflTeam": "LAR",
-      "verdict": "START",
-      "reason": "9 live at half @ SF.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "DB",
-      "player": "Evan Williams",
-      "pos": "DB",
-      "nflTeam": "GB",
-      "verdict": "START",
-      "reason": "SNF vs BUF, 5:20 PM PT.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "IDP",
-      "player": "Jordyn Brooks",
-      "pos": "LB",
-      "nflTeam": "MIA",
-      "verdict": "START",
-      "reason": "Final: 22 pts vs CHI.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "IDP",
-      "player": "Cedric Gray",
-      "pos": "LB",
-      "nflTeam": "TEN",
-      "verdict": "START",
-      "reason": "Final: 24 pts @ DET (kept over Luvu, paid off).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "IDP",
-      "player": "Trenton Simpson",
-      "pos": "LB",
-      "nflTeam": "BAL",
-      "verdict": "START",
-      "reason": "Final: 38 pts vs TB.",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "BN",
-      "player": "Frankie Luvu",
-      "pos": "LB",
-      "nflTeam": "WAS",
-      "verdict": "SIT",
-      "reason": "Bench (lineup locked).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "BN",
-      "player": "Garrett Wilson",
-      "pos": "WR",
-      "nflTeam": "NYJ",
-      "verdict": "SIT",
-      "reason": "Bench (lineup locked).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "BN",
-      "player": "Jalen Pitre",
-      "pos": "DB",
-      "nflTeam": "HOU",
-      "verdict": "SIT",
-      "reason": "Bench (lineup locked).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "BN",
-      "player": "Ar'Darius Washington",
-      "pos": "DB",
-      "nflTeam": "NYG",
-      "verdict": "SIT",
-      "reason": "Bench (lineup locked).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "BN",
-      "player": "Audric Estime",
-      "pos": "RB",
-      "nflTeam": "NO",
-      "verdict": "SIT",
-      "reason": "Bench (lineup locked).",
-      "injury": null,
-      "practice": ""
-    },
-    {
-      "slot": "BN",
-      "player": "Makai Lemon",
-      "pos": "WR",
-      "nflTeam": "PHI",
-      "verdict": "SIT",
-      "reason": "Bench (lineup locked).",
-      "injury": null,
-      "practice": ""
-    }
-  ],
-  "injuryWatch": [
-    {
-      "player": "Brock Bowers",
-      "tag": "Q",
-      "practice": "FP Fri",
-      "note": "Active Sun vs LAC (ankle)."
-    },
-    {
-      "player": "Ollie Gordon",
-      "tag": "IR",
-      "practice": "",
-      "note": "Inactive W14; IR slot."
-    },
-    {
-      "player": "Dallas Goedert",
-      "tag": "IR",
-      "practice": "",
-      "note": "Inactive W14; IR slot."
-    }
-  ],
-  "byes": [
-    {
-      "week": 15,
-      "players": []
-    },
-    {
-      "week": 16,
-      "players": []
-    }
-  ],
-  "waivers": [
-    {
-      "rank": 1,
-      "player": "Tyrel Dodson",
-      "pos": "LB",
-      "nflTeam": "CAR",
-      "tag": "DART",
-      "why": "ROS watch for playoff depth: every-down CAR LB; only beats Gray/Luvu on last-3 form. Verify W15 matchup Tue.",
-      "stats": "13.6 / 29.3 FP/G, 17 wk13, ~11 live wk14, 87% 3-wk snaps",
-      "faabMin": 0,
-      "faabMax": 1,
-      "bid": 0,
-      "drop": null
-    }
-  ],
-  "drops": [
-    {
-      "rank": 1,
-      "player": "Tank Bigsby",
-      "pos": "RB",
-      "reason": "IR, 0 FP last 3 wks; only if Barner is needed."
-    }
-  ],
-  "trades": [
-    {
-      "with": "(none)",
-      "give": [],
-      "get": [],
-      "why": "Hold Garrett Wilson: no realistic O-flex return beats him (Dec 12 scan). Deadline Wed Dec 16, 8:59 PM PT."
-    }
-  ],
-  "idp": [
-    {
-      "nflTeam": "ARI",
-      "greenDot": "Mack Wilson",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "ATL",
-      "greenDot": "Kendal Daniels",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "BAL",
-      "greenDot": "Roquan Smith",
-      "notes": "W12: Roquan Smith is the green dot. He played all 76 snaps and had 9 tackles and an 11.8% tackle rate, and 34 tackles and a 13.5% tackle rate over his last 4 games.  Trenton Simpson played 61 of 76 snaps (80.3%), down from 85.3% in Week 11, and had 6 tackles and a "
-    },
-    {
-      "nflTeam": "BUF",
-      "greenDot": "Terrel Bernard",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "CAR",
-      "greenDot": "Devin Lloyd",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "CHI",
-      "greenDot": "T.J. Edwards",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "CIN",
-      "greenDot": "Barrett Carter",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "CLE",
-      "greenDot": "Easton Mascarenas-Arnold",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "DAL",
-      "greenDot": "Shemar James",
-      "notes": "W12: Shemar James is the green dot in Mike Pettine\u2019s defense. He played all 56 snaps and had 4 tackles and a 7.1% tackle rate, and 20 tackles and an 8.7% tackle rate over his last 4 games.  Barham moved to the edge and was a healthy scratch, so he\u2019s out of favor wi"
-    },
-    {
-      "nflTeam": "DEN",
-      "greenDot": "Alex Singleton",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "DET",
-      "greenDot": "Devin White",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "GB",
-      "greenDot": "Zaire Franklin",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "HOU",
-      "greenDot": "Henry To\u2019oTo\u2019o",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "IND",
-      "greenDot": "C.J. Allen",
-      "notes": "W12: C.J. Allen is the green dot. He played every snap and had 8 tackles and a 14.8% tackle rate, and 43 tackles and a 17% tackle rate over his last 4 games.  Bryce Boettcher played 46 of 54 snaps (85.2%) and had 10 tackles and a 21.7% tackle rate. He played all 19"
-    },
-    {
-      "nflTeam": "JAX",
-      "greenDot": "Foyesade Oluokun",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "KC",
-      "greenDot": "Nick Bolton",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "LAC",
-      "greenDot": "Marlowe Wax and Troy Dye",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "LAR",
-      "greenDot": "Quentin Lake",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "LV",
-      "greenDot": "Nakobe Dean",
-      "notes": "W12: Nakobe Dean is the green dot. He played every snap (62 of 62) and had 10 tackles and a 16.1% tackle rate, and 48 tackles and an 18.8% tackle rate over his last 4 games.  Quay Walker played every snap too and had 7 tackles and an 11.3% tackle rate, and 37 tackl"
-    },
-    {
-      "nflTeam": "MIA",
-      "greenDot": "Jacob Rodriguez",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "MIN",
-      "greenDot": "Eric Wilson",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "NE",
-      "greenDot": "Robert Spillane",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "NO",
-      "greenDot": "Kaden Elliss",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "NYG",
-      "greenDot": "Micah McFadden",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "NYJ",
-      "greenDot": "Jamien Sherwood",
-      "notes": "W12: Jamien Sherwood is the new green dot, and he wore it for most of the game. He played 50 of 67 snaps (74.6%), down from 98.2% in Week 11, because he suffered a foot injury and missed some snaps. He had 5 tackles and a 10% tackle rate, and has 34 tackles and a 1"
-    },
-    {
-      "nflTeam": "PHI",
-      "greenDot": "Jihaad Campbell",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "PIT",
-      "greenDot": "Patrick Queen",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "SEA",
-      "greenDot": "Ernest Jones",
-      "notes": "W12: Ernest Jones is the green dot. He played all 63 snaps and had 10 tackles and a 15.9% tackle rate, and has 40 tackles and a 16.5% tackle rate over his last 4 games.  Drake Thomas played 47 of 63 snaps (74.6%), up from 66.1% in Week 10, and had 4 tackles and an "
-    },
-    {
-      "nflTeam": "SF",
-      "greenDot": "Fred Warner",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "TB",
-      "greenDot": "Alex Anzalone",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "TEN",
-      "greenDot": "Anthony Hill",
-      "notes": "W13 (Woellert Dec 7)"
-    },
-    {
-      "nflTeam": "WAS",
-      "greenDot": "Frankie Luvu",
-      "notes": "W13 (Woellert Dec 7)"
-    }
-  ],
-  "boxSafety": [
-    {
-      "player": "Quentin Lake",
-      "nflTeam": "LAR",
-      "note": "W14 @SF (2nd). 42 pts W13."
-    },
-    {
-      "player": "Evan Williams",
-      "nflTeam": "GB",
-      "note": "W14 vs BUF (14th), SNF."
-    }
-  ],
-  "news": [
-    {
-      "at": "2026-12-13T13:03:00-08:00",
-      "player": "Brock Bowers",
-      "text": "Active vs LAC; Raiders inactive list does not include him.",
-      "source": "https://x.com/i/status/2132234918885298645"
-    },
-    {
-      "at": "2026-12-13T14:11:00-08:00",
-      "player": "George Karlaftis",
-      "text": "7 pressures in the early window (tied top-4).",
-      "source": "https://x.com/i/status/2132237075475018157"
-    },
-    {
-      "at": "2026-12-13T09:53:00-08:00",
-      "player": "D'Andre Swift (opp)",
-      "text": "Swift inactive (knee) vs MIA.",
-      "source": "https://x.com/i/status/2132169288568242359"
-    },
-    {
-      "at": "2026-12-13T09:51:00-08:00",
-      "player": "Bhayshul Tuten (opp)",
-      "text": "Q (ankle/foot), reportedly likely to play MNF.",
-      "source": "https://x.com/i/status/2132171649235431507"
-    },
-    {
-      "at": "2026-12-11T21:15:00-08:00",
-      "player": "Brock Bowers",
-      "text": "Full practice Fri, Kubiak expects him to play.",
-      "source": "https://x.com/aroundtheleague/status/2131619043333509288"
-    },
-    {
-      "at": "2026-12-12T14:13:00-08:00",
-      "player": "Dylan Sampson",
-      "text": "Judkins OUT (concussion); Browns say Sampson and Sanders get the heavy dose.",
-      "source": "https://x.com/HandcuffDesk/status/2131875139600220284"
-    },
-    {
-      "at": "2026-12-11T13:31:00-08:00",
-      "player": "Frankie Luvu",
-      "text": "Not on WAS Friday report OUT/Q list (was limited Thu, illness).",
-      "source": "https://x.com/SleeperWSH/status/2131502038001254909"
-    },
-    {
-      "at": "2026-12-12T13:41:00-08:00",
-      "player": "Bhayshul Tuten (opp)",
-      "text": "Questionable MNF (foot/ankle).",
-      "source": "https://x.com/jaxdotcom/status/2131864181791973724"
-    }
-  ]
+  {
+   "label": "Sunday early",
+   "at": "2026-12-20T10:00:00-08:00"
+  },
+  {
+   "label": "Monday (Downs, Karlaftis vs NE)",
+   "at": "2026-12-21T17:15:00-08:00"
+  }
+ ],
+ "lineup": [
+  {
+   "slot": "QB",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "nflTeam": "SF",
+   "verdict": "START",
+   "reason": "28.5/33.9 FP/G, 100% snaps; @LAC (15th vs QB).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "RB",
+   "player": "Zach Charbonnet",
+   "pos": "RB",
+   "nflTeam": "SEA",
+   "verdict": "START",
+   "reason": "15.9/22.1, 63% snaps; @PHI (21st vs RB).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "WR",
+   "player": "Ja'Marr Chase",
+   "pos": "WR",
+   "nflTeam": "CIN",
+   "verdict": "START",
+   "reason": "21.4/17.6, 86%; @CAR (28th vs WR).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "TE",
+   "player": "Brock Bowers",
+   "pos": "TE",
+   "nflTeam": "LV",
+   "verdict": "START",
+   "reason": "24.4 season; 52% snaps in return from ankle; vs DEN (30th vs TE).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "FLEX",
+   "player": "Jalen Coker",
+   "pos": "WR",
+   "nflTeam": "CAR",
+   "verdict": "START",
+   "reason": "13.5/17.7, 82%; vs CIN (15th).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "FLEX",
+   "player": "Garrett Wilson",
+   "pos": "WR",
+   "nflTeam": "NYJ",
+   "verdict": "START",
+   "reason": "14.4/10.0, 84%; @ARI (11th).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "FLEX",
+   "player": "Dylan Sampson",
+   "pos": "RB",
+   "nflTeam": "CLE",
+   "verdict": "SWAP",
+   "reason": "In for Downs: 11.0/12.1 + KR floor; @NYG (6th). Otton takes the spot if claimed.",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "BN",
+   "player": "Josh Downs",
+   "pos": "WR",
+   "nflTeam": "KC",
+   "verdict": "SIT",
+   "reason": "9.2/8.7, 44% snaps, 3.7 last week; vs NE Mon.",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "DL",
+   "player": "George Karlaftis",
+   "pos": "DL",
+   "nflTeam": "KC",
+   "verdict": "START",
+   "reason": "21.5/17.3, 83%; NE OL 7.8% sack rate allowed (lg 6.5%).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "LB",
+   "player": "Fred Warner",
+   "pos": "LB",
+   "nflTeam": "SF",
+   "verdict": "START",
+   "reason": "22.1/18.0, 100%, green dot; LAC allows 35 LB tkl pts/g (boost).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "DB",
+   "player": "Quentin Lake",
+   "pos": "DB",
+   "nflTeam": "LAR",
+   "verdict": "START",
+   "reason": "21.2/27.0, 100%; DAL allows 46 DB tkl pts/g (boost). DB1 weekly.",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "DB",
+   "player": "Evan Williams",
+   "pos": "DB",
+   "nflTeam": "GB",
+   "verdict": "START",
+   "reason": "22.1/18.0, 99%; vs MIA neutral.",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "IDP",
+   "player": "Trenton Simpson",
+   "pos": "LB",
+   "nflTeam": "BAL",
+   "verdict": "SWAP",
+   "reason": "In for Luvu: 18.3/26.5, 78%, full-time, LB13 weekly; @PIT tough (x0.93).",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "IDP",
+   "player": "Cedric Gray",
+   "pos": "LB",
+   "nflTeam": "TEN",
+   "verdict": "START",
+   "reason": "14.7/18.0, 100%, full-time; vs IND neutral.",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "IDP",
+   "player": "Ar'Darius Washington",
+   "pos": "DB",
+   "nflTeam": "NYG",
+   "verdict": "SWAP",
+   "reason": "Narrowly over Brooks: 12.1/19.3, 100%, DB18 weekly; vs CLE neutral.",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "BN",
+   "player": "Jordyn Brooks",
+   "pos": "LB",
+   "nflTeam": "MIA",
+   "verdict": "WATCH",
+   "reason": "Keep. 19.2/15.3, 98%, full-time; @GB tough (26 LB tkl pts/g allowed). First man up.",
+   "injury": null,
+   "practice": ""
+  },
+  {
+   "slot": "BN",
+   "player": "Frankie Luvu",
+   "pos": "LB",
+   "nflTeam": "WAS",
+   "verdict": "SIT",
+   "reason": "18.2/12.7, 97%, green dot; LB45 weekly vs ATL.",
+   "injury": null,
+   "practice": ""
+  }
+ ],
+ "injuryWatch": [
+  {
+   "player": "Brock Bowers",
+   "tag": "",
+   "practice": "",
+   "note": "Back from ankle; 52% snaps W14. Practice reports start Wed."
+  },
+  {
+   "player": "Ollie Gordon",
+   "tag": "IR",
+   "practice": "",
+   "note": "Ankle, Doubtful per Fantrax; expected return Dec 20."
+  },
+  {
+   "player": "Dallas Goedert",
+   "tag": "IR",
+   "practice": "",
+   "note": "Shoulder, Doubtful per Fantrax; expected return Dec 19."
+  }
+ ],
+ "byes": [
+  {
+   "week": 15,
+   "players": []
+  },
+  {
+   "week": 16,
+   "players": []
+  }
+ ],
+ "waivers": [
+  {
+   "rank": 1,
+   "player": "Tyrel Dodson",
+   "pos": "LB",
+   "nflTeam": "CAR",
+   "why": "ROS. Devin Lloyd out ~2 weeks (adductor); Woellert full-time LB. CIN neutral.",
+   "stats": "13.5 season / 23.7 last-3 FP/G, 81% snaps (3-wk), 12 last week",
+   "faabMin": 4,
+   "faabMax": 8,
+   "bid": 6,
+   "drop": "Audric Estime",
+   "tag": "MUST"
+  },
+  {
+   "rank": 2,
+   "player": "Cade Otton",
+   "pos": "TE",
+   "nflTeam": "TB",
+   "why": "ROS. TE premium; vs NO (28th vs TE); beats Downs at FLEX and covers Bowers.",
+   "stats": "8.9 / 18.6, 88% snaps, 27.5 last week",
+   "faabMin": 1,
+   "faabMax": 3,
+   "bid": 2,
+   "drop": "Makai Lemon",
+   "tag": "LIKE"
+  },
+  {
+   "rank": 3,
+   "player": "Alex Anzalone",
+   "pos": "LB",
+   "nflTeam": "TB",
+   "why": "ROS stash into open IR slot; vs NO (30th).",
+   "stats": "14.3 / 12.7, 99% snaps, 20 last week",
+   "faabMin": 0,
+   "faabMax": 0,
+   "bid": 0,
+   "drop": "",
+   "tag": "DART"
+  },
+  {
+   "rank": 4,
+   "player": "Jordan Howden",
+   "pos": "DB",
+   "nflTeam": "NO",
+   "why": "ROS. Full-time 3 straight weeks; @TB (31st). DB5 weekly / DB10 ROS.",
+   "stats": "7.5 / 23.0, 100% snaps, 36 last week",
+   "faabMin": 0,
+   "faabMax": 2,
+   "bid": 0,
+   "drop": "Jalen Pitre",
+   "tag": "LIKE"
+  },
+  {
+   "rank": 5,
+   "player": "Jamel Dean",
+   "pos": "DB",
+   "nflTeam": "PIT",
+   "why": "ROS backup to Howden; vs BAL tough.",
+   "stats": "16.0 / 21.0, 99% snaps",
+   "faabMin": 0,
+   "faabMax": 1,
+   "bid": 0,
+   "drop": "Jalen Pitre",
+   "tag": "DART"
+  },
+  {
+   "rank": 6,
+   "player": "Kerby Joseph",
+   "pos": "DB",
+   "nflTeam": "DET",
+   "why": "ROS; @MIN neutral.",
+   "stats": "16.0 / 20.0, 78% snaps",
+   "faabMin": 0,
+   "faabMax": 1,
+   "bid": 0,
+   "drop": "Jalen Pitre",
+   "tag": "DART"
+  },
+  {
+   "rank": 7,
+   "player": "DJ Wonnum",
+   "pos": "DL",
+   "nflTeam": "DET",
+   "why": "WEEKLY. Last-3 is 1 game (back cost W12-13); sack-dependent; edge not clear.",
+   "stats": "15.3 / 28.0 (1 g), 77% snaps",
+   "faabMin": 0,
+   "faabMax": 1,
+   "bid": 0,
+   "drop": "Jalen Pitre",
+   "tag": "DART"
+  },
+  {
+   "rank": 8,
+   "player": "Tommy Tremble",
+   "pos": "TE",
+   "nflTeam": "CAR",
+   "why": "WEEKLY TE backup if Otton is lost; vs CIN (27th).",
+   "stats": "10.0 / 14.6, 83% snaps",
+   "faabMin": 0,
+   "faabMax": 1,
+   "bid": 0,
+   "drop": "Makai Lemon",
+   "tag": "DART"
+  }
+ ],
+ "drops": [
+  {
+   "rank": 1,
+   "player": "Audric Estime",
+   "pos": "RB",
+   "reason": "9.4/9.3, 43% snaps; RB4 on our depth."
+  },
+  {
+   "rank": 2,
+   "player": "Makai Lemon",
+   "pos": "WR",
+   "reason": "8.2/10.0; TE upgrade available."
+  },
+  {
+   "rank": 3,
+   "player": "Jalen Pitre",
+   "pos": "DB",
+   "reason": "13.7/14.3; DB35 weekly."
+  }
+ ],
+ "trades": [],
+ "idp": [
+  {
+   "nflTeam": "ARI",
+   "greenDot": "Mack Wilson",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "ATL",
+   "greenDot": "Kendal Daniels",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "BAL",
+   "greenDot": "Roquan Smith",
+   "notes": "W12: Roquan Smith is the green dot. He played all 76 snaps and had 9 tackles and an 11.8% tackle rate, and 34 tackles and a 13.5% tackle rate over his last 4 games.  Trenton Simpson played 61 of 76 snaps (80.3%), down from 85.3% in Week 11, and had 6 tackles and a "
+  },
+  {
+   "nflTeam": "BUF",
+   "greenDot": "Terrel Bernard",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "CAR",
+   "greenDot": "Devin Lloyd",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "CHI",
+   "greenDot": "T.J. Edwards",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "CIN",
+   "greenDot": "Barrett Carter",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "CLE",
+   "greenDot": "Easton Mascarenas-Arnold",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "DAL",
+   "greenDot": "Shemar James",
+   "notes": "W12: Shemar James is the green dot in Mike Pettine\u2019s defense. He played all 56 snaps and had 4 tackles and a 7.1% tackle rate, and 20 tackles and an 8.7% tackle rate over his last 4 games.  Barham moved to the edge and was a healthy scratch, so he\u2019s out of favor wi"
+  },
+  {
+   "nflTeam": "DEN",
+   "greenDot": "Alex Singleton",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "DET",
+   "greenDot": "Devin White",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "GB",
+   "greenDot": "Zaire Franklin",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "HOU",
+   "greenDot": "Henry To\u2019oTo\u2019o",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "IND",
+   "greenDot": "C.J. Allen",
+   "notes": "W12: C.J. Allen is the green dot. He played every snap and had 8 tackles and a 14.8% tackle rate, and 43 tackles and a 17% tackle rate over his last 4 games.  Bryce Boettcher played 46 of 54 snaps (85.2%) and had 10 tackles and a 21.7% tackle rate. He played all 19"
+  },
+  {
+   "nflTeam": "JAX",
+   "greenDot": "Foyesade Oluokun",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "KC",
+   "greenDot": "Nick Bolton",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "LAC",
+   "greenDot": "Marlowe Wax and Troy Dye",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "LAR",
+   "greenDot": "Quentin Lake",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "LV",
+   "greenDot": "Nakobe Dean",
+   "notes": "W12: Nakobe Dean is the green dot. He played every snap (62 of 62) and had 10 tackles and a 16.1% tackle rate, and 48 tackles and an 18.8% tackle rate over his last 4 games.  Quay Walker played every snap too and had 7 tackles and an 11.3% tackle rate, and 37 tackl"
+  },
+  {
+   "nflTeam": "MIA",
+   "greenDot": "Jacob Rodriguez",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "MIN",
+   "greenDot": "Eric Wilson",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "NE",
+   "greenDot": "Robert Spillane",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "NO",
+   "greenDot": "Kaden Elliss",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "NYG",
+   "greenDot": "Micah McFadden",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "NYJ",
+   "greenDot": "Jamien Sherwood",
+   "notes": "W12: Jamien Sherwood is the new green dot, and he wore it for most of the game. He played 50 of 67 snaps (74.6%), down from 98.2% in Week 11, because he suffered a foot injury and missed some snaps. He had 5 tackles and a 10% tackle rate, and has 34 tackles and a 1"
+  },
+  {
+   "nflTeam": "PHI",
+   "greenDot": "Jihaad Campbell",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "PIT",
+   "greenDot": "Patrick Queen",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "SEA",
+   "greenDot": "Ernest Jones",
+   "notes": "W12: Ernest Jones is the green dot. He played all 63 snaps and had 10 tackles and a 15.9% tackle rate, and has 40 tackles and a 16.5% tackle rate over his last 4 games.  Drake Thomas played 47 of 63 snaps (74.6%), up from 66.1% in Week 10, and had 4 tackles and an "
+  },
+  {
+   "nflTeam": "SF",
+   "greenDot": "Fred Warner",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "TB",
+   "greenDot": "Alex Anzalone",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "TEN",
+   "greenDot": "Anthony Hill",
+   "notes": "W13 (Woellert Dec 7)"
+  },
+  {
+   "nflTeam": "WAS",
+   "greenDot": "Frankie Luvu",
+   "notes": "W13 (Woellert Dec 7)"
+  }
+ ],
+ "boxSafety": [
+  {
+   "player": "Quentin Lake",
+   "nflTeam": "LAR",
+   "note": "W14 @SF (2nd). 42 pts W13."
+  },
+  {
+   "player": "Evan Williams",
+   "nflTeam": "GB",
+   "note": "W14 vs BUF (14th), SNF."
+  }
+ ],
+ "news": [
+  {
+   "source": "https://x.com/i/status/2132972174239535213",
+   "time": "2026-12-15T14:52:00-08:00",
+   "text": "Bowers played 52% of snaps in return from ankle; still TE1 (RotoLegends)."
+  },
+  {
+   "source": "https://x.com/i/status/2132946355173593180",
+   "time": "2026-12-15T13:10:00-08:00",
+   "text": "CAR LB Devin Lloyd out ~2 weeks, grade 2 adductor; Dodson role up."
+  },
+  {
+   "source": "https://x.com/i/status/2132918936945476052",
+   "time": "2026-12-15T11:21:00-08:00",
+   "text": "Canales ruled Lloyd out for Sunday vs CIN."
+  },
+  {
+   "source": "https://x.com/i/status/2132969282191446169",
+   "time": "2026-12-15T14:41:00-08:00",
+   "text": "Otton caught the walk-off TD vs BAL in W14."
+  }
+ ]
 }
