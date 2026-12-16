@@ -2,26 +2,27 @@
   "teamId": "saltese",
   "teamName": "Saltese Slamm",
   "owner": "Larry",
-  "asOf": "2026-12-09 10:25 AM PT",
-  "faabLeft": 9,
+  "asOf": "2026-12-16 10:12 AM PT",
+  "faabLeft": 6,
   "startingQB": "C.J. Stroud",
   "roster": {
     "QB": [
       "C.J. Stroud"
     ],
     "RB": [
-      "Chris Rodriguez Jr.",
+      "Bhayshul Tuten",
       "RJ Harvey",
       "Aaron Jones",
-      "D'Andre Swift",
+      "Kyle Monangai",
       "Rico Dowdle",
-      "Kyle Monangai"
+      "D'Andre Swift"
     ],
     "WR": [
-      "Pat Bryant"
+      "Pat Bryant",
+      "Quentin Johnston"
     ],
     "TE": [
-      "Tucker Kraft"
+      "Mike Gesicki"
     ],
     "DL": [
       "Jalen Carter"
@@ -33,33 +34,37 @@
     ],
     "DB": [
       "Keisean Nixon",
-      "Andru Phillips",
-      "Michael Taaffe",
-      "Will Lee"
+      "Will Lee",
+      "Marques Sigle",
+      "Zyon McCollum"
     ],
     "IR": [
-      "Bhayshul Tuten",
-      "Zack Baun"
+      "Zack Baun",
+      "Chris Rodriguez Jr."
     ]
   },
   "notes": "",
   "injuryFlags": [
+    "Bhayshul Tuten — Q (active)",
     "Rico Dowdle — Q (reserve)",
-    "Bhayshul Tuten — Q (IR slot)",
+    "D'Andre Swift — O (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "xdx6ngm2msb3ulv5",
   "lineupFlags": [
-    "Rico Dowdle — Q (reserve)"
+    "Bhayshul Tuten — Q (active)",
+    "Rico Dowdle — Q (reserve)",
+    "D'Andre Swift — O (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
+    "Bhayshul Tuten — Q (active)",
     "Rico Dowdle — Q (reserve)",
-    "Bhayshul Tuten — Q (IR slot)",
+    "D'Andre Swift — O (active)",
     "Zack Baun — IR (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

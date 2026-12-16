@@ -2,7 +2,7 @@
   "teamId": "ttab",
   "teamName": "Towner Top Aga Bottom",
   "owner": "Chase",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-16 10:12 AM PT",
   "faabLeft": 0,
   "startingQB": "Caleb Williams",
   "roster": {
@@ -10,28 +10,27 @@
       "Caleb Williams"
     ],
     "RB": [
-      "Travis Etienne",
-      "Devin Singletary",
-      "Javonte Williams"
+      "Travis Etienne"
     ],
     "WR": [
       "Christian Watson",
       "Stefon Diggs",
       "DeVonta Smith",
       "Jameson Williams",
+      "Omar Cooper Jr.",
       "Devaughn Vele"
     ],
     "TE": [
       "Evan Engram"
     ],
     "DL": [
+      "Nolan Smith",
       "Quinnen Williams"
     ],
     "LB": [
-      "Micah McFadden",
-      "Harold Perkins",
-      "Patrick Queen",
       "Demario Davis",
+      "Micah McFadden",
+      "Patrick Queen",
       "Dorian Williams"
     ],
     "DB": [
@@ -41,28 +40,21 @@
       "Caleb Downs"
     ],
     "IR": [
-      "Omar Cooper Jr."
+      "Javonte Williams"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Caleb Williams — Q (active)",
-    "Javonte Williams — Q (reserve)",
-    "Omar Cooper Jr. — Q (IR slot)"
+    "Javonte Williams — Q (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "4grk2ph6msb3ulv4",
-  "lineupFlags": [
-    "Caleb Williams — Q (active)",
-    "Javonte Williams — Q (reserve)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Caleb Williams — Q (active)",
-    "Javonte Williams — Q (reserve)",
-    "Omar Cooper Jr. — Q (IR slot)"
+    "Javonte Williams — Q (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

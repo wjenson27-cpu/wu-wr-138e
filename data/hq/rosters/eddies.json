@@ -2,8 +2,8 @@
   "teamId": "eddies",
   "teamName": "Eagleridge Eddie's",
   "owner": "Bill",
-  "asOf": "2026-12-09 10:25 AM PT",
-  "faabLeft": 8,
+  "asOf": "2026-12-16 10:12 AM PT",
+  "faabLeft": 6,
   "startingQB": "Brock Purdy",
   "roster": {
     "QB": [
@@ -18,11 +18,11 @@
       "Ja'Marr Chase",
       "Jalen Coker",
       "Josh Downs",
-      "Garrett Wilson",
-      "Makai Lemon"
+      "Garrett Wilson"
     ],
     "TE": [
-      "Brock Bowers"
+      "Brock Bowers",
+      "Cade Otton"
     ],
     "DL": [
       "George Karlaftis"
@@ -37,35 +37,29 @@
     "DB": [
       "Quentin Lake",
       "Evan Williams",
-      "Ar'Darius Washington",
-      "A.J. Haulcy"
+      "Jalen Pitre",
+      "Ar'Darius Washington"
     ],
     "IR": [
-      "Tank Bigsby",
+      "Ollie Gordon",
       "Dallas Goedert",
-      "Cameron Skattebo"
+      "Alex Anzalone"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Brock Bowers — Q (active)",
-    "Tank Bigsby — IR (IR slot)",
-    "Dallas Goedert — Q (IR slot)",
-    "Cameron Skattebo — Q (IR slot)"
+    "Ollie Gordon — O (IR slot)",
+    "Dallas Goedert — O (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "xbvk9dpgmsb3ulv4",
-  "lineupFlags": [
-    "Brock Bowers — Q (active)"
-  ],
+  "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Brock Bowers — Q (active)",
-    "Tank Bigsby — IR (IR slot)",
-    "Dallas Goedert — Q (IR slot)",
-    "Cameron Skattebo — Q (IR slot)"
+    "Ollie Gordon — O (IR slot)",
+    "Dallas Goedert — O (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

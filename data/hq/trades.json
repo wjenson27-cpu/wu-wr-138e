@@ -4,6 +4,40 @@
   "season": 2026,
   "trades": [
     {
+      "date": "2026-12-15",
+      "time": "5:55 PM PST",
+      "week": 15,
+      "status": "completed",
+      "official": true,
+      "teamA": "Morningside Muff Divers",
+      "teamB": "Mrs. Doubtpfizer",
+      "givesA": [
+        "Travis Kelce (TE)"
+      ],
+      "givesB": [
+        "Kyle Pitts (TE)",
+        "Omarion Hampton (RB)"
+      ],
+      "summary": "Week 15 — Morningside Muff Divers sent Travis Kelce (TE) to Mrs. Doubtpfizer for Kyle Pitts (TE), Omarion Hampton (RB) (Dec 15 5:55 PM PST)."
+    },
+    {
+      "date": "2026-12-11",
+      "time": "10:43 AM PST",
+      "week": 14,
+      "status": "completed",
+      "official": true,
+      "teamA": "Eagleridge Eddie's",
+      "teamB": "Morningside Muff Divers",
+      "givesA": [
+        "Cameron Skattebo (RB)",
+        "A.J. Haulcy (DB)"
+      ],
+      "givesB": [
+        "Ollie Gordon (RB)"
+      ],
+      "summary": "Week 14 — Eagleridge Eddie's sent Cameron Skattebo (RB), A.J. Haulcy (DB) to Morningside Muff Divers for Ollie Gordon (RB) (Dec 11 10:43 AM PST)."
+    },
+    {
       "date": "2026-12-08",
       "time": "9:32 PM PST",
       "week": 13,
@@ -1062,7 +1096,7 @@
   ],
   "leaderboard_note": "As of early HQ: Nate led all-2026 deal count (incl handshake). Fantrax official player/pick deals concentrated with Aga/Chase/Larry.",
   "pending_note": "Pending trades 0 (Fantrax 2026-12-01 5:56 AM PT roster sync). Eagle Ridge Eddies exclusion standing: no pending offers involving Eddies in public HQ.",
-  "fantrax_completed_view": "Newest official: Pocket↔Saltese $10 FAAB for Tyler Allgeier (Dec 8 9:32 PM); Eagleridge↔Substation Malik Nabers+Kyle Hamilton+Breece Hall+$10 FAAB for Ja'Marr Chase+Cameron Skattebo (Dec 7 8:14 PM); Eagleridge↔LAB Cole Bishop for Dylan Sampson (Nov 25 12:52 PM).",
+  "fantrax_completed_view": "Newest official: Eagleridge↔Morningside Cameron Skattebo+A.J. Haulcy for Ollie Gordon (Dec 11 10:43 AM); Pocket↔Saltese $10 FAAB for Tyler Allgeier (Dec 8 9:32 PM); Eagleridge↔Substation Malik Nabers+Kyle Hamilton+Breece Hall+$10 FAAB for Ja'Marr Chase+Cameron Skattebo (Dec 7 8:14 PM).",
   "hqComplete": true,
-  "lastSynced": "2026-12-09 5:54 AM PT"
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

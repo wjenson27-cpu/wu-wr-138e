@@ -2,7 +2,7 @@
   "teamId": "newman",
   "teamName": "Newman Lake Sleep Paralysis Demons",
   "owner": "Ryan",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-16 10:12 AM PT",
   "faabLeft": 0,
   "startingQB": "Jordan Love",
   "roster": {
@@ -18,23 +18,23 @@
       "Keenan Allen",
       "Zay Flowers",
       "Tee Higgins",
-      "Myles Price"
+      "Xavier Hutchinson",
+      "A.J. Brown"
     ],
     "TE": [
-      "Tyler Warren",
-      "Sam Roush"
+      "Tyler Warren"
     ],
     "DL": [
-      "Kyle Van Noy"
+      "Adetomiwa Adebawore"
     ],
     "LB": [
-      "Ty'Ron Hopper",
-      "Zaire Franklin",
       "Roquan Smith",
-      "Jeremiah Trotter",
-      "Tyrel Dodson",
+      "Zaire Franklin",
+      "Ty'Ron Hopper",
       "Smael Mondon",
-      "T.J. Edwards"
+      "T.J. Edwards",
+      "Jeremiah Trotter",
+      "D'Marco Jackson"
     ],
     "DB": [
       "Jordan Battle",
@@ -42,36 +42,33 @@
     ],
     "IR": [
       "Davante Adams",
-      "A.J. Brown",
+      "Myles Price",
       "Jake Hansen"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Tee Higgins — Q (active)",
-    "Myles Price — Q (reserve)",
+    "A.J. Brown — IR (reserve)",
     "Davante Adams — IR (IR slot)",
-    "A.J. Brown — IR (IR slot)",
-    "Jeremiah Trotter — Q (active)",
-    "Jake Hansen — Q (IR slot)"
+    "Myles Price — O (IR slot)",
+    "Jeremiah Trotter — O (active)",
+    "Jake Hansen — O (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "kwaohsfwmsb3ulv4",
   "lineupFlags": [
-    "Tee Higgins — Q (active)",
-    "Myles Price — Q (reserve)",
-    "Jeremiah Trotter — Q (active)"
+    "A.J. Brown — IR (reserve)",
+    "Jeremiah Trotter — O (active)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Tee Higgins — Q (active)",
-    "Myles Price — Q (reserve)",
+    "A.J. Brown — IR (reserve)",
     "Davante Adams — IR (IR slot)",
-    "A.J. Brown — IR (IR slot)",
-    "Jeremiah Trotter — Q (active)",
-    "Jake Hansen — Q (IR slot)"
+    "Myles Price — O (IR slot)",
+    "Jeremiah Trotter — O (active)",
+    "Jake Hansen — O (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

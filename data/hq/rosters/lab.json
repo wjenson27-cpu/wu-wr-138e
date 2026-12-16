@@ -2,14 +2,13 @@
   "teamId": "lab",
   "teamName": "Little Ass Boys",
   "owner": "Jesse",
-  "asOf": "2026-12-09 10:25 AM PT",
-  "faabLeft": 27,
+  "asOf": "2026-12-16 10:12 AM PT",
+  "faabLeft": 22,
   "startingQB": "Jayden Daniels",
   "roster": {
     "QB": [
-      "Jayden Daniels",
-      "Matthew Stafford",
-      "Fernando Mendoza"
+      "Fernando Mendoza",
+      "Jayden Daniels"
     ],
     "RB": [
       "Jaylen Warren",
@@ -17,24 +16,24 @@
       "Kyren Williams"
     ],
     "WR": [
-      "Mike Evans",
-      "Caleb Douglas",
       "Carnell Tate",
-      "Khalil Shakir"
+      "Mike Evans",
+      "Khalil Shakir",
+      "Caleb Douglas"
     ],
     "TE": [
       "Isaiah Likely"
     ],
     "DL": [
-      "Austin Booker"
+      "Chop Robinson"
     ],
     "LB": [
-      "Nathan Landman",
+      "Demetrius Knight",
       "Jihaad Campbell",
       "Drue Tranquill",
       "Quay Walker",
       "Mike Green",
-      "Alex Anzalone"
+      "Nathan Landman"
     ],
     "DB": [
       "Minkah Fitzpatrick",
@@ -42,34 +41,30 @@
       "Cole Bishop"
     ],
     "IR": [
+      "Matthew Stafford",
       "Jeremiyah Love",
-      "Demetrius Knight"
+      "Austin Booker"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Jayden Daniels — Q (active)",
-    "Matthew Stafford — Q (reserve)",
-    "Kyren Williams — Q (reserve)",
+    "Caleb Douglas — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Demetrius Knight — Q (IR slot)"
+    "Austin Booker — Q (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "a4q2ra3ymsb3ulv4",
   "lineupFlags": [
-    "Jayden Daniels — Q (active)",
-    "Matthew Stafford — Q (reserve)",
-    "Kyren Williams — Q (reserve)"
+    "Caleb Douglas — Q (reserve)",
+    "Austin Booker — Q (IR slot)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Jayden Daniels — Q (active)",
-    "Matthew Stafford — Q (reserve)",
-    "Kyren Williams — Q (reserve)",
+    "Caleb Douglas — Q (reserve)",
     "Jeremiyah Love — IR (IR slot)",
-    "Demetrius Knight — Q (IR slot)"
+    "Austin Booker — Q (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

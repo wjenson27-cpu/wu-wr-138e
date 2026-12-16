@@ -2,66 +2,61 @@
   "teamId": "substation",
   "teamName": "Substation",
   "owner": "Nate",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-16 10:12 AM PT",
   "faabLeft": 0,
-  "startingQB": "Trevor Lawrence",
+  "startingQB": "Anthony Richardson",
   "roster": {
     "QB": [
-      "Trevor Lawrence"
+      "Anthony Richardson"
     ],
     "RB": [
       "Breece Hall",
-      "Ameer Abdullah",
-      "J.K. Dobbins"
+      "Raheim Sanders",
+      "Tyrone Tracy"
     ],
     "WR": [
       "Malik Nabers",
       "KC Concepcion",
+      "Konata Mumpfield",
+      "Brandon Aiyuk",
       "Jakobi Meyers",
       "Jordyn Tyson",
-      "Brandon Aiyuk",
-      "Germie Bernard"
+      "Anthony Gould"
     ],
     "TE": [
       "David Njoku"
     ],
     "DL": [
-      "Jalen Redmond"
+      "Lukas Van Ness"
     ],
     "LB": [
       "Dre Greenlaw",
       "Kaden Elliss",
-      "Devin White",
-      "Easton Mascarenas-Arnold"
+      "Easton Mascarenas-Arnold",
+      "Devin White"
     ],
     "DB": [
       "Jeremy Chinn",
-      "Tykee Smith",
       "Kyle Hamilton",
-      "Jalen Pitre"
+      "Tykee Smith"
     ],
     "IR": [
-      "Tyrone Tracy",
       "Jack Campbell",
-      "Carson Schwesinger"
+      "Trevor Lawrence"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Tyrone Tracy — IR (IR slot)",
-    "Jack Campbell — IR (IR slot)",
-    "Carson Schwesinger — IR (IR slot)"
+    "Jack Campbell — IR (IR slot)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "bbdlo6fkmsb3ulv5",
   "lineupFlags": [],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Tyrone Tracy — IR (IR slot)",
-    "Jack Campbell — IR (IR slot)",
-    "Carson Schwesinger — IR (IR slot)"
+    "Jack Campbell — IR (IR slot)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }

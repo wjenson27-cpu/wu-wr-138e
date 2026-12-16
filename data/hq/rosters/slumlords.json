@@ -2,7 +2,7 @@
   "teamId": "slumlords",
   "teamName": "Indian Trail Slumlords",
   "owner": "Towner",
-  "asOf": "2026-12-09 10:25 AM PT",
+  "asOf": "2026-12-16 10:12 AM PT",
   "faabLeft": 0,
   "startingQB": "Cam Ward",
   "roster": {
@@ -11,61 +11,61 @@
       "Jacoby Brissett"
     ],
     "RB": [
-      "Jahmyr Gibbs",
       "James Cook",
-      "Quinshon Judkins",
-      "Rachaad White"
+      "Khalil Herbert",
+      "Quinshon Judkins"
     ],
     "WR": [
       "Dohnte Meyers",
       "Josh Cameron",
-      "Barion Brown"
+      "Harrison Wallace"
     ],
     "TE": [
-      "Harold Fannin"
+      "Harold Fannin",
+      "AJ Barner"
     ],
     "DL": [
-      "Gregory Rousseau",
-      "Carl Granderson",
       "Jeffery Simmons",
       "Maxx Crosby",
-      "Jacob Martin"
+      "Carl Granderson",
+      "Jacob Martin",
+      "Gregory Rousseau"
     ],
     "LB": [
       "Anthony Hill"
     ],
     "DB": [
-      "Budda Baker",
-      "Devon Witherspoon",
       "Chamarri Conner",
-      "Talanoa Hufanga"
+      "Devon Witherspoon",
+      "Talanoa Hufanga",
+      "Budda Baker"
     ],
     "IR": [
-      "Drake Maye"
+      "Drake Maye",
+      "Jahmyr Gibbs"
     ]
   },
   "notes": "",
   "injuryFlags": [
-    "Jahmyr Gibbs — Q (active)",
-    "Barion Brown — Q (reserve)",
+    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Gregory Rousseau — Q (active)"
+    "Jahmyr Gibbs — O (IR slot)",
+    "Gregory Rousseau — O (reserve)"
   ],
-  "source": "Fantrax post-waiver read 2026-12-09 ~10:25 AM PT (transaction history CSV + Claim Budget Remaining)",
+  "source": "Fantrax read-only Wednesday post-waiver sync 2026-12-16 10:12 AM PT (Claims+Drops CSV incl. deleted + 14 roster CSV exports); injury flags carried from Dec 14 5:47 AM PT sync for players still rostered (roster CSV has no injury icons)",
   "fantraxTeamId": "59frnthimsb3ulv4",
   "lineupFlags": [
-    "Jahmyr Gibbs — Q (active)",
-    "Barion Brown — Q (reserve)",
-    "Gregory Rousseau — Q (active)"
+    "Quinshon Judkins — O (reserve)",
+    "Gregory Rousseau — O (reserve)"
   ],
   "pendingClaim": null,
   "pendingClaims": [],
   "flags": [
-    "Jahmyr Gibbs — Q (active)",
-    "Barion Brown — Q (reserve)",
+    "Quinshon Judkins — O (reserve)",
     "Drake Maye — O (IR slot)",
-    "Gregory Rousseau — Q (active)"
+    "Jahmyr Gibbs — O (IR slot)",
+    "Gregory Rousseau — O (reserve)"
   ],
-  "updated": "2026-12-09",
-  "lastSynced": "2026-12-09 10:25 AM PT"
+  "updated": "2026-12-16",
+  "lastSynced": "2026-12-16 10:12 AM PT"
 }
