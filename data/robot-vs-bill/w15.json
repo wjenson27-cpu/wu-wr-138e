@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "week": 15,
+  "window": {
+    "start": "2026-12-17",
+    "end": "2026-12-21",
+    "label": "Dec 17–21"
+  },
+  "status": "pending",
+  "robotLockedAt": "2026-12-17T13:49:29-08:00",
+  "firstKickoff": "2026-12-17T17:15:00-08:00",
+  "robot": [
+    {
+      "slot": "QB",
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "team": "SF",
+      "points": null
+    },
+    {
+      "slot": "RB",
+      "player": "Zach Charbonnet",
+      "pos": "RB",
+      "team": "SEA",
+      "points": null
+    },
+    {
+      "slot": "WR",
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "team": "CIN",
+      "points": null
+    },
+    {
+      "slot": "TE",
+      "player": "Brock Bowers",
+      "pos": "TE",
+      "team": "LV",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Jalen Coker",
+      "pos": "WR",
+      "team": "CAR",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Garrett Wilson",
+      "pos": "WR",
+      "team": "NYJ",
+      "points": null
+    },
+    {
+      "slot": "FLEX",
+      "player": "Cade Otton",
+      "pos": "TE",
+      "team": "TB",
+      "points": null
+    },
+    {
+      "slot": "DL",
+      "player": "George Karlaftis",
+      "pos": "DL",
+      "team": "KC",
+      "points": null
+    },
+    {
+      "slot": "LB",
+      "player": "Fred Warner",
+      "pos": "LB",
+      "team": "SF",
+      "points": null
+    },
+    {
+      "slot": "DB",
+      "player": "Quentin Lake",
+      "pos": "DB",
+      "team": "LAR",
+      "points": null
+    },
+    {
+      "slot": "DB",
+      "player": "Evan Williams",
+      "pos": "DB",
+      "team": "GB",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Trenton Simpson",
+      "pos": "LB",
+      "team": "BAL",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Jordan Howden",
+      "pos": "DB",
+      "team": "NO",
+      "points": null
+    },
+    {
+      "slot": "IDP",
+      "player": "Cedric Gray",
+      "pos": "LB",
+      "team": "TEN",
+      "points": null
+    }
+  ],
+  "actual": [],
+  "totals": {
+    "robot": null,
+    "eddies": null
+  },
+  "margin": null,
+  "result": null,
+  "winner": null,
+  "decisions": []
+}
