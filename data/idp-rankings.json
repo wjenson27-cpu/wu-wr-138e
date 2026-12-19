@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T07:40-08:00",
+ "generatedAt": "2026-12-19T10:24-08:00",
  "week": 15,
  "statsThroughWeek": 14,
  "label": "Projections are ESTIMATES from a simple model, not Fantrax projections.",
@@ -8,16 +8,15 @@
   "snaps": "nflverse snap_counts_2026",
   "pbp": "nflverse play_by_play_2026 (https://github.com/nflverse/nflverse-data/releases/tag/pbp)",
   "matchup": "Week 15 opponent factors computed from nflverse play_by_play_2026 weeks 1-14: tackle points the opponent offense concedes to DL/LB/DB per game (pbp tackler ids mapped to position), sacks and sacks+QB hits allowed per dropback (OL pass-block proxy), dropbacks, run plays and completions per game, PD+INT allowed per game; weighted by each player's own tackle/pass-rush/ball-skill point mix",
-  "injuries": "no Week 15 report yet (practice reports start Wed); used Fantrax roster flags (HQ rosters Dec 14 5:56 AM PT + Dec 14 PM drops) for rostered players and the nflverse Week 14 final report for players who missed Week 14 \u2014 UNVERIFIED for Week 15; players.csv status (RES/PUP/NFI/SUS excluded)",
+  "injuries": "nflverse injuries_2026 week 15; players.csv status (RES/PUP/NFI/SUS excluded)",
   "schedule": "nflverse nfldata games.csv (remaining weeks 15-17 for ROS)",
-  "greenDots": "Mike Woellert week 14 asOf 2026-12-15T04:27:00-08:00 (https://mikewoellert.substack.com/p/week-14-green-dot-and-full-time-linebackers-idp-fantasy-football) \u2014 current list for W15 (Monday piece covers the week just played)",
-  "rosters": "HQ rosters Dec 14 5:56 AM PT + Dec 14 PM drops",
-  "previousFile": "week 14 file (rank movers compare against it)"
+  "greenDots": "Mike Woellert week 14 asOf 2026-12-18T13:54:15-08:00 (https://mikewoellert.substack.com/p/week-14-green-dot-and-full-time-linebackers-idp-fantasy-football) \u2014 current list for W15 (Monday piece covers the week just played)",
+  "rosters": "HQ rosters Dec 19 5:57 AM PT",
+  "previousFile": "week 15 file (rank movers compare against it)"
  },
  "unverified": [
   "PFF pass-block win rate / true pressure rate: NOT used (paywalled, unverified); OL strength uses nflverse sacks + QB hits per dropback as a proxy",
   "nflverse qb_hit is a hit count, not pressures (hurries are not in pbp)",
-  "no Week 15 report yet (practice reports start Wed); used Fantrax roster flags (HQ rosters Dec 14 5:56 AM PT + Dec 14 PM drops) for rostered players and the nflverse Week 14 final report for players who missed Week 14 \u2014 UNVERIFIED for Week 15",
   "Stuffs and FR yards are not in nflverse and are left out of WU scoring",
   "ROS assumes current role/rate holds; fantasy horizon weeks 15-17 (14-wk regular season + 3 playoff weeks)"
  ],
@@ -56,14 +55,7 @@
   "tklDB": 41.486,
   "ballpg": 5.349
  },
- "waiversApplied": [
-  "Ultron: +None -Cameron Lewis",
-  "Saltese Slamm: +None -Tucker Kraft",
-  "Ultron: +None -Zakee Wheatley",
-  "Saltese Slamm: +None -Andru Phillips",
-  "Saltese Slamm: +None -Michael Taaffe",
-  "TTAB: +None -Harold Perkins"
- ],
+ "waiversApplied": [],
  "positions": {
   "DL": [
    {
@@ -137,8 +129,8 @@
     "rank": 1,
     "tier": 1,
     "note": "riser: 29.7 FP/G last 3 vs 23.6 earlier",
-    "prevRank": 12.0,
-    "rankChange": 11.0
+    "prevRank": 1.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0036335",
@@ -209,8 +201,8 @@
     "rank": 2,
     "tier": 1,
     "note": "riser: 28.0 FP/G last 3 vs 15.4 earlier; snaps up to 84%",
-    "prevRank": 19.0,
-    "rankChange": 17.0
+    "prevRank": 2.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0038133",
@@ -284,8 +276,8 @@
     "rank": 3,
     "tier": 2,
     "note": "riser: 26.7 FP/G last 3 vs 17.1 earlier",
-    "prevRank": 1.0,
-    "rankChange": -2.0
+    "prevRank": 3.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0035718",
@@ -359,8 +351,8 @@
     "rank": 4,
     "tier": 2,
     "note": "riser: 26.7 FP/G last 3 vs 20.9 earlier",
-    "prevRank": 210.0,
-    "rankChange": 206.0
+    "prevRank": 4.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0038778",
@@ -428,14 +420,88 @@
      "13": 18.0,
      "14": 30.0
     },
-    "league": "substation",
+    "league": "FREE",
     "weeklyRank": 5,
     "rosRank": 5,
     "rank": 5,
     "tier": 3,
-    "note": "riser: 25.3 FP/G last 3 vs 10.9 earlier",
-    "prevRank": 9.0,
-    "rankChange": 4.0
+    "note": "riser: 25.3 FP/G last 3 vs 10.9 earlier; sleeper: unrostered with a top-half projection",
+    "prevRank": 5.0,
+    "rankChange": 0.0
+   },
+   {
+    "id": "00-0039911",
+    "player": "Chop Robinson",
+    "pos": "DL",
+    "nflPos": "LB",
+    "team": "MIA",
+    "opp": "GB",
+    "bye": false,
+    "gp": 12,
+    "fpgSeason": 14.67,
+    "fpgL3": 21.33,
+    "proj": 19.6,
+    "rosPts": 56.9,
+    "rosPPG": 18.98,
+    "rosSOS": 0.954,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.694,
+    "snapShareL3": 0.79,
+    "snapShareLast": 0.83,
+    "tackleOpp": 0.051,
+    "tacklesPerSnap": 0.068,
+    "passRushProxy": 0.096,
+    "matchup": 0.96,
+    "matchupDetail": {
+     "opp": "GB",
+     "oppPlaysPG": 59.4,
+     "oppDropbacksPG": 38.2,
+     "oppRunPG": 21.2,
+     "oppPassRate": 0.644,
+     "oppSackRate": 0.056,
+     "oppPressureProxyRate": 0.161,
+     "oppCompletionsPG": 22.6,
+     "oppTklPtsToDLPG": 16.2,
+     "oppBallPlaysPG": 5.85,
+     "factors": {
+      "tackle": 0.836,
+      "rush": 1.076,
+      "ball": 1.093
+     },
+     "mix": {
+      "tackle": 0.6,
+      "rush": 0.33,
+      "ball": 0.06
+     }
+    },
+    "matchupNote": "vs GB OL: 5.6% sack / 16% hit rate allowed (lg 6.5%/16%), 38 DB/g \u2192 neutral (x0.96)",
+    "greenDot": null,
+    "injury": null,
+    "injurySource": null,
+    "dnpLast": false,
+    "weekly": {
+     "1": 1.0,
+     "3": 3.0,
+     "4": 16.0,
+     "5": 9.0,
+     "7": 14.0,
+     "8": 26.0,
+     "9": 7.0,
+     "10": 25.0,
+     "11": 11.0,
+     "12": 18.0,
+     "13": 24.0,
+     "14": 22.0
+    },
+    "league": "lab",
+    "weeklyRank": 6,
+    "rosRank": 7,
+    "rank": 6,
+    "tier": 4,
+    "note": "riser: 21.3 FP/G last 3 vs 12.4 earlier; snaps up to 83%",
+    "prevRank": 28.0,
+    "rankChange": 22.0
    },
    {
     "id": "00-0037192",
@@ -504,13 +570,13 @@
      "14": 25.0
     },
     "league": "eddies",
-    "weeklyRank": 6,
-    "rosRank": 7,
-    "rank": 6,
+    "weeklyRank": 7,
+    "rosRank": 8,
+    "rank": 7,
     "tier": 4,
     "note": "",
-    "prevRank": 3.0,
-    "rankChange": -3.0
+    "prevRank": 6.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0036932",
@@ -569,13 +635,13 @@
      "14": 13.0
     },
     "league": "hyper",
-    "weeklyRank": 7,
-    "rosRank": 8,
-    "rank": 7,
+    "weeklyRank": 8,
+    "rosRank": 9,
+    "rank": 8,
     "tier": 4,
     "note": "snaps up to 62%",
-    "prevRank": 27.0,
-    "rankChange": 20.0
+    "prevRank": 7.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0039031",
@@ -642,12 +708,12 @@
      "14": 12.0
     },
     "league": "newman",
-    "weeklyRank": 8,
+    "weeklyRank": 9,
     "rosRank": 6,
-    "rank": 8,
+    "rank": 9,
     "tier": 4,
     "note": "riser: 20.0 FP/G last 3 vs 13.6 earlier",
-    "prevRank": 7.0,
+    "prevRank": 8.0,
     "rankChange": -1.0
    },
    {
@@ -717,13 +783,87 @@
      "14": 30.0
     },
     "league": "saltese",
-    "weeklyRank": 9,
-    "rosRank": 13,
-    "rank": 9,
+    "weeklyRank": 10,
+    "rosRank": 15,
+    "rank": 10,
     "tier": 5,
     "note": "riser: 25.7 FP/G last 3 vs 12.1 earlier; snaps down to 41%",
-    "prevRank": 23.0,
-    "rankChange": 14.0
+    "prevRank": 9.0,
+    "rankChange": -1.0
+   },
+   {
+    "id": "00-0036914",
+    "player": "Greg Rousseau",
+    "pos": "DL",
+    "nflPos": "LB",
+    "team": "BUF",
+    "opp": "CHI",
+    "bye": false,
+    "gp": 12,
+    "fpgSeason": 21.25,
+    "fpgL3": 18.33,
+    "proj": 16.0,
+    "rosPts": 50.1,
+    "rosPPG": 16.71,
+    "rosSOS": 0.972,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.709,
+    "snapShareL3": 0.643,
+    "snapShareLast": 0.61,
+    "tackleOpp": 0.048,
+    "tacklesPerSnap": 0.062,
+    "passRushProxy": 0.127,
+    "matchup": 0.989,
+    "matchupDetail": {
+     "opp": "CHI",
+     "oppPlaysPG": 66.7,
+     "oppDropbacksPG": 38.0,
+     "oppRunPG": 28.7,
+     "oppPassRate": 0.57,
+     "oppSackRate": 0.057,
+     "oppPressureProxyRate": 0.13,
+     "oppCompletionsPG": 22.0,
+     "oppTklPtsToDLPG": 21.5,
+     "oppBallPlaysPG": 4.85,
+     "factors": {
+      "tackle": 1.111,
+      "rush": 0.861,
+      "ball": 0.906
+     },
+     "mix": {
+      "tackle": 0.46,
+      "rush": 0.42,
+      "ball": 0.13
+     }
+    },
+    "matchupNote": "vs CHI OL: 5.7% sack / 13% hit rate allowed (lg 6.5%/16%), 38 DB/g \u2192 neutral (x0.99)",
+    "greenDot": null,
+    "injury": "Questionable",
+    "injurySource": "nflverse W15",
+    "dnpLast": true,
+    "weekly": {
+     "1": 41.0,
+     "2": 31.0,
+     "3": 43.0,
+     "4": 18.0,
+     "5": 8.0,
+     "6": 11.0,
+     "8": 25.0,
+     "9": 21.0,
+     "10": 2.0,
+     "11": 26.0,
+     "12": 17.0,
+     "13": 12.0
+    },
+    "league": "slumlords",
+    "weeklyRank": 11,
+    "rosRank": 11,
+    "rank": 11,
+    "tier": 5,
+    "note": "injury: Questionable (nflverse W15)",
+    "prevRank": null,
+    "rankChange": null
    },
    {
     "id": "00-0041441",
@@ -788,13 +928,13 @@
      "14": 12.0
     },
     "league": "FREE",
-    "weeklyRank": 10,
-    "rosRank": 15,
-    "rank": 10,
+    "weeklyRank": 12,
+    "rosRank": 17,
+    "rank": 12,
     "tier": 5,
     "note": "riser: 15.7 FP/G last 3 vs 9.4 earlier; snaps up to 72%",
-    "prevRank": 30.0,
-    "rankChange": 20.0
+    "prevRank": 10.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0035890",
@@ -859,13 +999,13 @@
      "14": 13.0
     },
     "league": "FREE",
-    "weeklyRank": 11,
-    "rosRank": 14,
-    "rank": 11,
+    "weeklyRank": 13,
+    "rosRank": 16,
+    "rank": 13,
     "tier": 5,
     "note": "riser: 19.0 FP/G last 3 vs 3.7 earlier; sleeper: unrostered with a top-half projection",
-    "prevRank": 21.0,
-    "rankChange": 10.0
+    "prevRank": 11.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0035642",
@@ -934,13 +1074,13 @@
      "14": 20.0
     },
     "league": "FREE",
-    "weeklyRank": 12,
-    "rosRank": 10,
-    "rank": 12,
+    "weeklyRank": 14,
+    "rosRank": 12,
+    "rank": 14,
     "tier": 5,
     "note": "riser: 18.7 FP/G last 3 vs 12.7 earlier; sleeper: unrostered with a top-half projection",
-    "prevRank": 5.0,
-    "rankChange": -7.0
+    "prevRank": 12.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0039013",
@@ -1008,13 +1148,13 @@
      "14": 10.0
     },
     "league": "ttab",
-    "weeklyRank": 13,
-    "rosRank": 18,
-    "rank": 13,
+    "weeklyRank": 15,
+    "rosRank": 20,
+    "rank": 15,
     "tier": 5,
     "note": "riser: 17.3 FP/G last 3 vs 11.7 earlier",
-    "prevRank": 31.0,
-    "rankChange": 18.0
+    "prevRank": 13.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0035248",
@@ -1083,13 +1223,13 @@
      "14": 9.0
     },
     "league": "dongers",
-    "weeklyRank": 14,
-    "rosRank": 19,
-    "rank": 14,
+    "weeklyRank": 16,
+    "rosRank": 21,
+    "rank": 16,
     "tier": 5,
     "note": "",
-    "prevRank": 26.0,
-    "rankChange": 12.0
+    "prevRank": 14.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0039108",
@@ -1157,13 +1297,13 @@
      "14": 4.0
     },
     "league": "pocket",
-    "weeklyRank": 15,
-    "rosRank": 11,
-    "rank": 15,
+    "weeklyRank": 17,
+    "rosRank": 13,
+    "rank": 17,
     "tier": 5,
     "note": "",
-    "prevRank": 4.0,
-    "rankChange": -11.0
+    "prevRank": 15.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0033886",
@@ -1231,13 +1371,13 @@
      "14": 9.0
     },
     "league": "goats",
-    "weeklyRank": 16,
-    "rosRank": 12,
-    "rank": 16,
+    "weeklyRank": 18,
+    "rosRank": 14,
+    "rank": 18,
     "tier": 5,
     "note": "",
-    "prevRank": 13.0,
-    "rankChange": -3.0
+    "prevRank": 16.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0035643",
@@ -1306,13 +1446,13 @@
      "14": 19.0
     },
     "league": "slumlords",
-    "weeklyRank": 17,
-    "rosRank": 9,
-    "rank": 17,
+    "weeklyRank": 19,
+    "rosRank": 10,
+    "rank": 19,
     "tier": 5,
     "note": "",
-    "prevRank": 2.0,
-    "rankChange": -15.0
+    "prevRank": 17.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0037756",
@@ -1380,13 +1520,13 @@
      "14": 7.0
     },
     "league": "FREE",
-    "weeklyRank": 18,
-    "rosRank": 16,
-    "rank": 18,
-    "tier": 5,
-    "note": "riser: 17.7 FP/G last 3 vs 9.5 earlier; sleeper: unrostered with a top-half projection",
+    "weeklyRank": 20,
+    "rosRank": 18,
+    "rank": 20,
+    "tier": 6,
+    "note": "riser: 17.7 FP/G last 3 vs 9.5 earlier",
     "prevRank": 18.0,
-    "rankChange": 0.0
+    "rankChange": -2.0
    },
    {
     "id": "00-0037235",
@@ -1455,13 +1595,13 @@
      "14": 35.0
     },
     "league": "FREE",
-    "weeklyRank": 19,
-    "rosRank": 17,
-    "rank": 19,
+    "weeklyRank": 21,
+    "rosRank": 19,
+    "rank": 21,
     "tier": 6,
     "note": "riser: 18.7 FP/G last 3 vs 8.9 earlier",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 19.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0032378",
@@ -1530,13 +1670,13 @@
      "14": 9.0
     },
     "league": "FREE",
-    "weeklyRank": 20,
-    "rosRank": 22,
-    "rank": 20,
+    "weeklyRank": 22,
+    "rosRank": 24,
+    "rank": 22,
     "tier": 6,
     "note": "",
-    "prevRank": 16.0,
-    "rankChange": -4.0
+    "prevRank": 20.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0037051",
@@ -1600,13 +1740,13 @@
      "13": 15.0
     },
     "league": "FREE",
-    "weeklyRank": 21,
-    "rosRank": 23,
-    "rank": 21,
+    "weeklyRank": 23,
+    "rosRank": 25,
+    "rank": 23,
     "tier": 6,
     "note": "riser: 14.0 FP/G last 3 vs 8.3 earlier",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 21.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0027969",
@@ -1675,13 +1815,13 @@
      "14": 19.0
     },
     "league": "FREE",
-    "weeklyRank": 22,
-    "rosRank": 27,
-    "rank": 22,
+    "weeklyRank": 24,
+    "rosRank": 29,
+    "rank": 24,
     "tier": 6,
     "note": "snaps up to 83%",
-    "prevRank": 36.0,
-    "rankChange": 14.0
+    "prevRank": 22.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0035402",
@@ -1749,13 +1889,13 @@
      "14": 5.0
     },
     "league": "slumlords",
-    "weeklyRank": 23,
-    "rosRank": 21,
-    "rank": 23,
+    "weeklyRank": 25,
+    "rosRank": 23,
+    "rank": 25,
     "tier": 6,
     "note": "",
-    "prevRank": 8.0,
-    "rankChange": -15.0
+    "prevRank": 23.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0036942",
@@ -1824,13 +1964,13 @@
      "14": 14.0
     },
     "league": "FREE",
-    "weeklyRank": 24,
-    "rosRank": 28,
-    "rank": 24,
+    "weeklyRank": 26,
+    "rosRank": 30,
+    "rank": 26,
     "tier": 6,
     "note": "riser: 17.0 FP/G last 3 vs 7.8 earlier",
-    "prevRank": 33.0,
-    "rankChange": 9.0
+    "prevRank": 24.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0035717",
@@ -1894,13 +2034,13 @@
      "14": 17.0
     },
     "league": "FREE",
-    "weeklyRank": 25,
-    "rosRank": 26,
-    "rank": 25,
+    "weeklyRank": 27,
+    "rosRank": 28,
+    "rank": 27,
     "tier": 6,
     "note": "riser: 16.3 FP/G last 3 vs 5.0 earlier",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 25.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0038978",
@@ -1966,13 +2106,88 @@
      "14": 9.0
     },
     "league": "doubtpfizer",
-    "weeklyRank": 26,
-    "rosRank": 35,
-    "rank": 26,
+    "weeklyRank": 28,
+    "rosRank": 37,
+    "rank": 28,
     "tier": 6,
     "note": "riser: 12.3 FP/G last 3 vs 7.1 earlier; snaps up to 67%",
-    "prevRank": 6.0,
-    "rankChange": -20.0
+    "prevRank": 26.0,
+    "rankChange": -2.0
+   },
+   {
+    "id": "00-0039112",
+    "player": "Lukas Van Ness",
+    "pos": "DL",
+    "nflPos": "LB",
+    "team": "GB",
+    "opp": "MIA",
+    "bye": false,
+    "gp": 13,
+    "fpgSeason": 13.0,
+    "fpgL3": 10.67,
+    "proj": 13.0,
+    "rosPts": 35.6,
+    "rosPPG": 11.86,
+    "rosSOS": 1.014,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.617,
+    "snapShareL3": 0.593,
+    "snapShareLast": 0.69,
+    "tackleOpp": 0.056,
+    "tacklesPerSnap": 0.086,
+    "passRushProxy": 0.061,
+    "matchup": 1.059,
+    "matchupDetail": {
+     "opp": "MIA",
+     "oppPlaysPG": 57.8,
+     "oppDropbacksPG": 34.8,
+     "oppRunPG": 23.0,
+     "oppPassRate": 0.602,
+     "oppSackRate": 0.088,
+     "oppPressureProxyRate": 0.159,
+     "oppCompletionsPG": 16.8,
+     "oppTklPtsToDLPG": 22.1,
+     "oppBallPlaysPG": 6.62,
+     "factors": {
+      "tackle": 1.143,
+      "rush": 0.968,
+      "ball": 1.237
+     },
+     "mix": {
+      "tackle": 0.71,
+      "rush": 0.26,
+      "ball": 0.02
+     }
+    },
+    "matchupNote": "vs MIA OL: 8.8% sack / 16% hit rate allowed (lg 6.5%/16%), 35 DB/g \u2192 boost (x1.06)",
+    "greenDot": null,
+    "injury": null,
+    "injurySource": null,
+    "dnpLast": false,
+    "weekly": {
+     "1": 18.0,
+     "2": 38.0,
+     "3": 6.0,
+     "4": 6.0,
+     "5": 5.0,
+     "6": 15.0,
+     "7": 1.0,
+     "8": 26.0,
+     "9": 2.0,
+     "10": 20.0,
+     "12": 3.0,
+     "13": 21.0,
+     "14": 8.0
+    },
+    "league": "substation",
+    "weeklyRank": 29,
+    "rosRank": 34,
+    "rank": 29,
+    "tier": 6,
+    "note": "",
+    "prevRank": null,
+    "rankChange": null
    },
    {
     "id": "00-0039309",
@@ -2041,13 +2256,13 @@
      "14": 18.0
     },
     "league": "FREE",
-    "weeklyRank": 27,
-    "rosRank": 20,
-    "rank": 27,
-    "tier": 6,
+    "weeklyRank": 30,
+    "rosRank": 22,
+    "rank": 30,
+    "tier": 7,
     "note": "riser: 16.0 FP/G last 3 vs 11.9 earlier",
-    "prevRank": 15.0,
-    "rankChange": -12.0
+    "prevRank": 27.0,
+    "rankChange": -3.0
    },
    {
     "id": "00-0034163",
@@ -2116,13 +2331,13 @@
      "14": 8.0
     },
     "league": "slumlords",
-    "weeklyRank": 28,
-    "rosRank": 25,
-    "rank": 28,
-    "tier": 6,
+    "weeklyRank": 31,
+    "rosRank": 27,
+    "rank": 31,
+    "tier": 7,
     "note": "",
-    "prevRank": 32.0,
-    "rankChange": 4.0
+    "prevRank": 28.0,
+    "rankChange": -3.0
    },
    {
     "id": "00-0032762",
@@ -2189,13 +2404,13 @@
      "14": 9.0
     },
     "league": "FREE",
-    "weeklyRank": 29,
-    "rosRank": 30,
-    "rank": 29,
+    "weeklyRank": 32,
+    "rosRank": 32,
+    "rank": 32,
     "tier": 7,
     "note": "",
     "prevRank": 29.0,
-    "rankChange": 0.0
+    "rankChange": -3.0
    },
    {
     "id": "00-0039265",
@@ -2253,13 +2468,13 @@
      "14": 12.0
     },
     "league": "FREE",
-    "weeklyRank": 30,
-    "rosRank": 40,
-    "rank": 30,
+    "weeklyRank": 33,
+    "rosRank": 42,
+    "rank": 33,
     "tier": 7,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 30.0,
+    "rankChange": -3.0
    },
    {
     "id": "00-0036130",
@@ -2324,13 +2539,13 @@
      "14": 29.0
     },
     "league": "FREE",
-    "weeklyRank": 31,
-    "rosRank": 32,
-    "rank": 31,
+    "weeklyRank": 34,
+    "rosRank": 35,
+    "rank": 34,
     "tier": 7,
     "note": "riser: 13.7 FP/G last 3 vs 7.5 earlier",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 31.0,
+    "rankChange": -3.0
    },
    {
     "id": "00-0035230",
@@ -2396,13 +2611,13 @@
      "14": 4.0
     },
     "league": "FREE",
-    "weeklyRank": 32,
-    "rosRank": 38,
-    "rank": 32,
+    "weeklyRank": 35,
+    "rosRank": 40,
+    "rank": 35,
     "tier": 7,
     "note": "riser: 12.0 FP/G last 3 vs 6.7 earlier; snaps up to 76%",
-    "prevRank": 35.0,
-    "rankChange": 3.0
+    "prevRank": 32.0,
+    "rankChange": -3.0
    },
    {
     "id": "00-0039137",
@@ -2471,13 +2686,13 @@
      "14": 6.0
     },
     "league": "doubtpfizer",
-    "weeklyRank": 33,
-    "rosRank": 29,
-    "rank": 33,
+    "weeklyRank": 36,
+    "rosRank": 31,
+    "rank": 36,
     "tier": 7,
     "note": "",
-    "prevRank": 20.0,
-    "rankChange": -13.0
+    "prevRank": 33.0,
+    "rankChange": -3.0
    },
    {
     "id": "00-0039340",
@@ -2545,157 +2760,13 @@
      "14": 20.0
     },
     "league": "FREE",
-    "weeklyRank": 34,
-    "rosRank": 24,
-    "rank": 34,
+    "weeklyRank": 37,
+    "rosRank": 26,
+    "rank": 37,
     "tier": 7,
     "note": "riser: 14.3 FP/G last 3 vs 8.3 earlier",
-    "prevRank": null,
-    "rankChange": null
-   },
-   {
-    "id": "00-0031565",
-    "player": "Danielle Hunter",
-    "pos": "DL",
-    "nflPos": "DE",
-    "team": "HOU",
-    "opp": "JAX",
-    "bye": false,
-    "gp": 9,
-    "fpgSeason": 12.11,
-    "fpgL3": 11.67,
-    "proj": 11.9,
-    "rosPts": 34.2,
-    "rosPPG": 11.41,
-    "rosSOS": 0.975,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.76,
-    "snapShareL3": 0.743,
-    "snapShareLast": 0.79,
-    "tackleOpp": 0.037,
-    "tacklesPerSnap": 0.046,
-    "passRushProxy": 0.055,
-    "matchup": 0.99,
-    "matchupDetail": {
-     "opp": "JAX",
-     "oppPlaysPG": 60.2,
-     "oppDropbacksPG": 34.0,
-     "oppRunPG": 26.2,
-     "oppPassRate": 0.564,
-     "oppSackRate": 0.045,
-     "oppPressureProxyRate": 0.143,
-     "oppCompletionsPG": 19.8,
-     "oppTklPtsToDLPG": 18.6,
-     "oppBallPlaysPG": 7.0,
-     "factors": {
-      "tackle": 0.964,
-      "rush": 0.847,
-      "ball": 1.309
-     },
-     "mix": {
-      "tackle": 0.48,
-      "rush": 0.35,
-      "ball": 0.17
-     }
-    },
-    "matchupNote": "vs JAX OL: 4.5% sack / 14% hit rate allowed (lg 6.5%/16%), 34 DB/g \u2192 neutral (x0.99)",
-    "greenDot": null,
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 4.0,
-     "2": 16.0,
-     "3": 23.0,
-     "4": 6.0,
-     "5": 21.0,
-     "6": 4.0,
-     "7": 15.0,
-     "9": 3.0,
-     "14": 17.0
-    },
-    "league": "FREE",
-    "weeklyRank": 35,
-    "rosRank": 36,
-    "rank": 35,
-    "tier": 7,
-    "note": "",
-    "prevRank": null,
-    "rankChange": null
-   },
-   {
-    "id": "00-0038577",
-    "player": "Nick Herbig",
-    "pos": "DL",
-    "nflPos": "LB",
-    "team": "PIT",
-    "opp": "BAL",
-    "bye": false,
-    "gp": 11,
-    "fpgSeason": 10.73,
-    "fpgL3": 10.67,
-    "proj": 11.3,
-    "rosPts": 35.4,
-    "rosPPG": 11.81,
-    "rosSOS": 1.038,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.549,
-    "snapShareL3": 0.62,
-    "snapShareLast": 0.56,
-    "tackleOpp": 0.043,
-    "tacklesPerSnap": 0.075,
-    "passRushProxy": 0.04,
-    "matchup": 1.053,
-    "matchupDetail": {
-     "opp": "BAL",
-     "oppPlaysPG": 58.9,
-     "oppDropbacksPG": 33.5,
-     "oppRunPG": 25.4,
-     "oppPassRate": 0.569,
-     "oppSackRate": 0.064,
-     "oppPressureProxyRate": 0.17,
-     "oppCompletionsPG": 19.5,
-     "oppTklPtsToDLPG": 21.6,
-     "oppBallPlaysPG": 4.46,
-     "factors": {
-      "tackle": 1.119,
-      "rush": 0.995,
-      "ball": 0.834
-     },
-     "mix": {
-      "tackle": 0.76,
-      "rush": 0.24,
-      "ball": 0.0
-     }
-    },
-    "matchupNote": "vs BAL OL: 6.4% sack / 17% hit rate allowed (lg 6.5%/16%), 34 DB/g \u2192 boost (x1.05)",
-    "greenDot": null,
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 4.0,
-     "2": 22.0,
-     "3": 2.0,
-     "4": 3.0,
-     "6": 36.0,
-     "7": 4.0,
-     "8": 14.0,
-     "10": 1.0,
-     "12": 23.0,
-     "13": 4.0,
-     "14": 5.0
-    },
-    "league": "hyper",
-    "weeklyRank": 36,
-    "rosRank": 33,
-    "rank": 36,
-    "tier": 7,
-    "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 34.0,
+    "rankChange": -3.0
    },
    {
     "id": "00-0031364",
@@ -2761,13 +2832,13 @@
      "13": 8.0
     },
     "league": "FREE",
-    "weeklyRank": 40,
-    "rosRank": 31,
-    "rank": 40,
-    "tier": 7,
+    "weeklyRank": 42,
+    "rosRank": 33,
+    "rank": 42,
+    "tier": 8,
     "note": "did not play W14 \u2014 check status (proj cut 25%); snaps up to 84%",
-    "prevRank": 17.0,
-    "rankChange": -23.0
+    "prevRank": 40.0,
+    "rankChange": -2.0
    },
    {
     "id": "00-0040685",
@@ -2831,13 +2902,13 @@
      "13": 17.0
     },
     "league": "FREE",
-    "weeklyRank": 54,
-    "rosRank": 34,
-    "rank": 54,
+    "weeklyRank": 56,
+    "rosRank": 36,
+    "rank": 56,
     "tier": 8,
     "note": "did not play W14 \u2014 check status (proj cut 25%)",
-    "prevRank": 45.0,
-    "rankChange": -9.0
+    "prevRank": 54.0,
+    "rankChange": -2.0
    }
   ],
   "LB": [
@@ -2913,8 +2984,8 @@
     "rank": 1,
     "tier": 1,
     "note": "green dot (Woellert W14)",
-    "prevRank": 8.0,
-    "rankChange": 7.0
+    "prevRank": 1.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0037615",
@@ -2988,8 +3059,8 @@
     "rank": 2,
     "tier": 1,
     "note": "green dot (Woellert W14)",
-    "prevRank": 1.0,
-    "rankChange": -1.0
+    "prevRank": 2.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0036621",
@@ -3063,8 +3134,8 @@
     "rank": 3,
     "tier": 2,
     "note": "riser: 27.3 FP/G last 3 vs 20.9 earlier; green dot (Woellert W14)",
-    "prevRank": 6.0,
-    "rankChange": 3.0
+    "prevRank": 3.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0041479",
@@ -3133,86 +3204,12 @@
     },
     "league": "slumlords",
     "weeklyRank": 4,
-    "rosRank": 7,
+    "rosRank": 6,
     "rank": 4,
     "tier": 3,
     "note": "riser: 27.0 FP/G last 3 vs 20.7 earlier; green dot (Woellert W14)",
-    "prevRank": 10.0,
-    "rankChange": 6.0
-   },
-   {
-    "id": "00-0040722",
-    "player": "Mike Green",
-    "pos": "LB",
-    "nflPos": "LB",
-    "team": "BAL",
-    "opp": "PIT",
-    "bye": false,
-    "gp": 12,
-    "fpgSeason": 16.92,
-    "fpgL3": 30.33,
-    "proj": 26.3,
-    "rosPts": 79.2,
-    "rosPPG": 26.39,
-    "rosSOS": 1.012,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.606,
-    "snapShareL3": 0.75,
-    "snapShareLast": 0.78,
-    "tackleOpp": 0.059,
-    "tacklesPerSnap": 0.092,
-    "passRushProxy": 0.093,
-    "matchup": 0.949,
-    "matchupDetail": {
-     "opp": "PIT",
-     "oppPlaysPG": 59.6,
-     "oppDropbacksPG": 37.1,
-     "oppRunPG": 22.5,
-     "oppPassRate": 0.622,
-     "oppSackRate": 0.073,
-     "oppPressureProxyRate": 0.154,
-     "oppCompletionsPG": 20.7,
-     "oppTklPtsToLBPG": 27.7,
-     "oppBallPlaysPG": 5.54,
-     "factors": {
-      "tackle": 0.868,
-      "rush": 0.995,
-      "ball": 1.036
-     },
-     "mix": {
-      "tackle": 0.63,
-      "rush": 0.37,
-      "ball": 0.0
-     }
-    },
-    "matchupNote": "vs PIT OL: 7.3% sack / 15% hit rate allowed (lg 6.5%/16%), 37 DB/g \u2192 tough (x0.95)",
-    "greenDot": null,
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "2": 18.0,
-     "3": 5.0,
-     "4": 5.0,
-     "5": 15.0,
-     "6": 4.0,
-     "7": 14.0,
-     "8": 14.0,
-     "9": 3.0,
-     "10": 34.0,
-     "11": 38.0,
-     "12": 34.0,
-     "14": 19.0
-    },
-    "league": "lab",
-    "weeklyRank": 5,
-    "rosRank": 5,
-    "rank": 5,
-    "tier": 3,
-    "note": "riser: 30.3 FP/G last 3 vs 15.0 earlier; snaps up to 78%",
-    "prevRank": 2.0,
-    "rankChange": -3.0
+    "prevRank": 4.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0041502",
@@ -3280,13 +3277,13 @@
      "14": 25.0
     },
     "league": "pocket",
-    "weeklyRank": 6,
-    "rosRank": 6,
-    "rank": 6,
+    "weeklyRank": 5,
+    "rosRank": 5,
+    "rank": 5,
     "tier": 3,
     "note": "",
-    "prevRank": 5.0,
-    "rankChange": -1.0
+    "prevRank": 6.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0041039",
@@ -3351,13 +3348,13 @@
      "14": 20.0
     },
     "league": "ultron",
-    "weeklyRank": 7,
-    "rosRank": 9,
-    "rank": 7,
+    "weeklyRank": 6,
+    "rosRank": 10,
+    "rank": 6,
     "tier": 3,
     "note": "riser: 24.0 FP/G last 3 vs 17.6 earlier; snaps up to 100%",
-    "prevRank": 4.0,
-    "rankChange": -3.0
+    "prevRank": 7.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0040708",
@@ -3424,13 +3421,13 @@
      "14": 22.0
     },
     "league": "lab",
-    "weeklyRank": 8,
-    "rosRank": 8,
-    "rank": 8,
+    "weeklyRank": 7,
+    "rosRank": 9,
+    "rank": 7,
     "tier": 3,
     "note": "riser: 23.7 FP/G last 3 vs 16.1 earlier; green dot (Woellert W14)",
-    "prevRank": 11.0,
-    "rankChange": 3.0
+    "prevRank": 8.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0041522",
@@ -3499,13 +3496,159 @@
      "14": 22.0
     },
     "league": "hyper",
-    "weeklyRank": 9,
+    "weeklyRank": 8,
     "rosRank": 4,
-    "rank": 9,
+    "rank": 8,
     "tier": 3,
     "note": "riser: 27.7 FP/G last 3 vs 22.1 earlier; green dot (Woellert W14)",
-    "prevRank": 3.0,
-    "rankChange": -6.0
+    "prevRank": 9.0,
+    "rankChange": 1.0
+   },
+   {
+    "id": "00-0035276",
+    "player": "Blake Cashman",
+    "pos": "LB",
+    "nflPos": "LB",
+    "team": "MIN",
+    "opp": "DET",
+    "bye": false,
+    "gp": 10,
+    "fpgSeason": 28.0,
+    "fpgL3": 26.33,
+    "proj": 24.0,
+    "rosPts": 74.0,
+    "rosPPG": 24.67,
+    "rosSOS": 1.023,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.915,
+    "snapShareL3": 0.807,
+    "snapShareLast": 0.63,
+    "tackleOpp": 0.154,
+    "tacklesPerSnap": 0.16,
+    "passRushProxy": 0.057,
+    "matchup": 1.039,
+    "matchupDetail": {
+     "opp": "DET",
+     "oppPlaysPG": 63.8,
+     "oppDropbacksPG": 36.2,
+     "oppRunPG": 27.7,
+     "oppPassRate": 0.566,
+     "oppSackRate": 0.055,
+     "oppPressureProxyRate": 0.157,
+     "oppCompletionsPG": 22.8,
+     "oppTklPtsToLBPG": 35.2,
+     "oppBallPlaysPG": 4.62,
+     "factors": {
+      "tackle": 1.105,
+      "rush": 0.995,
+      "ball": 0.863
+     },
+     "mix": {
+      "tackle": 0.75,
+      "rush": 0.16,
+      "ball": 0.09
+     }
+    },
+    "matchupNote": "vs DET: 64 plays/g, 43% run, 35 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.04)",
+    "greenDot": "full",
+    "injury": null,
+    "injurySource": null,
+    "dnpLast": false,
+    "weekly": {
+     "1": 22.0,
+     "2": 29.0,
+     "3": 28.0,
+     "4": 18.0,
+     "5": 21.0,
+     "7": 59.0,
+     "8": 24.0,
+     "9": 33.0,
+     "11": 16.0,
+     "14": 30.0
+    },
+    "league": "hyper",
+    "weeklyRank": 9,
+    "rosRank": 8,
+    "rank": 9,
+    "tier": 3,
+    "note": "snaps down to 63%",
+    "prevRank": null,
+    "rankChange": null
+   },
+   {
+    "id": "00-0040722",
+    "player": "Mike Green",
+    "pos": "LB",
+    "nflPos": "LB",
+    "team": "BAL",
+    "opp": "PIT",
+    "bye": false,
+    "gp": 12,
+    "fpgSeason": 16.92,
+    "fpgL3": 30.33,
+    "proj": 23.7,
+    "rosPts": 76.5,
+    "rosPPG": 25.51,
+    "rosSOS": 1.012,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.606,
+    "snapShareL3": 0.75,
+    "snapShareLast": 0.78,
+    "tackleOpp": 0.059,
+    "tacklesPerSnap": 0.092,
+    "passRushProxy": 0.093,
+    "matchup": 0.949,
+    "matchupDetail": {
+     "opp": "PIT",
+     "oppPlaysPG": 59.6,
+     "oppDropbacksPG": 37.1,
+     "oppRunPG": 22.5,
+     "oppPassRate": 0.622,
+     "oppSackRate": 0.073,
+     "oppPressureProxyRate": 0.154,
+     "oppCompletionsPG": 20.7,
+     "oppTklPtsToLBPG": 27.7,
+     "oppBallPlaysPG": 5.54,
+     "factors": {
+      "tackle": 0.868,
+      "rush": 0.995,
+      "ball": 1.036
+     },
+     "mix": {
+      "tackle": 0.63,
+      "rush": 0.37,
+      "ball": 0.0
+     }
+    },
+    "matchupNote": "vs PIT OL: 7.3% sack / 15% hit rate allowed (lg 6.5%/16%), 37 DB/g \u2192 tough (x0.95)",
+    "greenDot": null,
+    "injury": "Questionable",
+    "injurySource": "nflverse W15",
+    "dnpLast": false,
+    "weekly": {
+     "2": 18.0,
+     "3": 5.0,
+     "4": 5.0,
+     "5": 15.0,
+     "6": 4.0,
+     "7": 14.0,
+     "8": 14.0,
+     "9": 3.0,
+     "10": 34.0,
+     "11": 38.0,
+     "12": 34.0,
+     "14": 19.0
+    },
+    "league": "lab",
+    "weeklyRank": 10,
+    "rosRank": 7,
+    "rank": 10,
+    "tier": 3,
+    "note": "injury: Questionable (nflverse W15); riser: 30.3 FP/G last 3 vs 15.0 earlier",
+    "prevRank": 5.0,
+    "rankChange": -5.0
    },
    {
     "id": "00-0037259",
@@ -3571,88 +3714,13 @@
      "14": 27.0
     },
     "league": "ttab",
-    "weeklyRank": 10,
-    "rosRank": 13,
-    "rank": 10,
-    "tier": 3,
-    "note": "riser: 21.0 FP/G last 3 vs 14.9 earlier; snaps up to 100%",
-    "prevRank": 20.0,
-    "rankChange": 10.0
-   },
-   {
-    "id": "00-0041066",
-    "player": "Kendal Daniels",
-    "pos": "LB",
-    "nflPos": "LB",
-    "team": "ATL",
-    "opp": "WAS",
-    "bye": false,
-    "gp": 13,
-    "fpgSeason": 17.77,
-    "fpgL3": 19.33,
-    "proj": 23.3,
-    "rosPts": 68.0,
-    "rosPPG": 22.66,
-    "rosSOS": 1.044,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.783,
-    "snapShareL3": 1.0,
-    "snapShareLast": 1.0,
-    "tackleOpp": 0.111,
-    "tacklesPerSnap": 0.134,
-    "passRushProxy": 0.009,
-    "matchup": 1.042,
-    "matchupDetail": {
-     "opp": "WAS",
-     "oppPlaysPG": 60.2,
-     "oppDropbacksPG": 37.7,
-     "oppRunPG": 22.5,
-     "oppPassRate": 0.626,
-     "oppSackRate": 0.063,
-     "oppPressureProxyRate": 0.151,
-     "oppCompletionsPG": 19.8,
-     "oppTklPtsToLBPG": 34.8,
-     "oppBallPlaysPG": 3.85,
-     "factors": {
-      "tackle": 1.093,
-      "rush": 0.995,
-      "ball": 0.719
-     },
-     "mix": {
-      "tackle": 0.91,
-      "rush": 0.04,
-      "ball": 0.05
-     }
-    },
-    "matchupNote": "vs WAS: 60 plays/g, 37% run, 35 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.04)",
-    "greenDot": "green",
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 5.0,
-     "2": 7.0,
-     "3": 8.0,
-     "4": 7.0,
-     "5": 28.0,
-     "6": 19.0,
-     "7": 43.0,
-     "8": 25.0,
-     "9": 18.0,
-     "10": 13.0,
-     "12": 15.0,
-     "13": 9.0,
-     "14": 34.0
-    },
-    "league": "ultron",
     "weeklyRank": 11,
-    "rosRank": 12,
+    "rosRank": 13,
     "rank": 11,
     "tier": 3,
-    "note": "snaps up to 100%; green dot (Woellert W14)",
-    "prevRank": 39.0,
-    "rankChange": 28.0
+    "note": "riser: 21.0 FP/G last 3 vs 14.9 earlier; snaps up to 100%",
+    "prevRank": 10.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0035262",
@@ -3722,12 +3790,12 @@
     },
     "league": "lab",
     "weeklyRank": 12,
-    "rosRank": 11,
+    "rosRank": 12,
     "rank": 12,
     "tier": 3,
     "note": "",
-    "prevRank": 21.0,
-    "rankChange": 9.0
+    "prevRank": 12.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0038504",
@@ -3797,12 +3865,12 @@
     },
     "league": "eddies",
     "weeklyRank": 13,
-    "rosRank": 10,
+    "rosRank": 11,
     "rank": 13,
     "tier": 3,
     "note": "riser: 24.7 FP/G last 3 vs 16.8 earlier",
-    "prevRank": 17.0,
-    "rankChange": 4.0
+    "prevRank": 13.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0034815",
@@ -3872,12 +3940,12 @@
     },
     "league": "eddies",
     "weeklyRank": 14,
-    "rosRank": 16,
+    "rosRank": 17,
     "rank": 14,
     "tier": 4,
     "note": "green dot (Woellert W14)",
-    "prevRank": 13.0,
-    "rankChange": -1.0
+    "prevRank": 14.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0041028",
@@ -3947,12 +4015,12 @@
     },
     "league": "doubtpfizer",
     "weeklyRank": 15,
-    "rosRank": 18,
+    "rosRank": 19,
     "rank": 15,
     "tier": 4,
     "note": "",
-    "prevRank": 26.0,
-    "rankChange": 11.0
+    "prevRank": 15.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0036994",
@@ -4026,8 +4094,8 @@
     "rank": 16,
     "tier": 4,
     "note": "green dot (Woellert W14)",
-    "prevRank": 15.0,
-    "rankChange": -1.0
+    "prevRank": 16.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0039741",
@@ -4097,12 +4165,12 @@
     },
     "league": "hyper",
     "weeklyRank": 17,
-    "rosRank": 15,
+    "rosRank": 16,
     "rank": 17,
     "tier": 4,
     "note": "",
-    "prevRank": 23.0,
-    "rankChange": 6.0
+    "prevRank": 17.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0035352",
@@ -4168,14 +4236,14 @@
      "13": 16.0,
      "14": 12.0
     },
-    "league": "FREE",
+    "league": "goats",
     "weeklyRank": 18,
-    "rosRank": 20,
+    "rosRank": 21,
     "rank": 18,
     "tier": 4,
     "note": "riser: 23.7 FP/G last 3 vs 9.1 earlier; snaps up to 75%",
-    "prevRank": 7.0,
-    "rankChange": -11.0
+    "prevRank": 18.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0038807",
@@ -4243,87 +4311,14 @@
      "13": 24.0,
      "14": 15.0
     },
-    "league": "hyper",
+    "league": "FREE",
     "weeklyRank": 19,
-    "rosRank": 29,
+    "rosRank": 28,
     "rank": 19,
     "tier": 4,
     "note": "riser: 21.7 FP/G last 3 vs 5.6 earlier; snaps up to 56%",
-    "prevRank": 30.0,
-    "rankChange": 11.0
-   },
-   {
-    "id": "00-0034982",
-    "player": "Dre Greenlaw",
-    "pos": "LB",
-    "nflPos": "LB",
-    "team": "SF",
-    "opp": "LAC",
-    "bye": false,
-    "gp": 11,
-    "fpgSeason": 18.09,
-    "fpgL3": 19.33,
-    "proj": 20.2,
-    "rosPts": 57.2,
-    "rosPPG": 19.08,
-    "rosSOS": 0.988,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.779,
-    "snapShareL3": 0.83,
-    "snapShareLast": 0.83,
-    "tackleOpp": 0.124,
-    "tacklesPerSnap": 0.147,
-    "passRushProxy": 0.001,
-    "matchup": 1.066,
-    "matchupDetail": {
-     "opp": "LAC",
-     "oppPlaysPG": 60.1,
-     "oppDropbacksPG": 35.5,
-     "oppRunPG": 24.6,
-     "oppPassRate": 0.59,
-     "oppSackRate": 0.1,
-     "oppPressureProxyRate": 0.184,
-     "oppCompletionsPG": 17.2,
-     "oppTklPtsToLBPG": 35.0,
-     "oppBallPlaysPG": 6.46,
-     "factors": {
-      "tackle": 1.097,
-      "rush": 1.143,
-      "ball": 1.208
-     },
-     "mix": {
-      "tackle": 0.89,
-      "rush": 0.01,
-      "ball": 0.1
-     }
-    },
-    "matchupNote": "vs LAC: 60 plays/g, 41% run, 35 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.07)",
-    "greenDot": "full",
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 10.0,
-     "2": 16.0,
-     "3": 14.0,
-     "4": 28.0,
-     "5": 5.0,
-     "7": 22.0,
-     "9": 28.0,
-     "10": 18.0,
-     "12": 18.0,
-     "13": 31.0,
-     "14": 9.0
-    },
-    "league": "substation",
-    "weeklyRank": 20,
-    "rosRank": 25,
-    "rank": 20,
-    "tier": 4,
-    "note": "",
-    "prevRank": 9.0,
-    "rankChange": -11.0
+    "prevRank": 19.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0041509",
@@ -4392,13 +4387,13 @@
      "14": 20.0
     },
     "league": "goats",
-    "weeklyRank": 21,
-    "rosRank": 17,
-    "rank": 21,
+    "weeklyRank": 20,
+    "rosRank": 18,
+    "rank": 20,
     "tier": 4,
     "note": "",
-    "prevRank": 18.0,
-    "rankChange": -3.0
+    "prevRank": 21.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0036813",
@@ -4467,13 +4462,13 @@
      "14": 20.0
     },
     "league": "dongers",
-    "weeklyRank": 22,
-    "rosRank": 19,
-    "rank": 22,
+    "weeklyRank": 21,
+    "rosRank": 20,
+    "rank": 21,
     "tier": 4,
     "note": "",
-    "prevRank": 32.0,
-    "rankChange": 10.0
+    "prevRank": 22.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0033336",
@@ -4542,13 +4537,13 @@
      "14": 10.0
     },
     "league": "saltese",
-    "weeklyRank": 23,
-    "rosRank": 22,
-    "rank": 23,
+    "weeklyRank": 22,
+    "rosRank": 23,
+    "rank": 22,
     "tier": 4,
     "note": "green dot (Woellert W14)",
-    "prevRank": 22.0,
-    "rankChange": -1.0
+    "prevRank": 23.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0035144",
@@ -4617,13 +4612,13 @@
      "13": 37.0
     },
     "league": "ultron",
-    "weeklyRank": 24,
-    "rosRank": 21,
-    "rank": 24,
-    "tier": 5,
+    "weeklyRank": 23,
+    "rosRank": 22,
+    "rank": 23,
+    "tier": 4,
     "note": "riser: 24.7 FP/G last 3 vs 15.3 earlier; green dot (Woellert W14)",
-    "prevRank": 142.0,
-    "rankChange": 118.0
+    "prevRank": 24.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0039858",
@@ -4691,13 +4686,13 @@
      "14": 23.0
     },
     "league": "eddies",
-    "weeklyRank": 25,
-    "rosRank": 27,
-    "rank": 25,
+    "weeklyRank": 24,
+    "rosRank": 26,
+    "rank": 24,
     "tier": 5,
     "note": "riser: 18.0 FP/G last 3 vs 13.6 earlier; snaps up to 100%",
-    "prevRank": 28.0,
-    "rankChange": 3.0
+    "prevRank": 25.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0040013",
@@ -4763,13 +4758,13 @@
      "14": 35.0
     },
     "league": "newman",
-    "weeklyRank": 26,
-    "rosRank": 37,
-    "rank": 26,
+    "weeklyRank": 25,
+    "rosRank": 36,
+    "rank": 25,
     "tier": 5,
     "note": "riser: 21.7 FP/G last 3 vs 3.6 earlier; snaps up to 85%",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 26.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0035202",
@@ -4838,87 +4833,13 @@
      "14": 32.0
     },
     "league": "FREE",
-    "weeklyRank": 27,
+    "weeklyRank": 26,
     "rosRank": 38,
-    "rank": 27,
+    "rank": 26,
     "tier": 5,
     "note": "riser: 21.7 FP/G last 3 vs 10.5 earlier",
-    "prevRank": null,
-    "rankChange": null
-   },
-   {
-    "id": "00-0039911",
-    "player": "Chop Robinson",
-    "pos": "LB",
-    "nflPos": "LB",
-    "team": "MIA",
-    "opp": "GB",
-    "bye": false,
-    "gp": 12,
-    "fpgSeason": 14.42,
-    "fpgL3": 21.0,
-    "proj": 19.0,
-    "rosPts": 58.9,
-    "rosPPG": 19.62,
-    "rosSOS": 1.003,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.694,
-    "snapShareL3": 0.79,
-    "snapShareLast": 0.83,
-    "tackleOpp": 0.051,
-    "tacklesPerSnap": 0.068,
-    "passRushProxy": 0.096,
-    "matchup": 0.947,
-    "matchupDetail": {
-     "opp": "GB",
-     "oppPlaysPG": 59.4,
-     "oppDropbacksPG": 38.2,
-     "oppRunPG": 21.2,
-     "oppPassRate": 0.644,
-     "oppSackRate": 0.056,
-     "oppPressureProxyRate": 0.161,
-     "oppCompletionsPG": 22.6,
-     "oppTklPtsToLBPG": 25.7,
-     "oppBallPlaysPG": 5.85,
-     "factors": {
-      "tackle": 0.806,
-      "rush": 1.076,
-      "ball": 1.093
-     },
-     "mix": {
-      "tackle": 0.61,
-      "rush": 0.34,
-      "ball": 0.05
-     }
-    },
-    "matchupNote": "vs GB: 59 plays/g, 36% run, 26 LB tkl pts/g allowed (lg 32) \u2192 tough (x0.95)",
-    "greenDot": null,
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 1.0,
-     "3": 3.0,
-     "4": 16.0,
-     "5": 9.0,
-     "7": 14.0,
-     "8": 26.0,
-     "9": 6.0,
-     "10": 25.0,
-     "11": 10.0,
-     "12": 18.0,
-     "13": 24.0,
-     "14": 21.0
-    },
-    "league": "FREE",
-    "weeklyRank": 28,
-    "rosRank": 23,
-    "rank": 28,
-    "tier": 5,
-    "note": "riser: 21.0 FP/G last 3 vs 12.2 earlier; snaps up to 83%",
-    "prevRank": 11.0,
-    "rankChange": -17.0
+    "prevRank": 27.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0036500",
@@ -4987,13 +4908,13 @@
      "14": 11.0
     },
     "league": "saltese",
-    "weeklyRank": 29,
-    "rosRank": 36,
-    "rank": 29,
+    "weeklyRank": 27,
+    "rosRank": 35,
+    "rank": 27,
     "tier": 5,
     "note": "green dot (Woellert W14)",
-    "prevRank": 35.0,
-    "rankChange": 6.0
+    "prevRank": 29.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0034720",
@@ -5062,13 +4983,13 @@
      "14": 21.0
     },
     "league": "pocket",
-    "weeklyRank": 30,
-    "rosRank": 28,
-    "rank": 30,
+    "weeklyRank": 28,
+    "rosRank": 27,
+    "rank": 28,
     "tier": 5,
     "note": "riser: 20.0 FP/G last 3 vs 12.0 earlier; green dot (Woellert W14)",
-    "prevRank": 34.0,
-    "rankChange": 4.0
+    "prevRank": 30.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0034413",
@@ -5137,13 +5058,13 @@
      "14": 14.0
     },
     "league": "ultron",
-    "weeklyRank": 31,
+    "weeklyRank": 29,
     "rosRank": 24,
-    "rank": 31,
+    "rank": 29,
     "tier": 5,
     "note": "green dot (Woellert W14)",
-    "prevRank": 27.0,
-    "rankChange": -4.0
+    "prevRank": 31.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0041518",
@@ -5210,13 +5131,13 @@
      "14": 27.0
     },
     "league": "pocket",
-    "weeklyRank": 32,
-    "rosRank": 35,
-    "rank": 32,
+    "weeklyRank": 30,
+    "rosRank": 34,
+    "rank": 30,
     "tier": 5,
     "note": "riser: 20.3 FP/G last 3 vs 10.1 earlier; snaps up to 63%",
-    "prevRank": 44.0,
-    "rankChange": 12.0
+    "prevRank": 32.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0035680",
@@ -5285,85 +5206,86 @@
      "14": 2.0
     },
     "league": "goats",
-    "weeklyRank": 33,
+    "weeklyRank": 31,
     "rosRank": 31,
-    "rank": 33,
+    "rank": 31,
     "tier": 5,
     "note": "snaps down to 80%",
-    "prevRank": 12.0,
-    "rankChange": -21.0
+    "prevRank": 33.0,
+    "rankChange": 2.0
    },
    {
-    "id": "00-0035316",
-    "player": "Kaden Elliss",
+    "id": "00-0034982",
+    "player": "Dre Greenlaw",
     "pos": "LB",
     "nflPos": "LB",
-    "team": "NO",
-    "opp": "TB",
+    "team": "SF",
+    "opp": "LAC",
     "bye": false,
-    "gp": 10,
-    "fpgSeason": 20.3,
-    "fpgL3": 13.0,
-    "proj": 18.1,
-    "rosPts": 53.9,
-    "rosPPG": 17.98,
-    "rosSOS": 1.034,
+    "gp": 11,
+    "fpgSeason": 18.09,
+    "fpgL3": 19.33,
+    "proj": 18.2,
+    "rosPts": 55.2,
+    "rosPPG": 18.4,
+    "rosSOS": 0.988,
     "rosByeWeek": null,
     "rosGames": 3,
-    "snapShare": 1.0,
-    "snapShareL3": 1.0,
-    "snapShareLast": 1.0,
-    "tackleOpp": 0.12,
-    "tacklesPerSnap": 0.112,
-    "passRushProxy": 0.041,
-    "matchup": 1.071,
+    "snapShare": 0.779,
+    "snapShareL3": 0.83,
+    "snapShareLast": 0.83,
+    "tackleOpp": 0.124,
+    "tacklesPerSnap": 0.147,
+    "passRushProxy": 0.001,
+    "matchup": 1.066,
     "matchupDetail": {
-     "opp": "TB",
-     "oppPlaysPG": 63.5,
-     "oppDropbacksPG": 36.3,
-     "oppRunPG": 27.2,
-     "oppPassRate": 0.571,
-     "oppSackRate": 0.091,
-     "oppPressureProxyRate": 0.148,
-     "oppCompletionsPG": 19.3,
-     "oppTklPtsToLBPG": 36.8,
-     "oppBallPlaysPG": 5.0,
+     "opp": "LAC",
+     "oppPlaysPG": 60.1,
+     "oppDropbacksPG": 35.5,
+     "oppRunPG": 24.6,
+     "oppPassRate": 0.59,
+     "oppSackRate": 0.1,
+     "oppPressureProxyRate": 0.184,
+     "oppCompletionsPG": 17.2,
+     "oppTklPtsToLBPG": 35.0,
+     "oppBallPlaysPG": 6.46,
      "factors": {
-      "tackle": 1.155,
-      "rush": 0.942,
-      "ball": 0.935
+      "tackle": 1.097,
+      "rush": 1.143,
+      "ball": 1.208
      },
      "mix": {
-      "tackle": 0.83,
-      "rush": 0.14,
-      "ball": 0.03
+      "tackle": 0.89,
+      "rush": 0.01,
+      "ball": 0.1
      }
     },
-    "matchupNote": "vs TB: 64 plays/g, 43% run, 37 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.07)",
-    "greenDot": "green",
-    "injury": null,
-    "injurySource": null,
+    "matchupNote": "vs LAC: 60 plays/g, 41% run, 35 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.07)",
+    "greenDot": "full",
+    "injury": "Questionable",
+    "injurySource": "nflverse W15",
     "dnpLast": false,
     "weekly": {
-     "1": 21.0,
-     "2": 18.0,
-     "3": 17.0,
-     "7": 13.0,
-     "9": 39.0,
-     "10": 46.0,
-     "11": 10.0,
-     "12": 10.0,
-     "13": 5.0,
-     "14": 24.0
+     "1": 10.0,
+     "2": 16.0,
+     "3": 14.0,
+     "4": 28.0,
+     "5": 5.0,
+     "7": 22.0,
+     "9": 28.0,
+     "10": 18.0,
+     "12": 18.0,
+     "13": 31.0,
+     "14": 9.0
     },
     "league": "substation",
-    "weeklyRank": 34,
-    "rosRank": 32,
-    "rank": 34,
-    "tier": 6,
-    "note": "green dot (Woellert W14)",
-    "prevRank": 48.0,
-    "rankChange": 14.0
+    "weeklyRank": 32,
+    "rosRank": 29,
+    "rank": 32,
+    "tier": 5,
+    "note": "injury: Questionable (nflverse W15)",
+    "prevRank": 20.0,
+    "rankChange": -12.0
    },
    {
     "id": "00-0037074",
@@ -5432,13 +5354,13 @@
      "14": 10.0
     },
     "league": "lab",
-    "weeklyRank": 35,
-    "rosRank": 26,
-    "rank": 35,
-    "tier": 6,
+    "weeklyRank": 33,
+    "rosRank": 25,
+    "rank": 33,
+    "tier": 5,
     "note": "",
-    "prevRank": 14.0,
-    "rankChange": -21.0
+    "prevRank": 35.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0029607",
@@ -5507,13 +5429,13 @@
      "14": 14.0
     },
     "league": "ttab",
-    "weeklyRank": 36,
+    "weeklyRank": 34,
     "rosRank": 42,
-    "rank": 36,
+    "rank": 34,
     "tier": 6,
     "note": "",
-    "prevRank": 42.0,
-    "rankChange": 6.0
+    "prevRank": 36.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0035707",
@@ -5574,13 +5496,13 @@
      "14": 17.0
     },
     "league": "substation",
-    "weeklyRank": 37,
-    "rosRank": 34,
-    "rank": 37,
+    "weeklyRank": 35,
+    "rosRank": 33,
+    "rank": 35,
     "tier": 6,
     "note": "riser: 17.3 FP/G last 3 vs 5.7 earlier; snaps up to 100%",
-    "prevRank": 40.0,
-    "rankChange": 3.0
+    "prevRank": 37.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0040738",
@@ -5648,13 +5570,13 @@
      "14": 16.0
     },
     "league": "lab",
-    "weeklyRank": 38,
+    "weeklyRank": 36,
     "rosRank": 40,
-    "rank": 38,
+    "rank": 36,
     "tier": 6,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 38.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0036323",
@@ -5723,13 +5645,13 @@
      "14": 21.0
     },
     "league": "ttab",
-    "weeklyRank": 39,
+    "weeklyRank": 37,
     "rosRank": 39,
-    "rank": 39,
+    "rank": 37,
     "tier": 6,
     "note": "green dot (Woellert W14)",
-    "prevRank": 46.0,
-    "rankChange": 7.0
+    "prevRank": 39.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0035386",
@@ -5796,13 +5718,13 @@
      "14": 12.0
     },
     "league": "newman",
-    "weeklyRank": 40,
+    "weeklyRank": 38,
     "rosRank": 46,
-    "rank": 40,
+    "rank": 38,
     "tier": 6,
     "note": "riser: 17.3 FP/G last 3 vs 8.4 earlier; green dot (Woellert W14)",
-    "prevRank": 43.0,
-    "rankChange": 3.0
+    "prevRank": 40.0,
+    "rankChange": 2.0
    },
    {
     "id": "00-0040157",
@@ -5871,13 +5793,85 @@
      "14": 14.0
     },
     "league": "pocket",
-    "weeklyRank": 41,
+    "weeklyRank": 39,
     "rosRank": 41,
-    "rank": 41,
+    "rank": 39,
     "tier": 6,
     "note": "green dot (Woellert W14)",
-    "prevRank": 29.0,
-    "rankChange": -12.0
+    "prevRank": 41.0,
+    "rankChange": 2.0
+   },
+   {
+    "id": "00-0035316",
+    "player": "Kaden Elliss",
+    "pos": "LB",
+    "nflPos": "LB",
+    "team": "NO",
+    "opp": "TB",
+    "bye": false,
+    "gp": 10,
+    "fpgSeason": 20.3,
+    "fpgL3": 13.0,
+    "proj": 16.3,
+    "rosPts": 52.1,
+    "rosPPG": 17.37,
+    "rosSOS": 1.034,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 1.0,
+    "snapShareL3": 1.0,
+    "snapShareLast": 1.0,
+    "tackleOpp": 0.12,
+    "tacklesPerSnap": 0.112,
+    "passRushProxy": 0.041,
+    "matchup": 1.071,
+    "matchupDetail": {
+     "opp": "TB",
+     "oppPlaysPG": 63.5,
+     "oppDropbacksPG": 36.3,
+     "oppRunPG": 27.2,
+     "oppPassRate": 0.571,
+     "oppSackRate": 0.091,
+     "oppPressureProxyRate": 0.148,
+     "oppCompletionsPG": 19.3,
+     "oppTklPtsToLBPG": 36.8,
+     "oppBallPlaysPG": 5.0,
+     "factors": {
+      "tackle": 1.155,
+      "rush": 0.942,
+      "ball": 0.935
+     },
+     "mix": {
+      "tackle": 0.83,
+      "rush": 0.14,
+      "ball": 0.03
+     }
+    },
+    "matchupNote": "vs TB: 64 plays/g, 43% run, 37 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.07)",
+    "greenDot": "green",
+    "injury": "Questionable",
+    "injurySource": "nflverse W15",
+    "dnpLast": false,
+    "weekly": {
+     "1": 21.0,
+     "2": 18.0,
+     "3": 17.0,
+     "7": 13.0,
+     "9": 39.0,
+     "10": 46.0,
+     "11": 10.0,
+     "12": 10.0,
+     "13": 5.0,
+     "14": 24.0
+    },
+    "league": "substation",
+    "weeklyRank": 40,
+    "rosRank": 37,
+    "rank": 40,
+    "tier": 6,
+    "note": "injury: Questionable (nflverse W15); green dot (Woellert W14)",
+    "prevRank": 34.0,
+    "rankChange": -6.0
    },
    {
     "id": "00-0037587",
@@ -5945,13 +5939,13 @@
      "14": 29.0
     },
     "league": "lab",
-    "weeklyRank": 42,
+    "weeklyRank": 41,
     "rosRank": 43,
-    "rank": 42,
+    "rank": 41,
     "tier": 6,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 42.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0039812",
@@ -6018,13 +6012,13 @@
      "14": 7.0
     },
     "league": "newman",
-    "weeklyRank": 43,
+    "weeklyRank": 42,
     "rosRank": 30,
-    "rank": 43,
+    "rank": 42,
     "tier": 6,
     "note": "riser: 22.7 FP/G last 3 vs 12.9 earlier",
-    "prevRank": 16.0,
-    "rankChange": -27.0
+    "prevRank": 43.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0036409",
@@ -6093,13 +6087,13 @@
      "14": 18.0
     },
     "league": "eddies",
-    "weeklyRank": 44,
-    "rosRank": 33,
-    "rank": 44,
-    "tier": 7,
+    "weeklyRank": 43,
+    "rosRank": 32,
+    "rank": 43,
+    "tier": 6,
     "note": "",
-    "prevRank": 25.0,
-    "rankChange": -19.0
+    "prevRank": 44.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0034302",
@@ -6166,13 +6160,13 @@
      "14": 12.0
     },
     "league": "eddies",
-    "weeklyRank": 45,
+    "weeklyRank": 44,
     "rosRank": 45,
-    "rank": 45,
+    "rank": 44,
     "tier": 7,
     "note": "green dot (Woellert W14)",
-    "prevRank": 24.0,
-    "rankChange": -21.0
+    "prevRank": 45.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0037596",
@@ -6240,14 +6234,14 @@
      "12": 6.0,
      "13": 16.0
     },
-    "league": "FREE",
-    "weeklyRank": 46,
-    "rosRank": 50,
-    "rank": 46,
+    "league": "hyper",
+    "weeklyRank": 45,
+    "rosRank": 48,
+    "rank": 45,
     "tier": 7,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 46.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0040011",
@@ -6314,84 +6308,85 @@
      "13": 15.0
     },
     "league": "hyper",
-    "weeklyRank": 47,
-    "rosRank": 49,
-    "rank": 47,
-    "tier": 7,
-    "note": "green dot (Woellert W14)",
-    "prevRank": null,
-    "rankChange": null
-   },
-   {
-    "id": "00-0038599",
-    "player": "Henry To'oTo'o",
-    "pos": "LB",
-    "nflPos": "LB",
-    "team": "HOU",
-    "opp": "JAX",
-    "bye": false,
-    "gp": 9,
-    "fpgSeason": 14.67,
-    "fpgL3": 15.67,
-    "proj": 15.3,
-    "rosPts": 45.5,
-    "rosPPG": 15.16,
-    "rosSOS": 0.921,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.969,
-    "snapShareL3": 1.0,
-    "snapShareLast": 1.0,
-    "tackleOpp": 0.107,
-    "tacklesPerSnap": 0.104,
-    "passRushProxy": 0.013,
-    "matchup": 0.934,
-    "matchupDetail": {
-     "opp": "JAX",
-     "oppPlaysPG": 60.2,
-     "oppDropbacksPG": 34.0,
-     "oppRunPG": 26.2,
-     "oppPassRate": 0.564,
-     "oppSackRate": 0.045,
-     "oppPressureProxyRate": 0.143,
-     "oppCompletionsPG": 19.8,
-     "oppTklPtsToLBPG": 28.2,
-     "oppBallPlaysPG": 7.0,
-     "factors": {
-      "tackle": 0.883,
-      "rush": 0.847,
-      "ball": 1.309
-     },
-     "mix": {
-      "tackle": 0.91,
-      "rush": 0.06,
-      "ball": 0.02
-     }
-    },
-    "matchupNote": "vs JAX: 60 plays/g, 44% run, 28 LB tkl pts/g allowed (lg 32) \u2192 tough (x0.93)",
-    "greenDot": "green",
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 3.0,
-     "6": 18.0,
-     "7": 24.0,
-     "9": 15.0,
-     "10": 12.0,
-     "11": 13.0,
-     "12": 7.0,
-     "13": 14.0,
-     "14": 26.0
-    },
-    "league": "saltese",
-    "weeklyRank": 48,
-    "rosRank": 48,
-    "rank": 48,
+    "weeklyRank": 46,
+    "rosRank": 47,
+    "rank": 46,
     "tier": 7,
     "note": "green dot (Woellert W14)",
     "prevRank": 47.0,
-    "rankChange": -1.0
+    "rankChange": 1.0
+   },
+   {
+    "id": "00-0039826",
+    "player": "Jeremiah Trotter Jr.",
+    "pos": "LB",
+    "nflPos": "LB",
+    "team": "PHI",
+    "opp": "SEA",
+    "bye": false,
+    "gp": 10,
+    "fpgSeason": 20.1,
+    "fpgL3": 23.67,
+    "proj": 15.1,
+    "rosPts": 64.5,
+    "rosPPG": 21.51,
+    "rosSOS": 1.022,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.589,
+    "snapShareL3": 0.777,
+    "snapShareLast": 0.33,
+    "tackleOpp": 0.12,
+    "tacklesPerSnap": 0.186,
+    "passRushProxy": 0.018,
+    "matchup": 1.046,
+    "matchupDetail": {
+     "opp": "SEA",
+     "oppPlaysPG": 59.9,
+     "oppDropbacksPG": 31.9,
+     "oppRunPG": 28.0,
+     "oppPassRate": 0.533,
+     "oppSackRate": 0.082,
+     "oppPressureProxyRate": 0.19,
+     "oppCompletionsPG": 18.4,
+     "oppTklPtsToLBPG": 34.4,
+     "oppBallPlaysPG": 5.31,
+     "factors": {
+      "tackle": 1.078,
+      "rush": 1.063,
+      "ball": 0.992
+     },
+     "mix": {
+      "tackle": 0.93,
+      "rush": 0.06,
+      "ball": 0.01
+     }
+    },
+    "matchupNote": "vs SEA: 60 plays/g, 47% run, 34 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.05)",
+    "greenDot": "full",
+    "injury": null,
+    "injurySource": null,
+    "dnpLast": true,
+    "weekly": {
+     "1": 4.0,
+     "2": 4.0,
+     "4": 37.0,
+     "6": 17.0,
+     "7": 11.0,
+     "8": 22.0,
+     "9": 35.0,
+     "11": 28.0,
+     "12": 38.0,
+     "13": 5.0
+    },
+    "league": "newman",
+    "weeklyRank": 47,
+    "rosRank": 15,
+    "rank": 47,
+    "tier": 7,
+    "note": "did not play W14 \u2014 check status (proj cut 25%); snaps down to 33%",
+    "prevRank": 157.0,
+    "rankChange": 110.0
    },
    {
     "id": "00-0034874",
@@ -6460,85 +6455,13 @@
      "14": 5.0
     },
     "league": "newman",
-    "weeklyRank": 49,
+    "weeklyRank": 48,
     "rosRank": 44,
-    "rank": 49,
+    "rank": 48,
     "tier": 7,
     "note": "green dot (Woellert W14)",
-    "prevRank": 19.0,
-    "rankChange": -30.0
-   },
-   {
-    "id": "00-0039826",
-    "player": "Jeremiah Trotter Jr.",
-    "pos": "LB",
-    "nflPos": "LB",
-    "team": "PHI",
-    "opp": "SEA",
-    "bye": false,
-    "gp": 10,
-    "fpgSeason": 20.1,
-    "fpgL3": 23.67,
-    "proj": 0.0,
-    "rosPts": 45.5,
-    "rosPPG": 15.16,
-    "rosSOS": 1.022,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.589,
-    "snapShareL3": 0.777,
-    "snapShareLast": 0.33,
-    "tackleOpp": 0.12,
-    "tacklesPerSnap": 0.186,
-    "passRushProxy": 0.018,
-    "matchup": 1.046,
-    "matchupDetail": {
-     "opp": "SEA",
-     "oppPlaysPG": 59.9,
-     "oppDropbacksPG": 31.9,
-     "oppRunPG": 28.0,
-     "oppPassRate": 0.533,
-     "oppSackRate": 0.082,
-     "oppPressureProxyRate": 0.19,
-     "oppCompletionsPG": 18.4,
-     "oppTklPtsToLBPG": 34.4,
-     "oppBallPlaysPG": 5.31,
-     "factors": {
-      "tackle": 1.078,
-      "rush": 1.063,
-      "ball": 0.992
-     },
-     "mix": {
-      "tackle": 0.93,
-      "rush": 0.06,
-      "ball": 0.01
-     }
-    },
-    "matchupNote": "vs SEA: 60 plays/g, 47% run, 34 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.05)",
-    "greenDot": "full",
-    "injury": "Out",
-    "injurySource": "Fantrax flag (HQ rosters Dec 14 5:56 AM PT + Dec 14 PM drops)",
-    "dnpLast": true,
-    "weekly": {
-     "1": 4.0,
-     "2": 4.0,
-     "4": 37.0,
-     "6": 17.0,
-     "7": 11.0,
-     "8": 22.0,
-     "9": 35.0,
-     "11": 28.0,
-     "12": 38.0,
-     "13": 5.0
-    },
-    "league": "newman",
-    "weeklyRank": 157,
-    "rosRank": 47,
-    "rank": 157,
-    "tier": 8,
-    "note": "injury: Out (Fantrax flag (HQ rosters Dec 14 5:56 AM PT + Dec 14 PM drops)); snaps down to 33%",
-    "prevRank": 36.0,
-    "rankChange": -121.0
+    "prevRank": 49.0,
+    "rankChange": 1.0
    }
   ],
   "DB": [
@@ -6614,8 +6537,8 @@
     "rank": 1,
     "tier": 1,
     "note": "riser: 27.0 FP/G last 3 vs 19.4 earlier; green dot (Woellert W14)",
-    "prevRank": 10.0,
-    "rankChange": 9.0
+    "prevRank": 1.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0041538",
@@ -6689,8 +6612,8 @@
     "rank": 2,
     "tier": 2,
     "note": "riser: 29.0 FP/G last 3 vs 17.7 earlier",
-    "prevRank": 4.0,
-    "rankChange": 2.0
+    "prevRank": 2.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0034465",
@@ -6764,8 +6687,8 @@
     "rank": 3,
     "tier": 3,
     "note": "riser: 27.3 FP/G last 3 vs 15.7 earlier",
-    "prevRank": 1.0,
-    "rankChange": -2.0
+    "prevRank": 3.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0038554",
@@ -6839,8 +6762,8 @@
     "rank": 4,
     "tier": 4,
     "note": "riser: 26.0 FP/G last 3 vs 13.2 earlier; snaps up to 100%",
-    "prevRank": 8.0,
-    "rankChange": 4.0
+    "prevRank": 4.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0038588",
@@ -6905,14 +6828,14 @@
      "13": 21.0,
      "14": 36.0
     },
-    "league": "FREE",
+    "league": "eddies",
     "weeklyRank": 5,
     "rosRank": 10,
     "rank": 5,
     "tier": 4,
     "note": "riser: 23.0 FP/G last 3 vs 3.9 earlier; snaps up to 100%",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 5.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0039846",
@@ -6986,8 +6909,8 @@
     "rank": 6,
     "tier": 4,
     "note": "riser: 22.3 FP/G last 3 vs 15.8 earlier",
-    "prevRank": 11.0,
-    "rankChange": 5.0
+    "prevRank": 6.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0038038",
@@ -7061,8 +6984,8 @@
     "rank": 7,
     "tier": 4,
     "note": "",
-    "prevRank": 5.0,
-    "rankChange": -2.0
+    "prevRank": 7.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0041063",
@@ -7134,8 +7057,8 @@
     "rank": 8,
     "tier": 4,
     "note": "riser: 21.0 FP/G last 3 vs 14.2 earlier; snaps up to 100%",
-    "prevRank": 2.0,
-    "rankChange": -6.0
+    "prevRank": 8.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0037130",
@@ -7207,8 +7130,8 @@
     "rank": 9,
     "tier": 4,
     "note": "riser: 19.7 FP/G last 3 vs 14.6 earlier",
-    "prevRank": 53.0,
-    "rankChange": 44.0
+    "prevRank": 9.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0039141",
@@ -7277,8 +7200,8 @@
     "rank": 10,
     "tier": 4,
     "note": "riser: 21.0 FP/G last 3 vs 12.6 earlier; snaps up to 100%",
-    "prevRank": 22.0,
-    "rankChange": 12.0
+    "prevRank": 10.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0039813",
@@ -7352,8 +7275,8 @@
     "rank": 11,
     "tier": 4,
     "note": "",
-    "prevRank": 3.0,
-    "rankChange": -8.0
+    "prevRank": 11.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0040143",
@@ -7426,8 +7349,8 @@
     "rank": 12,
     "tier": 4,
     "note": "snaps up to 98%",
-    "prevRank": 32.0,
-    "rankChange": 20.0
+    "prevRank": 12.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0035133",
@@ -7501,8 +7424,8 @@
     "rank": 13,
     "tier": 4,
     "note": "riser: 21.3 FP/G last 3 vs 16.1 earlier",
-    "prevRank": 9.0,
-    "rankChange": -4.0
+    "prevRank": 13.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0034675",
@@ -7576,8 +7499,8 @@
     "rank": 14,
     "tier": 5,
     "note": "riser: 19.3 FP/G last 3 vs 15.3 earlier",
-    "prevRank": 13.0,
-    "rankChange": -1.0
+    "prevRank": 14.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0037667",
@@ -7642,8 +7565,8 @@
     "rank": 15,
     "tier": 5,
     "note": "riser: 20.0 FP/G last 3 vs 4.0 earlier; sleeper: unrostered with a top-half projection",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 15.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0034789",
@@ -7714,8 +7637,8 @@
     "rank": 16,
     "tier": 5,
     "note": "",
-    "prevRank": 24.0,
-    "rankChange": 8.0
+    "prevRank": 16.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0035699",
@@ -7788,8 +7711,8 @@
     "rank": 17,
     "tier": 5,
     "note": "riser: 21.0 FP/G last 3 vs 14.0 earlier; snaps up to 100%",
-    "prevRank": 14.0,
-    "rankChange": -3.0
+    "prevRank": 17.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0036587",
@@ -7862,8 +7785,8 @@
     "rank": 18,
     "tier": 5,
     "note": "riser: 19.3 FP/G last 3 vs 9.7 earlier; snaps up to 100%",
-    "prevRank": 12.0,
-    "rankChange": -6.0
+    "prevRank": 18.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0036388",
@@ -7937,8 +7860,8 @@
     "rank": 19,
     "tier": 5,
     "note": "riser: 20.7 FP/G last 3 vs 15.6 earlier",
-    "prevRank": 28.0,
-    "rankChange": 9.0
+    "prevRank": 19.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0039343",
@@ -8012,8 +7935,8 @@
     "rank": 20,
     "tier": 5,
     "note": "",
-    "prevRank": 49.0,
-    "rankChange": 29.0
+    "prevRank": 20.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0037616",
@@ -8084,8 +8007,8 @@
     "rank": 21,
     "tier": 5,
     "note": "",
-    "prevRank": 34.0,
-    "rankChange": 13.0
+    "prevRank": 21.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0037193",
@@ -8154,12 +8077,12 @@
     },
     "league": "FREE",
     "weeklyRank": 22,
-    "rosRank": 24,
+    "rosRank": 25,
     "rank": 22,
     "tier": 5,
     "note": "riser: 19.7 FP/G last 3 vs 12.6 earlier; sleeper: unrostered with a top-half projection",
-    "prevRank": 39.0,
-    "rankChange": 17.0
+    "prevRank": 22.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0035795",
@@ -8228,12 +8151,84 @@
     },
     "league": "FREE",
     "weeklyRank": 23,
-    "rosRank": 31,
+    "rosRank": 32,
     "rank": 23,
     "tier": 5,
     "note": "riser: 16.3 FP/G last 3 vs 12.1 earlier; snaps up to 100%",
-    "prevRank": 17.0,
-    "rankChange": -6.0
+    "prevRank": 23.0,
+    "rankChange": 0.0
+   },
+   {
+    "id": "00-0036375",
+    "player": "Amik Robertson",
+    "pos": "DB",
+    "nflPos": "CB",
+    "team": "WAS",
+    "opp": "ATL",
+    "bye": false,
+    "gp": 10,
+    "fpgSeason": 17.7,
+    "fpgL3": 16.33,
+    "proj": 16.4,
+    "rosPts": 49.4,
+    "rosPPG": 16.46,
+    "rosSOS": 1.008,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.981,
+    "snapShareL3": 0.963,
+    "snapShareLast": 0.95,
+    "tackleOpp": 0.094,
+    "tacklesPerSnap": 0.092,
+    "passRushProxy": 0.0,
+    "matchup": 1.003,
+    "matchupDetail": {
+     "opp": "ATL",
+     "oppPlaysPG": 58.8,
+     "oppDropbacksPG": 34.2,
+     "oppRunPG": 24.6,
+     "oppPassRate": 0.582,
+     "oppSackRate": 0.054,
+     "oppPressureProxyRate": 0.092,
+     "oppCompletionsPG": 18.4,
+     "oppTklPtsToDBPG": 40.1,
+     "oppBallPlaysPG": 6.46,
+     "factors": {
+      "tackle": 0.966,
+      "rush": 0.551,
+      "ball": 1.208
+     },
+     "mix": {
+      "tackle": 0.84,
+      "rush": 0.0,
+      "ball": 0.16
+     }
+    },
+    "matchupNote": "vs ATL: 34 dropbacks/g, 18 cmp/g, 40 DB tkl pts/g allowed (lg 41) \u2192 neutral (x1.00)",
+    "greenDot": null,
+    "injury": null,
+    "injurySource": null,
+    "dnpLast": false,
+    "weekly": {
+     "1": 12.0,
+     "2": 19.0,
+     "3": 28.0,
+     "4": 22.0,
+     "5": 19.0,
+     "6": 13.0,
+     "8": 15.0,
+     "9": 6.0,
+     "10": 21.0,
+     "14": 22.0
+    },
+    "league": "goats",
+    "weeklyRank": 24,
+    "rosRank": 24,
+    "rank": 24,
+    "tier": 6,
+    "note": "",
+    "prevRank": null,
+    "rankChange": null
    },
    {
     "id": "00-0034974",
@@ -8301,13 +8296,13 @@
      "14": 25.0
     },
     "league": "FREE",
-    "weeklyRank": 24,
-    "rosRank": 25,
-    "rank": 24,
+    "weeklyRank": 25,
+    "rosRank": 26,
+    "rank": 25,
     "tier": 6,
-    "note": "riser: 18.3 FP/G last 3 vs 13.8 earlier; sleeper: unrostered with a top-half projection",
-    "prevRank": null,
-    "rankChange": null
+    "note": "riser: 18.3 FP/G last 3 vs 13.8 earlier",
+    "prevRank": 24.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0038125",
@@ -8375,14 +8370,14 @@
      "13": 20.0,
      "14": 11.0
     },
-    "league": "morningside",
-    "weeklyRank": 25,
+    "league": "FREE",
+    "weeklyRank": 26,
     "rosRank": 21,
-    "rank": 25,
+    "rank": 26,
     "tier": 6,
     "note": "riser: 18.0 FP/G last 3 vs 13.7 earlier; snaps up to 99%",
     "prevRank": 25.0,
-    "rankChange": 0.0
+    "rankChange": -1.0
    },
    {
     "id": "00-0041076",
@@ -8450,13 +8445,13 @@
      "14": 7.0
     },
     "league": "FREE",
-    "weeklyRank": 26,
-    "rosRank": 30,
-    "rank": 26,
+    "weeklyRank": 27,
+    "rosRank": 31,
+    "rank": 27,
     "tier": 6,
     "note": "riser: 16.7 FP/G last 3 vs 11.7 earlier; snaps up to 100%",
-    "prevRank": 6.0,
-    "rankChange": -20.0
+    "prevRank": 26.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0038560",
@@ -8525,13 +8520,13 @@
      "14": 16.0
     },
     "league": "newman",
-    "weeklyRank": 27,
-    "rosRank": 26,
-    "rank": 27,
+    "weeklyRank": 28,
+    "rosRank": 27,
+    "rank": 28,
     "tier": 6,
     "note": "",
-    "prevRank": 45.0,
-    "rankChange": 18.0
+    "prevRank": 27.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0040148",
@@ -8599,14 +8594,14 @@
      "13": 30.0,
      "14": 14.0
     },
-    "league": "hyper",
-    "weeklyRank": 28,
+    "league": "ultron",
+    "weeklyRank": 29,
     "rosRank": 20,
-    "rank": 28,
+    "rank": 29,
     "tier": 6,
     "note": "",
-    "prevRank": 36.0,
-    "rankChange": 8.0
+    "prevRank": 28.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0039872",
@@ -8675,13 +8670,13 @@
      "14": 19.0
     },
     "league": "lab",
-    "weeklyRank": 29,
-    "rosRank": 33,
-    "rank": 29,
+    "weeklyRank": 30,
+    "rosRank": 34,
+    "rank": 30,
     "tier": 6,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 29.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0036221",
@@ -8748,13 +8743,13 @@
      "14": 22.0
     },
     "league": "pocket",
-    "weeklyRank": 30,
-    "rosRank": 32,
-    "rank": 30,
+    "weeklyRank": 31,
+    "rosRank": 33,
+    "rank": 31,
     "tier": 6,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 30.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0040718",
@@ -8823,13 +8818,13 @@
      "14": 27.0
     },
     "league": "hyper",
-    "weeklyRank": 31,
-    "rosRank": 29,
-    "rank": 31,
+    "weeklyRank": 32,
+    "rosRank": 30,
+    "rank": 32,
     "tier": 6,
     "note": "riser: 16.7 FP/G last 3 vs 12.1 earlier; snaps up to 100%",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 31.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0039234",
@@ -8892,13 +8887,13 @@
      "14": 15.0
     },
     "league": "FREE",
-    "weeklyRank": 32,
-    "rosRank": 34,
-    "rank": 32,
+    "weeklyRank": 33,
+    "rosRank": 35,
+    "rank": 33,
     "tier": 6,
     "note": "riser: 18.7 FP/G last 3 vs 6.6 earlier",
-    "prevRank": 48.0,
-    "rankChange": 16.0
+    "prevRank": 32.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0036937",
@@ -8960,13 +8955,13 @@
      "14": 14.0
     },
     "league": "FREE",
-    "weeklyRank": 33,
-    "rosRank": 28,
-    "rank": 33,
-    "tier": 6,
+    "weeklyRank": 34,
+    "rosRank": 29,
+    "rank": 34,
+    "tier": 7,
     "note": "riser: 15.7 FP/G last 3 vs 11.0 earlier; snaps up to 100%",
-    "prevRank": 37.0,
-    "rankChange": 4.0
+    "prevRank": 33.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0033890",
@@ -9035,13 +9030,13 @@
      "13": 4.0
     },
     "league": "slumlords",
-    "weeklyRank": 34,
-    "rosRank": 27,
-    "rank": 34,
+    "weeklyRank": 35,
+    "rosRank": 28,
+    "rank": 35,
     "tier": 7,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 34.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0037246",
@@ -9107,14 +9102,14 @@
      "13": 13.0,
      "14": 16.0
     },
-    "league": "eddies",
-    "weeklyRank": 35,
+    "league": "hyper",
+    "weeklyRank": 36,
     "rosRank": 36,
-    "rank": 35,
+    "rank": 36,
     "tier": 7,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 35.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0036349",
@@ -9182,14 +9177,14 @@
      "13": 11.0,
      "14": 30.0
     },
-    "league": "FREE",
-    "weeklyRank": 36,
-    "rosRank": 40,
-    "rank": 36,
+    "league": "hyper",
+    "weeklyRank": 37,
+    "rosRank": 42,
+    "rank": 37,
     "tier": 7,
     "note": "riser: 15.0 FP/G last 3 vs 10.1 earlier",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 36.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0041393",
@@ -9257,13 +9252,13 @@
      "14": 14.0
     },
     "league": "FREE",
-    "weeklyRank": 37,
-    "rosRank": 38,
-    "rank": 37,
+    "weeklyRank": 38,
+    "rosRank": 40,
+    "rank": 38,
     "tier": 7,
     "note": "riser: 18.0 FP/G last 3 vs 8.8 earlier; snaps up to 100%",
-    "prevRank": 18.0,
-    "rankChange": -19.0
+    "prevRank": 37.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0034856",
@@ -9332,84 +9327,13 @@
      "14": 15.0
     },
     "league": "FREE",
-    "weeklyRank": 38,
-    "rosRank": 50,
-    "rank": 38,
-    "tier": 7,
-    "note": "riser: 17.7 FP/G last 3 vs 13.6 earlier",
-    "prevRank": null,
-    "rankChange": null
-   },
-   {
-    "id": "00-0038628",
-    "player": "DeMarcco Hellams",
-    "pos": "DB",
-    "nflPos": "SAF",
-    "team": "ATL",
-    "opp": "WAS",
-    "bye": false,
-    "gp": 9,
-    "fpgSeason": 8.44,
-    "fpgL3": 17.0,
-    "proj": 14.6,
-    "rosPts": 44.3,
-    "rosPPG": 14.75,
-    "rosSOS": 1.018,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.3,
-    "snapShareL3": 0.807,
-    "snapShareLast": 0.66,
-    "tackleOpp": 0.063,
-    "tacklesPerSnap": 0.204,
-    "passRushProxy": 0.0,
-    "matchup": 0.937,
-    "matchupDetail": {
-     "opp": "WAS",
-     "oppPlaysPG": 60.2,
-     "oppDropbacksPG": 37.7,
-     "oppRunPG": 22.5,
-     "oppPassRate": 0.626,
-     "oppSackRate": 0.063,
-     "oppPressureProxyRate": 0.151,
-     "oppCompletionsPG": 19.8,
-     "oppTklPtsToDBPG": 37.7,
-     "oppBallPlaysPG": 3.85,
-     "factors": {
-      "tackle": 0.909,
-      "rush": 0.995,
-      "ball": 0.719
-     },
-     "mix": {
-      "tackle": 0.93,
-      "rush": 0.0,
-      "ball": 0.07
-     }
-    },
-    "matchupNote": "vs WAS: 38 dropbacks/g, 20 cmp/g, 38 DB tkl pts/g allowed (lg 41) \u2192 tough (x0.94)",
-    "greenDot": null,
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 2.0,
-     "4": 9.0,
-     "5": 1.0,
-     "6": 4.0,
-     "7": 4.0,
-     "9": 5.0,
-     "10": 24.0,
-     "13": 15.0,
-     "14": 12.0
-    },
-    "league": "ultron",
     "weeklyRank": 39,
-    "rosRank": 35,
+    "rosRank": 52,
     "rank": 39,
     "tier": 7,
-    "note": "riser: 17.0 FP/G last 3 vs 7.0 earlier; snaps up to 66%",
-    "prevRank": 47.0,
-    "rankChange": 8.0
+    "note": "riser: 17.7 FP/G last 3 vs 13.6 earlier",
+    "prevRank": 38.0,
+    "rankChange": -1.0
    },
    {
     "id": "00-0038123",
@@ -9479,12 +9403,12 @@
     },
     "league": "pocket",
     "weeklyRank": 40,
-    "rosRank": 41,
+    "rosRank": 43,
     "rank": 40,
     "tier": 7,
     "note": "",
-    "prevRank": 43.0,
-    "rankChange": 3.0
+    "prevRank": 40.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0040865",
@@ -9554,12 +9478,12 @@
     },
     "league": "ttab",
     "weeklyRank": 41,
-    "rosRank": 37,
+    "rosRank": 38,
     "rank": 41,
     "tier": 7,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 41.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0033132",
@@ -9629,12 +9553,12 @@
     },
     "league": "goats",
     "weeklyRank": 42,
-    "rosRank": 42,
+    "rosRank": 44,
     "rank": 42,
     "tier": 7,
     "note": "",
-    "prevRank": 29.0,
-    "rankChange": -13.0
+    "prevRank": 42.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0036974",
@@ -9702,12 +9626,12 @@
     },
     "league": "FREE",
     "weeklyRank": 43,
-    "rosRank": 46,
+    "rosRank": 48,
     "rank": 43,
     "tier": 7,
     "note": "",
-    "prevRank": 20.0,
-    "rankChange": -23.0
+    "prevRank": 43.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0036292",
@@ -9776,12 +9700,12 @@
     },
     "league": "FREE",
     "weeklyRank": 44,
-    "rosRank": 43,
+    "rosRank": 45,
     "rank": 44,
     "tier": 8,
     "note": "riser: 18.3 FP/G last 3 vs 11.9 earlier",
-    "prevRank": 23.0,
-    "rankChange": -21.0
+    "prevRank": 44.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0041060",
@@ -9848,81 +9772,12 @@
     },
     "league": "FREE",
     "weeklyRank": 45,
-    "rosRank": 39,
+    "rosRank": 41,
     "rank": 45,
     "tier": 8,
     "note": "riser: 15.3 FP/G last 3 vs 10.0 earlier; snaps up to 96%",
-    "prevRank": null,
-    "rankChange": null
-   },
-   {
-    "id": "00-0041370",
-    "player": "Wydett Williams Jr.",
-    "pos": "DB",
-    "nflPos": "SAF",
-    "team": "ARI",
-    "opp": "NYJ",
-    "bye": false,
-    "gp": 7,
-    "fpgSeason": 8.71,
-    "fpgL3": 14.67,
-    "proj": 14.0,
-    "rosPts": 40.6,
-    "rosPPG": 13.55,
-    "rosSOS": 1.021,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.64,
-    "snapShareL3": 0.973,
-    "snapShareLast": 0.94,
-    "tackleOpp": 0.066,
-    "tacklesPerSnap": 0.099,
-    "passRushProxy": 0.0,
-    "matchup": 0.993,
-    "matchupDetail": {
-     "opp": "NYJ",
-     "oppPlaysPG": 59.4,
-     "oppDropbacksPG": 34.5,
-     "oppRunPG": 24.8,
-     "oppPassRate": 0.582,
-     "oppSackRate": 0.08,
-     "oppPressureProxyRate": 0.174,
-     "oppCompletionsPG": 19.8,
-     "oppTklPtsToDBPG": 41.5,
-     "oppBallPlaysPG": 3.92,
-     "factors": {
-      "tackle": 1.001,
-      "rush": 1.049,
-      "ball": 0.733
-     },
-     "mix": {
-      "tackle": 0.95,
-      "rush": 0.0,
-      "ball": 0.05
-     }
-    },
-    "matchupNote": "vs NYJ: 34 dropbacks/g, 20 cmp/g, 42 DB tkl pts/g allowed (lg 41) \u2192 neutral (x0.99)",
-    "greenDot": null,
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "2": 0.0,
-     "3": 3.0,
-     "4": 11.0,
-     "5": 3.0,
-     "11": 5.0,
-     "12": 13.0,
-     "13": 26.0
-    },
-    "league": "FREE",
-    "weeklyRank": 46,
-    "rosRank": 52,
-    "rank": 46,
-    "tier": 8,
-    "note": "riser: 14.7 FP/G last 3 vs 4.4 earlier; snaps up to 94%",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 45.0,
+    "rankChange": 0.0
    },
    {
     "id": "00-0040133",
@@ -9991,13 +9846,13 @@
      "14": 20.0
     },
     "league": "FREE",
-    "weeklyRank": 47,
-    "rosRank": 59,
-    "rank": 47,
+    "weeklyRank": 46,
+    "rosRank": 61,
+    "rank": 46,
     "tier": 8,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 47.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0040688",
@@ -10066,13 +9921,13 @@
      "14": 13.0
     },
     "league": "morningside",
-    "weeklyRank": 48,
-    "rosRank": 49,
-    "rank": 48,
+    "weeklyRank": 47,
+    "rosRank": 51,
+    "rank": 47,
     "tier": 8,
     "note": "",
-    "prevRank": null,
-    "rankChange": null
+    "prevRank": 48.0,
+    "rankChange": 1.0
    },
    {
     "id": "00-0035632",
@@ -10140,112 +9995,103 @@
      "14": 15.0
     },
     "league": "ultron",
-    "weeklyRank": 49,
-    "rosRank": 45,
-    "rank": 49,
+    "weeklyRank": 48,
+    "rosRank": 47,
+    "rank": 48,
     "tier": 8,
     "note": "",
+    "prevRank": 49.0,
+    "rankChange": 1.0
+   },
+   {
+    "id": "00-0034790",
+    "player": "Derwin James",
+    "pos": "DB",
+    "nflPos": "FS",
+    "team": "LAC",
+    "opp": "SF",
+    "bye": false,
+    "gp": 3,
+    "fpgSeason": 15.0,
+    "fpgL3": 15.0,
+    "proj": 13.6,
+    "rosPts": 42.6,
+    "rosPPG": 14.21,
+    "rosSOS": 0.971,
+    "rosByeWeek": null,
+    "rosGames": 3,
+    "snapShare": 0.943,
+    "snapShareL3": 0.943,
+    "snapShareLast": 1.0,
+    "tackleOpp": 0.112,
+    "tacklesPerSnap": 0.109,
+    "passRushProxy": 0.0,
+    "matchup": 0.977,
+    "matchupDetail": {
+     "opp": "SF",
+     "oppPlaysPG": 58.8,
+     "oppDropbacksPG": 33.4,
+     "oppRunPG": 25.4,
+     "oppPassRate": 0.568,
+     "oppSackRate": 0.044,
+     "oppPressureProxyRate": 0.122,
+     "oppCompletionsPG": 20.8,
+     "oppTklPtsToDBPG": 40.2,
+     "oppBallPlaysPG": 4.69,
+     "factors": {
+      "tackle": 0.968,
+      "rush": 0.713,
+      "ball": 0.877
+     },
+     "mix": {
+      "tackle": 0.94,
+      "rush": 0.0,
+      "ball": 0.06
+     }
+    },
+    "matchupNote": "vs SF: 33 dropbacks/g, 21 cmp/g, 40 DB tkl pts/g allowed (lg 41) \u2192 neutral (x0.98)",
+    "greenDot": null,
+    "injury": "Questionable",
+    "injurySource": "nflverse W15",
+    "dnpLast": true,
+    "weekly": {
+     "1": 26.0,
+     "2": 12.0,
+     "3": 7.0
+    },
+    "league": "morningside",
+    "weeklyRank": 49,
+    "rosRank": 39,
+    "rank": 49,
+    "tier": 8,
+    "note": "injury: Questionable (nflverse W15)",
     "prevRank": null,
     "rankChange": null
    },
    {
-    "id": "00-0036998",
-    "player": "Jevon Holland",
+    "id": "00-0038628",
+    "player": "DeMarcco Hellams",
     "pos": "DB",
     "nflPos": "SAF",
-    "team": "NYG",
-    "opp": "CLE",
-    "bye": false,
-    "gp": 12,
-    "fpgSeason": 16.17,
-    "fpgL3": 15.0,
-    "proj": 12.9,
-    "rosPts": 41.4,
-    "rosPPG": 13.8,
-    "rosSOS": 1.013,
-    "rosByeWeek": null,
-    "rosGames": 3,
-    "snapShare": 0.988,
-    "snapShareL3": 0.953,
-    "snapShareLast": 0.86,
-    "tackleOpp": 0.085,
-    "tacklesPerSnap": 0.081,
-    "passRushProxy": 0.0,
-    "matchup": 0.97,
-    "matchupDetail": {
-     "opp": "CLE",
-     "oppPlaysPG": 61.5,
-     "oppDropbacksPG": 39.0,
-     "oppRunPG": 22.5,
-     "oppPassRate": 0.635,
-     "oppSackRate": 0.095,
-     "oppPressureProxyRate": 0.189,
-     "oppCompletionsPG": 21.4,
-     "oppTklPtsToDBPG": 42.0,
-     "oppBallPlaysPG": 4.15,
-     "factors": {
-      "tackle": 1.012,
-      "rush": 1.291,
-      "ball": 0.777
-     },
-     "mix": {
-      "tackle": 0.74,
-      "rush": 0.0,
-      "ball": 0.26
-     }
-    },
-    "matchupNote": "vs CLE: 39 dropbacks/g, 21 cmp/g, 42 DB tkl pts/g allowed (lg 41) \u2192 neutral (x0.97)",
-    "greenDot": null,
-    "injury": null,
-    "injurySource": null,
-    "dnpLast": false,
-    "weekly": {
-     "1": 13.0,
-     "2": 34.0,
-     "3": 14.0,
-     "4": 14.0,
-     "5": 4.0,
-     "6": 24.0,
-     "9": 12.0,
-     "10": 13.0,
-     "11": 21.0,
-     "12": 21.0,
-     "13": 14.0,
-     "14": 10.0
-    },
-    "league": "dongers",
-    "weeklyRank": 57,
-    "rosRank": 47,
-    "rank": 57,
-    "tier": 8,
-    "note": "snaps down to 86%",
-    "prevRank": 21.0,
-    "rankChange": -36.0
-   },
-   {
-    "id": "00-0036285",
-    "player": "A.J. Terrell",
-    "pos": "DB",
-    "nflPos": "CB",
     "team": "ATL",
     "opp": "WAS",
     "bye": false,
     "gp": 9,
-    "fpgSeason": 11.11,
-    "fpgL3": 15.0,
-    "proj": 12.5,
-    "rosPts": 41.3,
-    "rosPPG": 13.76,
-    "rosSOS": 1.014,
+    "fpgSeason": 8.44,
+    "fpgL3": 17.0,
+    "proj": 13.2,
+    "rosPts": 42.8,
+    "rosPPG": 14.26,
+    "rosSOS": 1.018,
     "rosByeWeek": null,
     "rosGames": 3,
-    "snapShare": 0.856,
-    "snapShareL3": 0.9,
-    "snapShareLast": 0.86,
-    "tackleOpp": 0.071,
-    "tacklesPerSnap": 0.079,
+    "snapShare": 0.3,
+    "snapShareL3": 0.807,
+    "snapShareLast": 0.66,
+    "tackleOpp": 0.063,
+    "tacklesPerSnap": 0.204,
     "passRushProxy": 0.0,
-    "matchup": 0.929,
+    "matchup": 0.937,
     "matchupDetail": {
      "opp": "WAS",
      "oppPlaysPG": 60.2,
@@ -10263,35 +10109,35 @@
       "ball": 0.719
      },
      "mix": {
-      "tackle": 0.86,
+      "tackle": 0.93,
       "rush": 0.0,
-      "ball": 0.14
+      "ball": 0.07
      }
     },
-    "matchupNote": "vs WAS: 38 dropbacks/g, 20 cmp/g, 38 DB tkl pts/g allowed (lg 41) \u2192 tough (x0.93)",
+    "matchupNote": "vs WAS: 38 dropbacks/g, 20 cmp/g, 38 DB tkl pts/g allowed (lg 41) \u2192 tough (x0.94)",
     "greenDot": null,
-    "injury": null,
-    "injurySource": null,
+    "injury": "Questionable",
+    "injurySource": "nflverse W15",
     "dnpLast": false,
     "weekly": {
-     "1": 13.0,
-     "2": 5.0,
-     "7": 12.0,
-     "8": 3.0,
-     "9": 6.0,
-     "10": 16.0,
-     "12": 18.0,
-     "13": 8.0,
-     "14": 19.0
+     "1": 2.0,
+     "4": 9.0,
+     "5": 1.0,
+     "6": 4.0,
+     "7": 4.0,
+     "9": 5.0,
+     "10": 24.0,
+     "13": 15.0,
+     "14": 12.0
     },
     "league": "FREE",
-    "weeklyRank": 63,
-    "rosRank": 48,
-    "rank": 63,
+    "weeklyRank": 52,
+    "rosRank": 37,
+    "rank": 52,
     "tier": 8,
-    "note": "riser: 15.0 FP/G last 3 vs 9.2 earlier",
-    "prevRank": null,
-    "rankChange": null
+    "note": "injury: Questionable (nflverse W15); riser: 17.0 FP/G last 3 vs 7.0 earlier",
+    "prevRank": 39.0,
+    "rankChange": -13.0
    },
    {
     "id": "00-0033551",
@@ -10359,245 +10205,245 @@
      "13": 10.0
     },
     "league": "FREE",
-    "weeklyRank": 73,
-    "rosRank": 44,
-    "rank": 73,
+    "weeklyRank": 75,
+    "rosRank": 46,
+    "rank": 75,
     "tier": 8,
     "note": "did not play W14 \u2014 check status (proj cut 25%); snaps up to 100%",
-    "prevRank": 26.0,
-    "rankChange": -47.0
+    "prevRank": 73.0,
+    "rankChange": -2.0
    }
   ]
  },
  "movers": {
-  "basis": "positional rank change vs the previous file (week 14) \u2014 players on bye in either week excluded",
+  "basis": "positional rank change vs the previous file (week 15) \u2014 players on bye in either week excluded",
   "up": [
-   {
-    "player": "Reed Blankenship",
-    "pos": "DB",
-    "team": "HOU",
-    "league": "doubtpfizer",
-    "prevRank": 53,
-    "weeklyRank": 9,
-    "rosRank": 9,
-    "change": 44,
-    "proj": 19.9,
-    "prevProj": 13.3,
-    "fpgL3": 19.67,
-    "matchupNote": "vs JAX: 34 dropbacks/g, 20 cmp/g, 43 DB tkl pts/g allowed (lg 41) \u2192 neutral (x1.04)"
-   },
-   {
-    "player": "Kamari Lassiter",
-    "pos": "DB",
-    "team": "HOU",
-    "league": "doubtpfizer",
-    "prevRank": 49,
-    "weeklyRank": 20,
-    "rosRank": 23,
-    "change": 29,
-    "proj": 17.3,
-    "prevProj": 13.4,
-    "fpgL3": 17.33,
-    "matchupNote": "vs JAX: 34 dropbacks/g, 20 cmp/g, 43 DB tkl pts/g allowed (lg 41) \u2192 boost (x1.06)"
-   },
-   {
-    "player": "Kendal Daniels",
-    "pos": "LB",
-    "team": "ATL",
-    "league": "ultron",
-    "prevRank": 39,
-    "weeklyRank": 11,
-    "rosRank": 12,
-    "change": 28,
-    "proj": 23.3,
-    "prevProj": 16.4,
-    "fpgL3": 19.33,
-    "matchupNote": "vs WAS: 60 plays/g, 37% run, 35 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.04)"
-   },
-   {
-    "player": "Micah Parsons",
-    "pos": "DL",
-    "team": "GB",
-    "league": "hyper",
-    "prevRank": 27,
-    "weeklyRank": 7,
-    "rosRank": 8,
-    "change": 20,
-    "proj": 19.0,
-    "prevProj": 13.3,
-    "fpgL3": 16.67,
-    "matchupNote": "vs MIA OL: 8.8% sack / 16% hit rate allowed (lg 6.5%/16%), 35 DB/g \u2192 neutral (x1.04)"
-   },
-   {
-    "player": "Jacob Parrish",
-    "pos": "DB",
-    "team": "TB",
-    "league": "lab",
-    "prevRank": 32,
-    "weeklyRank": 12,
-    "rosRank": 16,
-    "change": 20,
-    "proj": 18.2,
-    "prevProj": 15.1,
-    "fpgL3": 16.0,
-    "matchupNote": "vs NO: 42 dropbacks/g, 24 cmp/g, 47 DB tkl pts/g allowed (lg 41) \u2192 boost (x1.09)"
-   },
-   {
-    "player": "Derrick Moore",
-    "pos": "DL",
-    "team": "DET",
-    "league": "FREE",
-    "prevRank": 30,
-    "weeklyRank": 10,
-    "rosRank": 15,
-    "change": 20,
-    "proj": 16.0,
-    "prevProj": 13.0,
-    "fpgL3": 15.67,
-    "matchupNote": "vs MIN OL: 7.0% sack / 16% hit rate allowed (lg 6.5%/16%), 35 DB/g \u2192 neutral (x1.04)"
-   },
-   {
-    "player": "Jordan Battle",
-    "pos": "DB",
-    "team": "CIN",
-    "league": "newman",
-    "prevRank": 45,
-    "weeklyRank": 27,
-    "rosRank": 26,
-    "change": 18,
-    "proj": 15.8,
-    "prevProj": 13.7,
-    "fpgL3": 16.0,
-    "matchupNote": "vs CAR: 40 dropbacks/g, 23 cmp/g, 42 DB tkl pts/g allowed (lg 41) \u2192 neutral (x1.01)"
-   },
-   {
-    "player": "Nolan Smith",
-    "pos": "DL",
-    "team": "PHI",
-    "league": "ttab",
-    "prevRank": 31,
-    "weeklyRank": 13,
-    "rosRank": 18,
-    "change": 18,
-    "proj": 15.6,
-    "prevProj": 17.4,
-    "fpgL3": 17.33,
-    "matchupNote": "vs SEA OL: 8.2% sack / 19% hit rate allowed (lg 6.5%/16%), 32 DB/g \u2192 neutral (x1.05)"
-   }
-  ],
-  "down": [
    {
     "player": "Jeremiah Trotter Jr.",
     "pos": "LB",
     "team": "PHI",
     "league": "newman",
-    "prevRank": 36,
-    "weeklyRank": 157,
-    "rosRank": 47,
-    "change": -121,
-    "proj": 0.0,
-    "prevProj": 16.6,
+    "prevRank": 157,
+    "weeklyRank": 47,
+    "rosRank": 15,
+    "change": 110,
+    "proj": 15.1,
+    "prevProj": 0.0,
     "fpgL3": 23.67,
     "matchupNote": "vs SEA: 60 plays/g, 47% run, 34 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.05)"
    },
    {
-    "player": "Rasul Douglas",
-    "pos": "DB",
-    "team": "WAS",
-    "league": "FREE",
-    "prevRank": 26,
-    "weeklyRank": 73,
-    "rosRank": 44,
-    "change": -47,
-    "proj": 12.1,
-    "prevProj": 15.6,
+    "player": "Chop Robinson",
+    "pos": "DL",
+    "team": "MIA",
+    "league": "lab",
+    "prevRank": 28,
+    "weeklyRank": 6,
+    "rosRank": 7,
+    "change": 22,
+    "proj": 19.6,
+    "prevProj": 19.0,
+    "fpgL3": 21.33,
+    "matchupNote": "vs GB OL: 5.6% sack / 16% hit rate allowed (lg 6.5%/16%), 38 DB/g \u2192 neutral (x0.96)"
+   },
+   {
+    "player": "Jamien Sherwood",
+    "pos": "LB",
+    "team": "NYJ",
+    "league": "saltese",
+    "prevRank": 29,
+    "weeklyRank": 27,
+    "rosRank": 35,
+    "change": 2,
+    "proj": 19.0,
+    "prevProj": 19.0,
     "fpgL3": 16.0,
-    "matchupNote": "vs ATL: 34 dropbacks/g, 18 cmp/g, 40 DB tkl pts/g allowed (lg 41) \u2192 neutral (x1.03)"
+    "matchupNote": "vs ARI: 63 plays/g, 38% run, 35 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.07)"
    },
    {
-    "player": "Jevon Holland",
+    "player": "Robert Spillane",
+    "pos": "LB",
+    "team": "NE",
+    "league": "pocket",
+    "prevRank": 30,
+    "weeklyRank": 28,
+    "rosRank": 27,
+    "change": 2,
+    "proj": 18.7,
+    "prevProj": 18.7,
+    "fpgL3": 20.0,
+    "matchupNote": "vs KC: 61 plays/g, 39% run, 31 LB tkl pts/g allowed (lg 32) \u2192 neutral (x0.98)"
+   },
+   {
+    "player": "Foyesade Oluokun",
+    "pos": "LB",
+    "team": "JAX",
+    "league": "ultron",
+    "prevRank": 31,
+    "weeklyRank": 29,
+    "rosRank": 24,
+    "change": 2,
+    "proj": 18.7,
+    "prevProj": 18.7,
+    "fpgL3": 15.33,
+    "matchupNote": "vs HOU: 64 plays/g, 36% run, 32 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.00)"
+   },
+   {
+    "player": "Bryce Boettcher",
+    "pos": "LB",
+    "team": "IND",
+    "league": "pocket",
+    "prevRank": 32,
+    "weeklyRank": 30,
+    "rosRank": 34,
+    "change": 2,
+    "proj": 18.4,
+    "prevProj": 18.4,
+    "fpgL3": 20.33,
+    "matchupNote": "vs TEN: 60 plays/g, 38% run, 31 LB tkl pts/g allowed (lg 32) \u2192 neutral (x0.97)"
+   },
+   {
+    "player": "Quincy Williams",
+    "pos": "LB",
+    "team": "CLE",
+    "league": "goats",
+    "prevRank": 33,
+    "weeklyRank": 31,
+    "rosRank": 31,
+    "change": 2,
+    "proj": 18.4,
+    "prevProj": 18.4,
+    "fpgL3": 20.0,
+    "matchupNote": "vs NYG: 62 plays/g, 40% run, 32 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.03)"
+   },
+   {
+    "player": "Quay Walker",
+    "pos": "LB",
+    "team": "LV",
+    "league": "lab",
+    "prevRank": 35,
+    "weeklyRank": 33,
+    "rosRank": 25,
+    "change": 2,
+    "proj": 18.0,
+    "prevProj": 18.0,
+    "fpgL3": 17.67,
+    "matchupNote": "vs DEN: 60 plays/g, 41% run, 32 LB tkl pts/g allowed (lg 32) \u2192 neutral (x0.98)"
+   }
+  ],
+  "down": [
+   {
+    "player": "DeMarcco Hellams",
     "pos": "DB",
-    "team": "NYG",
-    "league": "dongers",
-    "prevRank": 21,
-    "weeklyRank": 57,
-    "rosRank": 47,
-    "change": -36,
-    "proj": 12.9,
-    "prevProj": 16.3,
-    "fpgL3": 15.0,
-    "matchupNote": "vs CLE: 39 dropbacks/g, 21 cmp/g, 42 DB tkl pts/g allowed (lg 41) \u2192 neutral (x0.97)"
+    "team": "ATL",
+    "league": "FREE",
+    "prevRank": 39,
+    "weeklyRank": 52,
+    "rosRank": 37,
+    "change": -13,
+    "proj": 13.2,
+    "prevProj": 14.6,
+    "fpgL3": 17.0,
+    "matchupNote": "vs WAS: 38 dropbacks/g, 20 cmp/g, 38 DB tkl pts/g allowed (lg 41) \u2192 tough (x0.94)"
    },
    {
-    "player": "Roquan Smith",
+    "player": "Dre Greenlaw",
+    "pos": "LB",
+    "team": "SF",
+    "league": "substation",
+    "prevRank": 20,
+    "weeklyRank": 32,
+    "rosRank": 29,
+    "change": -12,
+    "proj": 18.2,
+    "prevProj": 20.2,
+    "fpgL3": 19.33,
+    "matchupNote": "vs LAC: 60 plays/g, 41% run, 35 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.07)"
+   },
+   {
+    "player": "Kaden Elliss",
+    "pos": "LB",
+    "team": "NO",
+    "league": "substation",
+    "prevRank": 34,
+    "weeklyRank": 40,
+    "rosRank": 37,
+    "change": -6,
+    "proj": 16.3,
+    "prevProj": 18.1,
+    "fpgL3": 13.0,
+    "matchupNote": "vs TB: 64 plays/g, 43% run, 37 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.07)"
+   },
+   {
+    "player": "Mike Green",
     "pos": "LB",
     "team": "BAL",
-    "league": "newman",
-    "prevRank": 19,
-    "weeklyRank": 49,
-    "rosRank": 44,
-    "change": -30,
-    "proj": 14.9,
-    "prevProj": 20.9,
-    "fpgL3": 12.67,
-    "matchupNote": "vs PIT: 60 plays/g, 38% run, 28 LB tkl pts/g allowed (lg 32) \u2192 tough (x0.93)"
+    "league": "lab",
+    "prevRank": 5,
+    "weeklyRank": 10,
+    "rosRank": 7,
+    "change": -5,
+    "proj": 23.7,
+    "prevProj": 26.3,
+    "fpgL3": 30.33,
+    "matchupNote": "vs PIT OL: 7.3% sack / 15% hit rate allowed (lg 6.5%/16%), 37 DB/g \u2192 tough (x0.95)"
    },
    {
-    "player": "Ty'Ron Hopper",
-    "pos": "LB",
-    "team": "GB",
-    "league": "newman",
-    "prevRank": 16,
-    "weeklyRank": 43,
-    "rosRank": 30,
-    "change": -27,
-    "proj": 16.1,
-    "prevProj": 21.2,
-    "fpgL3": 22.67,
-    "matchupNote": "vs MIA: 58 plays/g, 40% run, 25 LB tkl pts/g allowed (lg 32) \u2192 tough (x0.94)"
-   },
-   {
-    "player": "Jadeveon Clowney",
+    "player": "Laiatu Latu",
     "pos": "DL",
-    "team": "HOU",
+    "team": "IND",
     "league": "FREE",
-    "prevRank": 17,
-    "weeklyRank": 40,
+    "prevRank": 34,
+    "weeklyRank": 37,
+    "rosRank": 26,
+    "change": -3,
+    "proj": 11.9,
+    "prevProj": 11.9,
+    "fpgL3": 14.33,
+    "matchupNote": "vs TEN OL: 5.7% sack / 13% hit rate allowed (lg 6.5%/16%), 37 DB/g \u2192 neutral (x0.98)"
+   },
+   {
+    "player": "Byron Young",
+    "pos": "DL",
+    "team": "LA",
+    "league": "doubtpfizer",
+    "prevRank": 33,
+    "weeklyRank": 36,
     "rosRank": 31,
-    "change": -23,
-    "proj": 10.7,
-    "prevProj": 14.7,
-    "fpgL3": 13.33,
-    "matchupNote": "vs JAX OL: 4.5% sack / 14% hit rate allowed (lg 6.5%/16%), 34 DB/g \u2192 neutral (x0.97)"
+    "change": -3,
+    "proj": 12.1,
+    "prevProj": 12.1,
+    "fpgL3": 11.0,
+    "matchupNote": "vs DAL OL: 3.8% sack / 14% hit rate allowed (lg 6.5%/16%), 41 DB/g \u2192 neutral (x1.00)"
    }
   ],
   "newToTop": [
    {
-    "player": "Jordan Howden",
-    "pos": "DB",
-    "team": "NO",
-    "league": "FREE",
-    "weeklyRank": 5,
-    "rosRank": 10,
-    "proj": 20.9
+    "player": "Blake Cashman",
+    "pos": "LB",
+    "team": "MIN",
+    "league": "hyper",
+    "weeklyRank": 9,
+    "rosRank": 8,
+    "proj": 24.0
    },
    {
-    "player": "Kerby Joseph",
+    "player": "Amik Robertson",
     "pos": "DB",
-    "team": "DET",
-    "league": "FREE",
-    "weeklyRank": 15,
-    "rosRank": 13,
-    "proj": 17.8
-   },
-   {
-    "player": "Julian Love",
-    "pos": "DB",
-    "team": "SEA",
-    "league": "FREE",
+    "team": "WAS",
+    "league": "goats",
     "weeklyRank": 24,
-    "rosRank": 25,
-    "proj": 16.3
+    "rosRank": 24,
+    "proj": 16.4
+   },
+   {
+    "player": "Greg Rousseau",
+    "pos": "DL",
+    "team": "BUF",
+    "league": "slumlords",
+    "weeklyRank": 11,
+    "rosRank": 11,
+    "proj": 16.0
    }
   ]
  },
@@ -10607,7 +10453,7 @@
     "player": "Jordan Howden",
     "pos": "DB",
     "team": "NO",
-    "league": "FREE",
+    "league": "eddies",
     "fpgEarly": 3.86,
     "fpgL3": 23.0,
     "delta": 19.1,
@@ -10627,7 +10473,7 @@
     "player": "Ivan Pace Jr.",
     "pos": "LB",
     "team": "MIN",
-    "league": "hyper",
+    "league": "FREE",
     "fpgEarly": 5.6,
     "fpgL3": 21.67,
     "delta": 16.1,
@@ -10661,7 +10507,7 @@
     "fpgEarly": 15.0,
     "fpgL3": 30.33,
     "delta": 15.3,
-    "proj": 26.3
+    "proj": 23.7
    }
   ],
   "down": [
@@ -10683,7 +10529,7 @@
     "fpgEarly": 23.43,
     "fpgL3": 13.0,
     "delta": -10.4,
-    "proj": 18.1
+    "proj": 16.3
    },
    {
     "player": "Will Anderson Jr.",
@@ -10746,6 +10592,8 @@
    1,
    1,
    1,
+   1,
+   1,
    2,
    2,
    2,
@@ -10785,6 +10633,7 @@
    4,
    4,
    4,
+   5,
    5,
    5,
    5,
@@ -10814,6 +10663,7 @@
    13,
    14,
    16,
+   16,
    17,
    18,
    18,
@@ -10822,13 +10672,13 @@
    31,
    42
   ],
-  "n": 92,
+  "n": 96,
   "p25": 2.0,
   "median": 3.5,
   "p75": 6.25,
-  "p90": 13.0,
+  "p90": 13.5,
   "max": 42,
-  "eddiesFaabLeft": 8,
+  "eddiesFaabLeft": 6,
   "nextClear": "Wed Oct 28, 2026 9:00 AM PT"
  },
  "claimTargets": [
@@ -10852,85 +10702,60 @@
    "bid": 8,
    "range": [
     3,
-    13
+    14
    ],
    "matchupNote": "vs MIN OL: 7.0% sack / 16% hit rate allowed (lg 6.5%/16%), 35 DB/g \u2192 neutral (x1.04)",
    "note": "riser: 28.0 FP/G last 3 vs 15.4 earlier; snaps up to 84%"
   },
   {
-   "player": "Tyrel Dodson",
-   "pos": "LB",
-   "team": "CAR",
-   "opp": "CIN",
+   "player": "Jalen Redmond",
+   "pos": "DL",
+   "team": "MIN",
+   "opp": "DET",
    "tag": "ROS",
-   "proj": 20.9,
-   "weeklyRank": 18,
-   "rosRank": 20,
-   "posRank": 18,
-   "rosPPG": 19.79,
-   "rosByeWeek": null,
-   "fpgSeason": 13.09,
-   "fpgL3": 23.67,
-   "snapShareL3": 0.807,
-   "greenDot": "full",
-   "injury": null,
-   "bid": 2,
-   "range": [
-    1,
-    4
-   ],
-   "matchupNote": "vs CIN: 61 plays/g, 34% run, 30 LB tkl pts/g allowed (lg 32) \u2192 neutral (x0.97)",
-   "note": "riser: 23.7 FP/G last 3 vs 9.1 earlier; snaps up to 75%"
-  },
-  {
-   "player": "Jordan Howden",
-   "pos": "DB",
-   "team": "NO",
-   "opp": "TB",
-   "tag": "ROS",
-   "proj": 20.9,
+   "proj": 21.4,
    "weeklyRank": 5,
-   "rosRank": 10,
+   "rosRank": 5,
    "posRank": 5,
-   "rosPPG": 18.97,
+   "rosPPG": 20.92,
    "rosByeWeek": null,
-   "fpgSeason": 9.6,
-   "fpgL3": 23.0,
-   "snapShareL3": 1.0,
+   "fpgSeason": 14.23,
+   "fpgL3": 25.33,
+   "snapShareL3": 0.887,
    "greenDot": null,
    "injury": null,
-   "bid": 4,
+   "bid": 8,
    "range": [
-    2,
-    7
+    3,
+    14
    ],
-   "matchupNote": "vs TB: 36 dropbacks/g, 19 cmp/g, 44 DB tkl pts/g allowed (lg 41) \u2192 neutral (x1.04)",
-   "note": "riser: 23.0 FP/G last 3 vs 3.9 earlier; snaps up to 100%"
+   "matchupNote": "vs DET OL: 5.5% sack / 16% hit rate allowed (lg 6.5%/16%), 36 DB/g \u2192 neutral (x0.98)",
+   "note": "riser: 25.3 FP/G last 3 vs 10.9 earlier; sleeper: unrostered with a top-half projection"
   },
   {
-   "player": "Chop Robinson",
+   "player": "Ivan Pace Jr.",
    "pos": "LB",
-   "team": "MIA",
-   "opp": "GB",
-   "tag": "ROS",
-   "proj": 19.0,
-   "weeklyRank": 28,
-   "rosRank": 23,
-   "posRank": 28,
-   "rosPPG": 19.62,
+   "team": "MIN",
+   "opp": "DET",
+   "tag": "WEEKLY",
+   "proj": 20.2,
+   "weeklyRank": 19,
+   "rosRank": 28,
+   "posRank": 19,
+   "rosPPG": 18.4,
    "rosByeWeek": null,
-   "fpgSeason": 14.42,
-   "fpgL3": 21.0,
-   "snapShareL3": 0.79,
+   "fpgSeason": 9.31,
+   "fpgL3": 21.67,
+   "snapShareL3": 0.78,
    "greenDot": null,
    "injury": null,
-   "bid": 2,
+   "bid": 0,
    "range": [
-    1,
-    4
+    0,
+    1
    ],
-   "matchupNote": "vs GB: 59 plays/g, 36% run, 26 LB tkl pts/g allowed (lg 32) \u2192 tough (x0.95)",
-   "note": "riser: 21.0 FP/G last 3 vs 12.2 earlier; snaps up to 83%"
+   "matchupNote": "vs DET: 64 plays/g, 43% run, 35 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.05)",
+   "note": "riser: 21.7 FP/G last 3 vs 5.6 earlier; snaps up to 56%"
   },
   {
    "player": "Del'Shawn Phillips",
@@ -10939,9 +10764,9 @@
    "opp": "SF",
    "tag": "WEEKLY",
    "proj": 19.1,
-   "weeklyRank": 27,
+   "weeklyRank": 26,
    "rosRank": 38,
-   "posRank": 27,
+   "posRank": 26,
    "rosPPG": 17.23,
    "rosByeWeek": null,
    "fpgSeason": 13.08,
@@ -11015,7 +10840,7 @@
    "tag": "ROS",
    "proj": 16.7,
    "weeklyRank": 22,
-   "rosRank": 24,
+   "rosRank": 25,
    "posRank": 22,
    "rosPPG": 16.36,
    "rosByeWeek": null,
@@ -11033,15 +10858,40 @@
    "note": "riser: 19.7 FP/G last 3 vs 12.6 earlier; sleeper: unrostered with a top-half projection"
   },
   {
+   "player": "Roger McCreary",
+   "pos": "DB",
+   "team": "DET",
+   "opp": "MIN",
+   "tag": "ROS",
+   "proj": 16.1,
+   "weeklyRank": 26,
+   "rosRank": 21,
+   "posRank": 26,
+   "rosPPG": 16.73,
+   "rosByeWeek": null,
+   "fpgSeason": 14.69,
+   "fpgL3": 18.0,
+   "snapShareL3": 0.96,
+   "greenDot": null,
+   "injury": null,
+   "bid": 2,
+   "range": [
+    1,
+    4
+   ],
+   "matchupNote": "vs MIN: 35 dropbacks/g, 20 cmp/g, 39 DB tkl pts/g allowed (lg 41) \u2192 neutral (x0.97)",
+   "note": "riser: 18.0 FP/G last 3 vs 13.7 earlier; snaps up to 99%"
+  },
+  {
    "player": "Julian Love",
    "pos": "DB",
    "team": "SEA",
    "opp": "PHI",
    "tag": "ROS",
    "proj": 16.3,
-   "weeklyRank": 24,
-   "rosRank": 25,
-   "posRank": 24,
+   "weeklyRank": 25,
+   "rosRank": 26,
+   "posRank": 25,
    "rosPPG": 16.14,
    "rosByeWeek": null,
    "fpgSeason": 14.92,
@@ -11055,7 +10905,7 @@
     4
    ],
    "matchupNote": "vs PHI: 37 dropbacks/g, 19 cmp/g, 39 DB tkl pts/g allowed (lg 41) \u2192 neutral (x0.96)",
-   "note": "riser: 18.3 FP/G last 3 vs 13.8 earlier; sleeper: unrostered with a top-half projection"
+   "note": "riser: 18.3 FP/G last 3 vs 13.8 earlier"
   },
   {
    "player": "Josh Hines-Allen",
@@ -11064,9 +10914,9 @@
    "opp": "HOU",
    "tag": "ROS",
    "proj": 15.7,
-   "weeklyRank": 12,
-   "rosRank": 10,
-   "posRank": 12,
+   "weeklyRank": 14,
+   "rosRank": 12,
+   "posRank": 14,
    "rosPPG": 16.27,
    "rosByeWeek": null,
    "fpgSeason": 14.08,
@@ -11089,9 +10939,9 @@
    "opp": "CIN",
    "tag": "ROS",
    "proj": 15.7,
-   "weeklyRank": 11,
-   "rosRank": 14,
-   "posRank": 11,
+   "weeklyRank": 13,
+   "rosRank": 16,
+   "posRank": 13,
    "rosPPG": 15.81,
    "rosByeWeek": null,
    "fpgSeason": 8.78,
@@ -11114,9 +10964,9 @@
    "opp": "MIN",
    "tag": "ROS",
    "proj": 16.0,
-   "weeklyRank": 10,
-   "rosRank": 15,
-   "posRank": 10,
+   "weeklyRank": 12,
+   "rosRank": 17,
+   "posRank": 12,
    "rosPPG": 15.42,
    "rosByeWeek": null,
    "fpgSeason": 11.89,
@@ -11124,10 +10974,10 @@
    "snapShareL3": 0.8,
    "greenDot": null,
    "injury": null,
-   "bid": 4,
+   "bid": 2,
    "range": [
-    2,
-    7
+    1,
+    4
    ],
    "matchupNote": "vs MIN OL: 7.0% sack / 16% hit rate allowed (lg 6.5%/16%), 35 DB/g \u2192 neutral (x1.04)",
    "note": "riser: 15.7 FP/G last 3 vs 9.4 earlier; snaps up to 72%"
@@ -11156,7 +11006,7 @@
    "opp": "PIT",
    "proj": 22.4,
    "weeklyRank": 13,
-   "rosRank": 10,
+   "rosRank": 11,
    "injury": null,
    "matchupNote": "vs PIT: 60 plays/g, 38% run, 28 LB tkl pts/g allowed (lg 32) \u2192 tough (x0.93)"
   },
@@ -11167,9 +11017,20 @@
    "opp": "LAC",
    "proj": 22.2,
    "weeklyRank": 14,
-   "rosRank": 16,
+   "rosRank": 17,
    "injury": null,
    "matchupNote": "vs LAC: 60 plays/g, 41% run, 35 LB tkl pts/g allowed (lg 32) \u2192 boost (x1.06)"
+  },
+  {
+   "player": "Jordan Howden",
+   "pos": "DB",
+   "team": "NO",
+   "opp": "TB",
+   "proj": 20.9,
+   "weeklyRank": 5,
+   "rosRank": 10,
+   "injury": null,
+   "matchupNote": "vs TB: 36 dropbacks/g, 19 cmp/g, 44 DB tkl pts/g allowed (lg 41) \u2192 neutral (x1.04)"
   },
   {
    "player": "George Karlaftis",
@@ -11177,8 +11038,8 @@
    "team": "KC",
    "opp": "NE",
    "proj": 19.5,
-   "weeklyRank": 6,
-   "rosRank": 7,
+   "weeklyRank": 7,
+   "rosRank": 8,
    "injury": null,
    "matchupNote": "vs NE OL: 7.8% sack / 15% hit rate allowed (lg 6.5%/16%), 36 DB/g \u2192 neutral (x1.02)"
   },
@@ -11188,8 +11049,8 @@
    "team": "TEN",
    "opp": "IND",
    "proj": 19.3,
-   "weeklyRank": 25,
-   "rosRank": 27,
+   "weeklyRank": 24,
+   "rosRank": 26,
    "injury": null,
    "matchupNote": "vs IND: 62 plays/g, 43% run, 31 LB tkl pts/g allowed (lg 32) \u2192 neutral (x1.00)"
   },
@@ -11221,8 +11082,8 @@
    "team": "MIA",
    "opp": "GB",
    "proj": 15.7,
-   "weeklyRank": 44,
-   "rosRank": 33,
+   "weeklyRank": 43,
+   "rosRank": 32,
    "injury": null,
    "matchupNote": "vs GB: 59 plays/g, 36% run, 26 LB tkl pts/g allowed (lg 32) \u2192 tough (x0.89)"
   },
@@ -11232,21 +11093,10 @@
    "team": "WAS",
    "opp": "ATL",
    "proj": 15.6,
-   "weeklyRank": 45,
+   "weeklyRank": 44,
    "rosRank": 45,
    "injury": null,
    "matchupNote": "vs ATL: 59 plays/g, 42% run, 31 LB tkl pts/g allowed (lg 32) \u2192 neutral (x0.97)"
-  },
-  {
-   "player": "Jalen Pitre",
-   "pos": "DB",
-   "team": "HOU",
-   "opp": "JAX",
-   "proj": 14.9,
-   "weeklyRank": 35,
-   "rosRank": 36,
-   "injury": null,
-   "matchupNote": "vs JAX: 34 dropbacks/g, 20 cmp/g, 43 DB tkl pts/g allowed (lg 41) \u2192 neutral (x1.04)"
   }
  ]
 }
